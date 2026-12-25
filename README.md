@@ -64,6 +64,10 @@ All 256 previously inconclusive inversion survivors in the 4,356-table pilot fai
 
 All **152,064/152,064** tables rejected: 151,808 by inversion, 256 by diagonal closure. The 256 match exactly the earlier pilot hard cases; none are inconclusive. Every case has a compressed, replayable odd-offset certificate. [Exhaustive definition, stage counts, proof and audit artifacts](notes/full-singleton-relaxation.md). The full 4D space remains open.
 
+## Exact C1 implication and expanded representative witness
+
+[Quantified C1/least-fixed-point definitions, one-sided soundness lemma, and complete eight-step trace of table 134419](notes/c1-rejection-implication.md). All 20 initial contacts used by this witness are explicitly located in a finite level-two substitution patch, including their coordinates and rotations; the trace lists every cross-child pair and terminal odd offset. No new search was run.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 
