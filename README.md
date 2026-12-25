@@ -32,6 +32,10 @@ bash experiments/reproduce.sh
 ```
 The script clones the pinned upstream, runs the exact 3D certificate without the propagation shortcut, then the canonical 4D closure and witness. It saves new logs in .work; the committed [evidence](evidence/) is from the initial replay. The computation corroborates the published marked, lattice-registered certificate, not an independent proof of every claim in the paper.
 
+## First pruning experiment
+
+A face-local witness scheme excludes **3,869,835,264** assignments from C1, by counting 108 eight-frame skeletons with seven unconstrained children. This is only ~0.0000251% of the full search space. See [derivation and scope](notes/face-obstruction.md), [script](experiments/face_obstruction.py), and [log](evidence/face-obstruction.log). No literature novelty claimed.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

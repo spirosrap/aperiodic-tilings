@@ -10,8 +10,10 @@ Kamenetsky's specific finite question: with the central child translated and 15 
 4. Re-executed the 4D canonical failure (16.28s, 39,972 offsets).
 5. Extracted and directly checked an explicit offset witness using exact integer cells and all 256 child-pair checks.
 
+6. Traced the canonical offset through two closure expansions and a level-3 seed; counted a [face-local rejection family](face-obstruction.md) of 3,869,835,264 full assignments.
+
 ## Candidate next work (not yet performed)
-1. Analyze the first newly admitted 4D poses and how they enable the offset witness. Determine whether a necessary condition for C1 can be proved.
+1. Extend the proven face-local obstruction to other seed paths and offset configurations. Measure disjoint union coverage of rejection families.
 2. Test restrictions to coordinate slices and conjugation-invariant subfamilies; compare the published D4, Z2×Z2, Z4, and 3D lift failures. Do not assume a slice inherits the entire marked rule without proof.
 3. If a necessary condition is correct, encode it in a constraint solver or branch-and-bound search; validate pruning on the complete 3D small search first. Record scope, completeness, and resource costs.
 4. Only test C2 and C3 after a candidate passes C1 exactly. If no candidate survives a bounded family, label the family and proof or search limits; no universal impossibility claim.
