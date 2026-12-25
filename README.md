@@ -72,6 +72,10 @@ All **152,064/152,064** tables rejected: 151,808 by inversion, 256 by diagonal c
 
 Free the frames at $e_0$ and $e_2$ independently, retaining the other constraints: **1,990,656** raw labelled tables, containing both earlier excluded families. A deterministic pilot of 576 tables across two bases and both branches rejected 568 by level-two inversion and eight by diagonal closure. Of these, 528 were genuinely new off-half-turn tables; all negative witnesses independently replayed using explicit finite substitution patches. Zero tested inconclusive; no full scan or family-wide extrapolation. [Exact variables, count, constraints, controls and artifacts](notes/independent-singletons-pilot.md).
 
+## Phase handoff
+
+[Reproducible research handoff (26 December 2026)](notes/phase-handoff.md): exact model, disjoint family accounting, controls, shared checker dependencies, proof obligations from C1 through physical realization, and one proposed bounded next test. **1,824,240 tables remain untested**, with no C1-passing 4D table or new tiling established. No additional scan was run for this handoff.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 
