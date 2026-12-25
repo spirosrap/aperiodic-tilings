@@ -69,7 +69,7 @@ In particular C1 implies the following weaker, quantified necessary condition (N
 $$
  \exists Q\subseteq\Omega:\quad P_0\subseteq Q,\quad Q^{-1}=Q,\quad
  \forall (G,T)\in\mathcal G,\;
- D(G,T)\subseteq Q\ \Longrightarrow\
+ D(G,T)\subseteq Q\ \Longrightarrow
  \big[T\in2\mathbb Z^4\ \land\ (G,T/2)\in Q\big].
 $$
 
