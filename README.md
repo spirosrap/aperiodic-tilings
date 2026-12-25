@@ -38,7 +38,7 @@ A face-local witness scheme excludes **3,869,835,264** assignments from C1, by c
 
 ## General central-inversion filter
 
-A single qualifying axis is enough to force an offset by the same three-step proof, without requiring all eight face contacts to be one inverse pair. On 1,000 uniformly sampled assignments, 988 were rejected from two-level patches and 12 more from three-level patches, taking about 10.7 seconds including regression checks. This is strong empirical coverage, not an exhaustive percentage. See [proof and filter](notes/central-inversion-filter.md) and [script](experiments/central_inversion_filter.py).
+A single qualifying axis is enough to force an offset by the same three-step proof, without requiring all eight face contacts to be one inverse pair. On 1,000 uniformly sampled assignments, 988 were rejected from two-level patches and 12 more from three-level patches, taking about 10.7 seconds including regression checks. This is strong empirical coverage, not an exhaustive percentage. Exhaustively across the specified cyclic Z4 family, 6,712 of 6,912 were rejected; 200 were inconclusive. The D4 and Klein-four families were fully rejected. See [proof and filter](notes/central-inversion-filter.md) and [script](experiments/central_inversion_filter.py).
 
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.

@@ -28,6 +28,18 @@ The canonical candidate is rejected with a two-level patch. On 1,000 independent
 
 This sample is empirical and does not establish the global rejection proportion. The test itself is a rigorous sufficient condition when it returns a witness.
 
+## Structured families: exhaustive filter coverage
+
+The [structured-family driver](../experiments/structured_filter.py) reproduced the published symmetry-family enumeration (including the upstream restriction on the 0000 outer child). All conjugations in S₄ were cross-checked against the original function. This is a coverage measurement of the new filter, not a repeat of the entire published closure search.
+
+| Family | Assignments | Level 2 rejected | Level 3 rejected | Inconclusive after P₀ |
+|---|---:|---:|---:|---:|
+| D₄ | 32 | 32 | 0 | 0 |
+| Z₂ × Z₂ | 768 | 760 | 8 | 0 |
+| Z₄ | 6,912 | 5,448 | 1,264 | 200 |
+
+[Full log](../evidence/structured-filter.log). The cyclic family rejects 6,712 / 6,912 = 97.106...%; the 200 survivors are **not** C1 passes. This confirms that structured exceptions to this sufficient filter exist, even though all random samples were rejected. Family counts may overlap and must not be summed as distinct excluded assignments. The paper reports failures of the structured searches; the remaining cases are useful targets for additional necessary conditions.
+
 ## Next
 Encode the *survival* condition: each of all four axes needs at least one of its required zero contacts absent from the hierarchical language. Even absence from a two-level patch is necessary for survival, and can be encoded as a finite constraint over frame choices. For each axis, introduce a witness requiring one of its eight contact requirements to be missing, then constrain every potential equal-origin path pair not to generate that contact. Search this residual constraint system rather than sampling a quadrillion tables. Any surviving candidate still needs the full C1–C3 checks.
 
