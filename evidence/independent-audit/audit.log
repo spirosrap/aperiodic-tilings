@@ -1,0 +1,23 @@
+CONTROL independent 3D full C1 equality: [30, 44, 44]
+CONTROL canonical 4D explicit odd offset: (0, 1, 1, 1)
+CONTROL explicit level-2 full patch contact set matches recurrence: 46
+CONTROL corrupted proof rejected: wrong pair
+CONTROL corrupted proof rejected: missing seed
+CONTROL corrupted proof rejected: missing odd end
+CONTROL corrupted proof rejected: improper frame
+Orbit sizes / stabilizer options: [(1, 2), (4, 12), (4, 12), (2, 4), (4, 12)]
+Independent distinct enumeration: {'identity': 6912, 'halfturn': 6912}
+audited 1000 3.3
+audited 2000 3.9
+audited 3000 4.7
+audited 4000 5.7
+audited 5000 6.6
+audited 6000 7.4
+audited 7000 8.2
+audited 8000 9.0
+audited 9000 9.7
+audited 10000 10.3
+audited 11000 11.0
+audited 12000 11.7
+audited 13000 12.4
+PASS {'identity': {'2': 5448, '3': 1264, 'diagonal': 152, 'cyclic': 48}, 'halfturn': {'2': 5448, '3': 1248, 'diagonal': 148, 'fixedpoint': 20, 'cyclic': 48}} all tables: 13824 hard certs: 396 seconds: 12.947

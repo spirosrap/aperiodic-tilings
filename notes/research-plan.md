@@ -20,7 +20,10 @@ Kamenetsky's specific finite question: with the central child translated and 15 
 
 10. Relaxed the upstream identity restriction on the zero-index outer child to the only other cyclic-invariant even permutation. [Both complete fixed-center cyclic-invariant branches](complete-cyclic-invariant-family.md) now fail C1: 13,824 distinct tables, including 196 additional short hard-case certificates.
 
+11. [Independent audit](independent-cyclic-audit.md): all 13,824 tables independently enumerated and checked with separate geometry/arithmetic; all 396 hard chains replayed. Exact strict singleton-orbit relaxation pilot: 4,100 of 4,356 rejected; 256 inconclusive.
+
 ## Candidate next work (not yet performed)
+0. On the 256 exact singleton-defect pilot survivors, apply diagonal and signed-cyclic restricted closure, then unrestricted C1 to any residuals. Distinguish survivors from actual tilings.
 1. Encode necessary survival constraints from the central-inversion obstruction in SAT/SMT. Every axis must lack at least one required contact, even at level two. Solve that residual constraint problem, then test surviving candidates against full closure.
 2. Test restrictions to coordinate slices and conjugation-invariant subfamilies; compare the published D4, Z2×Z2, Z4, and 3D lift failures. Do not assume a slice inherits the entire marked rule without proof.
 3. If a necessary condition is correct, encode it in a constraint solver or branch-and-bound search; validate pruning on the complete 3D small search first. Record scope, completeness, and resource costs.

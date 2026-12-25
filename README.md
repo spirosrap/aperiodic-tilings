@@ -52,6 +52,10 @@ The 48 remaining assignments all have singleton child frames with a common 4-cyc
 
 The upstream enumerator fixes the zero-index outer child to identity, in addition to the translated central child. Relaxing the outer restriction permits its half-turn as well under cyclic invariance. The second 6,912-table branch was fully rejected, including 196 short hard-case certificates. Hence **13,824/13,824** fixed-center homochiral cyclic-invariant assignments fail C1. [Exact scope and reproduction](notes/complete-cyclic-invariant-family.md).
 
+## Independent audit (26 December 2026)
+
+[Read the full audit, exact model, allowed motions, completeness proof, controls and next test](notes/independent-cyclic-audit.md). A new checker with its own integer-cell geometry and signed-axis arithmetic independently enumerated all 13,824 tables, validated 13,428 inversion witnesses and replayed all 396 stored hard-case certificates; every count matched. A strict one-singleton-orbit relaxation around the 396 hard cyclic bases was then exhaustively piloted: 4,100 of 4,356 rejected, **256 inconclusive**, not tilings. See [audit evidence](evidence/independent-audit/).
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

@@ -1,0 +1,38 @@
+{
+  "artifact_sha256": {
+    "evidence/cyclic-study/short-certificates.jsonl": "1e45b8e5287de96657f8455cc76a2229940556cfba638c182ec297b634da68dc",
+    "evidence/diagonal-study/short-certificates.jsonl": "50cf7966cb68e7d4544626dca651cbb6b442b32cc3a84ddcab57a1cbe5cc487b",
+    "evidence/diagonal-study/z4-survivors.jsonl": "0303140276fa4b603a1331c53e327ef8db1cc070bb64f0829b8f85287d21a7d8",
+    "evidence/halfturn-study/short-certificates.jsonl": "1a916d0b3a1fb129154f26b86c1d48ab76fb380fdacea711a6e605e6039c89d5",
+    "evidence/halfturn-study/z4-survivors.jsonl": "709aacc33ad94538ee6b251ddc47857c06cd97e48ebcbc4da592e49ac1a573ad"
+  },
+  "audit_counts": {
+    "halfturn": {
+      "cyclic": 48,
+      "depth2": 5448,
+      "depth3": 1248,
+      "diagonal": 148,
+      "fixedpoint": 20
+    },
+    "identity": {
+      "cyclic": 48,
+      "depth2": 5448,
+      "depth3": 1264,
+      "diagonal": 152,
+      "fixedpoint": 0
+    }
+  },
+  "audit_implementation_sha256": "d7cf3133b57a209db5eb0a37e7d37630bd96a048faea5bc5a48006bc3e16eb78",
+  "audited_repo_commit": "acd06d43a44fb3a3b613938a82abeb684ced23bc",
+  "hard_certificates": 396,
+  "pilot": {
+    "depth2": 3724,
+    "depth3": 376,
+    "fixedpoint": 0,
+    "inconclusive": 256,
+    "total": 4356
+  },
+  "pilot_script_sha256": "d98f54642384d307c35035bef790d409332e963a16c8e8b4fe2e4b1f29be31e5",
+  "python": "3.12.13",
+  "upstream_commit": "b174f72a00bf542e06274ce81aa9041e99b3e23f"
+}
