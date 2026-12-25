@@ -92,6 +92,10 @@ The exact whole-family coordinate stabilizer is the four-element subgroup preser
 
 A proved sufficient zero-translation seed condition on twelve ordered axis states recovers the four-contact obstruction via 4 → 2 → 1 parents. All 768 saved source/reflected tables satisfy it; selected proofs use 9–13 aligned steps, versus 19. An explicit reduced valid seed set separates the compact condition from the old guard; a broken required seed is also checked. [Geometry, quantifiers, finite controls and reproduction](notes/twelve-state-prerequisite.md). No new tables tested; cumulative counts unchanged.
 
+## Address-level seed proof on a one-variable fiber
+
+For a saved representative, varying only the adjacent weight-two orbit representative across its 12 even permutations gives a complete finite address certificate: 80 shared/guarded pairs cover 292 active obligations; two cases genuinely require level-three seed contacts. Independently materialized patches verify each guard, including a broken anchor equality and replacement. Ten additional conditional C1 exclusions, no closure scan. [Address equations, explicit parametric identities, exact scope and artifacts](notes/address-variation-witnesses.md).
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

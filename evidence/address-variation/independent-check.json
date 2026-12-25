@@ -1,0 +1,202 @@
+{
+  "active_obligations_checked": 292,
+  "all_compact_proofs_replayed": 12,
+  "broken_address_control": {
+    "old_actual_relative": [
+      [
+        3,
+        -1,
+        4,
+        2
+      ],
+      [
+        0,
+        4,
+        -4,
+        0
+      ]
+    ],
+    "old_addresses": [
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "old_left": [
+      [
+        -2,
+        4,
+        -1,
+        -3
+      ],
+      [
+        8,
+        0,
+        4,
+        4
+      ]
+    ],
+    "old_panel": null,
+    "old_right": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      [
+        4,
+        0,
+        4,
+        8
+      ]
+    ],
+    "replacement_addresses": [
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        1,
+        14,
+        7
+      ]
+    ],
+    "replacement_depth": 3,
+    "replacement_left": [
+      [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      [
+        4,
+        8,
+        4,
+        8
+      ]
+    ],
+    "replacement_panel_cells": [
+      [
+        4,
+        7,
+        4,
+        7
+      ],
+      [
+        4,
+        7,
+        3,
+        7
+      ]
+    ],
+    "replacement_right": [
+      [
+        2,
+        -1,
+        -3,
+        -4
+      ],
+      [
+        4,
+        8,
+        4,
+        8
+      ]
+    ],
+    "target": [
+      [
+        2,
+        1,
+        -3,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "variation_slot": 0
+  },
+  "cases": 12,
+  "positive_shared_witness_example": [
+    {
+      "L": [
+        [
+          1,
+          -2,
+          -4,
+          -3
+        ],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ],
+      "R": [
+        [
+          2,
+          4,
+          -3,
+          -1
+        ],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ],
+      "adjacent_cells": [
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          4,
+          3,
+          3
+        ]
+      ],
+      "depth": 2,
+      "id": "c20618fdccd38b8df00601e713ee5507736c5a48c367eed980598d452ef0a3a6",
+      "left": [
+        1,
+        8
+      ],
+      "relative": [
+        [
+          2,
+          -4,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "right": [
+        5,
+        12
+      ],
+      "slot": 0
+    }
+  ],
+  "scope": "direct materialized level-two and level-three patch contacts on predeclared 12 points; no closure scan"
+}

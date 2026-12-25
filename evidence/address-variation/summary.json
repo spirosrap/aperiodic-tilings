@@ -1,0 +1,14 @@
+{
+  "active_obligation_instances": 292,
+  "covered": 12,
+  "new_exclusions": 10,
+  "obligation_keys": 48,
+  "selected_witnesses": 80,
+  "shared_all_12_obligations": 13,
+  "single_witness_covers_active_slots": 38,
+  "slots": 12,
+  "witness_depth_counts": {
+    "2": 58,
+    "3": 22
+  }
+}

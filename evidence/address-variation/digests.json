@@ -1,0 +1,12 @@
+{
+  "evidence/address-variation/address-guards.json": "2c270c79565246c2a07fcf6a2eefdb45f8b991bdaecd57f45c09ec63db42c803",
+  "evidence/address-variation/broken-address.json": "35c0282253884e6bf0745edd4f5a0d2d63b388e24c72ab24ba9af34635f6d51e",
+  "evidence/address-variation/cases.json": "be39240d1654c0b7f66ddf91293dd7c47a721edba659226898bc6d4e85179272",
+  "evidence/address-variation/derive.log": "701742914bf893504fb25ff40f19e14075e6b11e57f0e8ee36a94cb9a5635310",
+  "evidence/address-variation/independent-check.json": "e59193fae32c2b944d2cd8c1879cc8826cd5ef05c6c9b09180ca32152ac95514",
+  "evidence/address-variation/manifest.json": "59d441e8948ca841d368fbb3e02bfb655776585cdb713d1ef23e23a823cef575",
+  "evidence/address-variation/summary.json": "686222295208720f72fb3742f866a4dc7e252806ea6493b70962f8bbaa32751c",
+  "evidence/address-variation/verify.log": "cb1716c87bdea33bc6e815f7faf7545ee4824b50c46a74c4b5c06f9ec27baed5",
+  "experiments/address_variation_witnesses.py": "c272761f218edeb997c73beb710445f754a698673306858aaa40393df5eedaec",
+  "experiments/verify_address_variation.py": "2d5cdd32fffb2c7252e4831ec30ef5300d903b7437069ef89acf9368f4a4a481"
+}

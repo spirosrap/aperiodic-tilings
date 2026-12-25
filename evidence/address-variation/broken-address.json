@@ -1,0 +1,239 @@
+{
+  "baseline_slot": 2,
+  "failed_actual_relative": [
+    [
+      3,
+      -1,
+      4,
+      2
+    ],
+    [
+      0,
+      4,
+      -4,
+      0
+    ]
+  ],
+  "failed_left_anchor": [
+    8,
+    0,
+    4,
+    4
+  ],
+  "failed_right_anchor": [
+    4,
+    0,
+    4,
+    8
+  ],
+  "old_witness": {
+    "covered_slots": [
+      2,
+      7
+    ],
+    "depth": 2,
+    "evaluations": [
+      {
+        "H_left": [
+          -2,
+          4,
+          -1,
+          -3
+        ],
+        "H_right": [
+          -4,
+          2,
+          -1,
+          3
+        ],
+        "anchor": [
+          8,
+          0,
+          4,
+          4
+        ],
+        "required": [
+          [
+            1,
+            4,
+            -3,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "slot": 2
+      },
+      {
+        "H_left": [
+          -2,
+          4,
+          -1,
+          -3
+        ],
+        "H_right": [
+          -2,
+          4,
+          -3,
+          1
+        ],
+        "anchor": [
+          8,
+          0,
+          4,
+          4
+        ],
+        "required": [
+          [
+            3,
+            2,
+            -1,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "slot": 7
+      }
+    ],
+    "guard_slots": [
+      2,
+      7
+    ],
+    "left": [
+      9,
+      11
+    ],
+    "right": [
+      10,
+      11
+    ]
+  },
+  "outer_v": [
+    0,
+    1,
+    0,
+    0
+  ],
+  "reason": "anchor equality",
+  "replacement": {
+    "covered_slots": [
+      0,
+      8
+    ],
+    "depth": 3,
+    "evaluations": [
+      {
+        "H_left": [
+          1,
+          -2,
+          3,
+          -4
+        ],
+        "H_right": [
+          2,
+          -1,
+          -3,
+          -4
+        ],
+        "anchor": [
+          4,
+          8,
+          4,
+          8
+        ],
+        "required": [
+          [
+            2,
+            1,
+            -3,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "slot": 0
+      },
+      {
+        "H_left": [
+          1,
+          -2,
+          3,
+          -4
+        ],
+        "H_right": [
+          4,
+          -3,
+          -1,
+          -2
+        ],
+        "anchor": [
+          4,
+          8,
+          4,
+          8
+        ],
+        "required": [
+          [
+            4,
+            3,
+            -1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "slot": 8
+      }
+    ],
+    "guard_slots": [
+      0,
+      8
+    ],
+    "left": [
+      0,
+      1,
+      6
+    ],
+    "right": [
+      1,
+      14,
+      7
+    ]
+  },
+  "state": [
+    0,
+    2
+  ],
+  "target_required": [
+    [
+      2,
+      1,
+      -3,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "variation_slot": 0
+}
