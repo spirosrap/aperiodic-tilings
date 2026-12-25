@@ -48,6 +48,10 @@ The next sufficient constraint eliminated **152 of the 200** cyclic-family survi
 
 The 48 remaining assignments all have singleton child frames with a common 4-cycle or its inverse. Enlarge the restricted parent-frame group to the 32 proper signed cyclic rotations: **all 48 eliminated**, independently replayed explicit 4–13-step offset certificates. Thus all 6,912 in the specified cyclic family are now covered by sufficient rejection filters; this reproduces the previously reported negative family result, not universal nonexistence. See [derivation and evidence](notes/cyclic-closure-filter.md).
 
+## Complete cyclic-invariant fixed-center family
+
+The upstream enumerator fixes the zero-index outer child to identity, in addition to the translated central child. Relaxing the outer restriction permits its half-turn as well under cyclic invariance. The second 6,912-table branch was fully rejected, including 196 short hard-case certificates. Hence **13,824/13,824** fixed-center homochiral cyclic-invariant assignments fail C1. [Exact scope and reproduction](notes/complete-cyclic-invariant-family.md).
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

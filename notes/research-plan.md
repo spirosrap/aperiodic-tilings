@@ -18,6 +18,8 @@ Kamenetsky's specific finite question: with the central child translated and 15 
 
 9. Found shared cyclic orientation structure and [eliminated all 48 hard cases](cyclic-closure-filter.md), completing the finite cyclic-symmetry benchmark with short certificates.
 
+10. Relaxed the upstream identity restriction on the zero-index outer child to the only other cyclic-invariant even permutation. [Both complete fixed-center cyclic-invariant branches](complete-cyclic-invariant-family.md) now fail C1: 13,824 distinct tables, including 196 additional short hard-case certificates.
+
 ## Candidate next work (not yet performed)
 1. Encode necessary survival constraints from the central-inversion obstruction in SAT/SMT. Every axis must lack at least one required contact, even at level two. Solve that residual constraint problem, then test surviving candidates against full closure.
 2. Test restrictions to coordinate slices and conjugation-invariant subfamilies; compare the published D4, Z2×Z2, Z4, and 3D lift failures. Do not assume a slice inherits the entire marked rule without proof.
