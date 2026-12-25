@@ -14,6 +14,10 @@ Kamenetsky's specific finite question: with the central child translated and 15 
 
 7. Generalized the [central-inversion obstruction](central-inversion-filter.md) to any qualifying axis and any allowed seed contacts; rejected all 1,000 uniformly sampled assignments using small substitution patches.
 
+8. Restricted eight-diagonal coarsening closure eliminated [152 of 200 cyclic-family hard cases](diagonal-closure-filter.md), independently replayed all short certificates; 48 remain inconclusive.
+
+9. Found shared cyclic orientation structure and [eliminated all 48 hard cases](cyclic-closure-filter.md), completing the finite cyclic-symmetry benchmark with short certificates.
+
 ## Candidate next work (not yet performed)
 1. Encode necessary survival constraints from the central-inversion obstruction in SAT/SMT. Every axis must lack at least one required contact, even at level two. Solve that residual constraint problem, then test surviving candidates against full closure.
 2. Test restrictions to coordinate slices and conjugation-invariant subfamilies; compare the published D4, Z2×Z2, Z4, and 3D lift failures. Do not assume a slice inherits the entire marked rule without proof.

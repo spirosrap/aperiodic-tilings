@@ -40,6 +40,14 @@ A face-local witness scheme excludes **3,869,835,264** assignments from C1, by c
 
 A single qualifying axis is enough to force an offset by the same three-step proof, without requiring all eight face contacts to be one inverse pair. On 1,000 uniformly sampled assignments, 988 were rejected from two-level patches and 12 more from three-level patches, taking about 10.7 seconds including regression checks. This is strong empirical coverage, not an exhaustive percentage. Exhaustively across the specified cyclic Z4 family, 6,712 of 6,912 were rejected; 200 were inconclusive. The D4 and Klein-four families were fully rejected. See [proof and filter](notes/central-inversion-filter.md) and [script](experiments/central_inversion_filter.py).
 
+## Hard-case benchmark: restricted diagonal closure
+
+The next sufficient constraint eliminated **152 of the 200** cyclic-family survivors, with every rejection verified by a 4–15-step exact contact certificate. Combined rejection: **6,864/6,912 (99.3056%)**, leaving 48 inconclusive. See [proof and reproduction](notes/diagonal-closure-filter.md).
+
+## Final cyclic-family benchmark
+
+The 48 remaining assignments all have singleton child frames with a common 4-cycle or its inverse. Enlarge the restricted parent-frame group to the 32 proper signed cyclic rotations: **all 48 eliminated**, independently replayed explicit 4–13-step offset certificates. Thus all 6,912 in the specified cyclic family are now covered by sufficient rejection filters; this reproduces the previously reported negative family result, not universal nonexistence. See [derivation and evidence](notes/cyclic-closure-filter.md).
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

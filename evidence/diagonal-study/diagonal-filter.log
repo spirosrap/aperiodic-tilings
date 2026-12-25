@@ -1,0 +1,30 @@
+geometry ((0, 1, 2, 3), (1, 1, 1, 1)) 2710
+geometry ((0, 1, 2, 3), (1, 1, -1, -1)) 2710
+geometry ((0, 1, 2, 3), (1, -1, 1, -1)) 2710
+geometry ((0, 1, 2, 3), (1, -1, -1, 1)) 2710
+geometry ((0, 1, 2, 3), (-1, 1, 1, -1)) 2710
+geometry ((0, 1, 2, 3), (-1, 1, -1, 1)) 2710
+geometry ((0, 1, 2, 3), (-1, -1, 1, 1)) 2710
+geometry ((0, 1, 2, 3), (-1, -1, -1, -1)) 2676
+{'tested': 1, 'rejected': 1} 2.83
+{'tested': 10, 'rejected': 10} 3.53
+{'tested': 20, 'rejected': 20} 4.91
+{'tested': 30, 'rejected': 30} 5.65
+{'tested': 40, 'rejected': 40} 7.52
+{'tested': 50, 'rejected': 50} 8.98
+{'tested': 60, 'rejected': 54, 'survived': 6} 9.74
+{'tested': 70, 'rejected': 54, 'survived': 16} 11.26
+{'tested': 80, 'rejected': 58, 'survived': 22} 12.55
+{'tested': 90, 'rejected': 66, 'survived': 24} 13.62
+{'tested': 100, 'rejected': 76, 'survived': 24} 14.95
+{'tested': 110, 'rejected': 86, 'survived': 24} 16.44
+{'tested': 120, 'rejected': 96, 'survived': 24} 17.25
+{'tested': 130, 'rejected': 106, 'survived': 24} 18.38
+{'tested': 140, 'rejected': 111, 'survived': 29} 19.65
+{'tested': 150, 'rejected': 114, 'survived': 36} 20.76
+{'tested': 160, 'rejected': 117, 'survived': 43} 21.89
+{'tested': 170, 'rejected': 122, 'survived': 48} 23.03
+{'tested': 180, 'rejected': 132, 'survived': 48} 24.18
+{'tested': 190, 'rejected': 142, 'survived': 48} 25.29
+{'tested': 200, 'rejected': 152, 'survived': 48} 26.11
+FINAL {'tested': 200, 'rejected': 152, 'survived': 48} 26.12

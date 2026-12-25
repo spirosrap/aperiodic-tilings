@@ -1,0 +1,15 @@
+proper signed cyclic frames 32 templates 86652 seconds 7.15
+{'tested': 1, 'rejected': 1} 10.89
+{'tested': 4, 'rejected': 4} 10.93
+{'tested': 8, 'rejected': 8} 13.16
+{'tested': 12, 'rejected': 12} 13.22
+{'tested': 16, 'rejected': 16} 15.19
+{'tested': 20, 'rejected': 20} 17.12
+{'tested': 24, 'rejected': 24} 17.2
+{'tested': 28, 'rejected': 28} 19.28
+{'tested': 32, 'rejected': 32} 21.5
+{'tested': 36, 'rejected': 36} 21.62
+{'tested': 40, 'rejected': 40} 23.68
+{'tested': 44, 'rejected': 44} 25.7
+{'tested': 48, 'rejected': 48} 25.79
+FINAL {'tested': 48, 'rejected': 48} 25.79

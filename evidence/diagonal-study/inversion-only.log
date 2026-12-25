@@ -1,0 +1,23 @@
+geometry ((0, 1, 2, 3), (-1, -1, -1, -1)) 2676
+generation seconds 0.19171049998840317
+{'tested': 10} 0.67
+{'tested': 20} 1.13
+{'tested': 30} 1.59
+{'tested': 40} 2.05
+{'tested': 50} 2.47
+{'tested': 60} 2.93
+{'tested': 70} 3.39
+{'tested': 80} 3.85
+{'tested': 90} 4.31
+{'tested': 100} 4.76
+{'tested': 110} 5.22
+{'tested': 120} 5.68
+{'tested': 130} 6.15
+{'tested': 140} 6.58
+{'tested': 150} 7.04
+{'tested': 160} 7.5
+{'tested': 170} 7.97
+{'tested': 180} 8.41
+{'tested': 190} 8.9
+{'tested': 200} 9.43
+FINAL {'tested': 200} 9.43
