@@ -1,0 +1,103 @@
+{
+  "anchors": [
+    96,
+    104,
+    108,
+    116
+  ],
+  "code_sha256": {
+    "audit_cyclic_independent.py": "d7cf3133b57a209db5eb0a37e7d37630bd96a048faea5bc5a48006bc3e16eb78",
+    "audit_singleton_relaxation.py": "d98f54642384d307c35035bef790d409332e963a16c8e8b4fe2e4b1f29be31e5",
+    "fast_diagonal_exact.py": "b5ba0dcdc8135bdc3412de15e8f1d5e9144fa1cf55dc437c5b69173a7eb93572",
+    "four_hard_bases_pilot.py": "d592304b40dd8c7edfa112f328a6c0bf511c171ebe76cb2c030699567cce90b3",
+    "full_singleton_relaxation.py": "571659570368ed5bbdec616a3027ed5fe397a2aeaf5b1a9295fb399f2bf6aa77",
+    "independent_singletons_pilot.py": "c7286f95ca51b6a78d9b7632c571045da745a238fb3479e6be7efb07f9554da1",
+    "replay_four_hard_bases.py": "8be8f88982ff89e8c981f0a2d94104732aa2936a477580574a6dfa34a8a4e4ee",
+    "replay_independent_singletons_pilot.py": "b432901c7ff035188db2394add16663a6b55c090c828cca34534e77eef530b2c"
+  },
+  "distinct_source_bases": 128,
+  "excluded_anchors": [
+    0,
+    6109
+  ],
+  "full_c1_trigger": "only first restricted-inconclusive table; separate 300 s budget",
+  "membership_counts": {
+    "cyclic_control": 8,
+    "new_off_halfturn": 1056,
+    "strict_control": 88
+  },
+  "pilot_size": 1152,
+  "raw_family_size": 1990656,
+  "selected_source_records": [
+    {
+      "base_index": 96,
+      "branch": "identity",
+      "index": 2117,
+      "slot": 5,
+      "stage": "diagonal",
+      "table_id": "36bae633bfd848ac38d62b6b5178cd01b7ba6e7a6286ed2fcc67b2d53c14e306"
+    },
+    {
+      "base_index": 96,
+      "branch": "halfturn",
+      "index": 2128,
+      "slot": 5,
+      "stage": "diagonal",
+      "table_id": "9f4817b9d46898875d36fe8b5f8283bb5c2fc815cc48afc85e8c1a5fdedb81d1"
+    },
+    {
+      "base_index": 104,
+      "branch": "identity",
+      "index": 2293,
+      "slot": 5,
+      "stage": "diagonal",
+      "table_id": "0d67efb4bad717cb581f7549d7f1524f7381fe160187b08ee96ae18f23a2f96c"
+    },
+    {
+      "base_index": 104,
+      "branch": "halfturn",
+      "index": 2304,
+      "slot": 5,
+      "stage": "diagonal",
+      "table_id": "f7352ae75f55ac6f84e53300e1570d461e2b7ae0571b3deb187b0e4a2190a262"
+    },
+    {
+      "base_index": 108,
+      "branch": "identity",
+      "index": 2381,
+      "slot": 5,
+      "stage": "diagonal",
+      "table_id": "793b952058cf1c098bc78aa498e7acef79e8e68e89a04fbaca3296d2afe6c35e"
+    },
+    {
+      "base_index": 108,
+      "branch": "halfturn",
+      "index": 2392,
+      "slot": 5,
+      "stage": "diagonal",
+      "table_id": "5254a515ad0361be4367f2972cce8b54fca303241e90e341e4b37cf64b4cd51e"
+    },
+    {
+      "base_index": 116,
+      "branch": "identity",
+      "index": 2557,
+      "slot": 5,
+      "stage": "diagonal",
+      "table_id": "4e09b656448991ea722cccf40b62ef3929601095256a1569959d40e323de35b7"
+    },
+    {
+      "base_index": 116,
+      "branch": "halfturn",
+      "index": 2568,
+      "slot": 5,
+      "stage": "diagonal",
+      "table_id": "4ed13eff696bb48e3eaa8ca0ea8a67570c30738fafcda609bd1941fa7ebc5c8a"
+    }
+  ],
+  "selection_rule": "four smallest distinct indices among saved strict diagonal-stage records excluding 0,6109",
+  "selection_source_sha256": "0f90cf69bcff5f0abf2332af3f3975965488aafe2f3b3f3962bfd4b3e8bb3b02",
+  "source_diagonal_records": 256,
+  "source_records": 152064,
+  "tables_sha256": "a86f125431b9418d07f866a6ac390c16d39fee689304ebc7bd68829d3cff2cd0",
+  "wall_time_budget_seconds": 300
+}

@@ -1,0 +1,11 @@
+CORRUPTION CONTROL PASS empty seed language
+CORRUPTION CONTROL PASS missing odd terminal
+REPLAY 144 {'inversion-depth2': 140, 'diagonal': 4}
+REPLAY 288 {'inversion-depth2': 280, 'diagonal': 8}
+REPLAY 432 {'inversion-depth2': 420, 'diagonal': 12}
+REPLAY 576 {'inversion-depth2': 560, 'diagonal': 16}
+REPLAY 720 {'inversion-depth2': 700, 'diagonal': 20}
+REPLAY 864 {'inversion-depth2': 840, 'diagonal': 24}
+REPLAY 1008 {'inversion-depth2': 980, 'diagonal': 28}
+REPLAY 1152 {'inversion-depth2': 1120, 'diagonal': 32}
+PASS independent replay {'inversion-depth2': 1120, 'diagonal': 32} coverage 1152 rejected proof count 1152 seconds 17.229

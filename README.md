@@ -76,6 +76,10 @@ Free the frames at $e_0$ and $e_2$ independently, retaining the other constraint
 
 [Reproducible research handoff (26 December 2026)](notes/phase-handoff.md): exact model, disjoint family accounting, controls, shared checker dependencies, proof obligations from C1 through physical realization, and one proposed bounded next test. **1,824,240 tables remain untested**, with no C1-passing 4D table or new tiling established. No additional scan was run for this handoff.
 
+## Four additional hard bases (bounded pilot)
+
+The preselected bases 96, 104, 108 and 116 in both branches gave **1,152** independently replayed exclusions (1,056 new off-half-turn tables, 96 earlier controls). No restricted survivor or C1 pass. All eight blocks have the same four inversion survivors; their diagonal proofs share a four-child odd-offset obstruction. [Selection, proof structure, exact counts, controls and replayable artifacts](notes/four-hard-bases-pilot.md). The remaining **1,823,184** tables are untested across these studies; the batch stops here.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 
