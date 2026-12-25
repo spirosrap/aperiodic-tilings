@@ -1,0 +1,25 @@
+# Research question and next steps
+
+## Target
+Kamenetsky's specific finite question: with the central child translated and 15 outer children chosen homochirally, does a full-frame marking of C4 exist with exact coarsening closure C1? If found, test facet tightness C2 and the two-shell unique-parent and presence checks C3. A physical unmarked polyhedral construction needs further proof of geometric realization and lattice registration.
+
+## Completed
+1. Visual Hat primer, exact coordinates and introductory proofs.
+2. Visual chair primer, derivation of the rep-tile and frames.
+3. Re-executed the 3D certificate (0.8s, no propagation shortcut or search cutoff).
+4. Re-executed the 4D canonical failure (16.28s, 39,972 offsets).
+5. Extracted and directly checked an explicit offset witness using exact integer cells and all 256 child-pair checks.
+
+## Candidate next work (not yet performed)
+1. Analyze the first newly admitted 4D poses and how they enable the offset witness. Determine whether a necessary condition for C1 can be proved.
+2. Test restrictions to coordinate slices and conjugation-invariant subfamilies; compare the published D4, Z2×Z2, Z4, and 3D lift failures. Do not assume a slice inherits the entire marked rule without proof.
+3. If a necessary condition is correct, encode it in a constraint solver or branch-and-bound search; validate pruning on the complete 3D small search first. Record scope, completeness, and resource costs.
+4. Only test C2 and C3 after a candidate passes C1 exactly. If no candidate survives a bounded family, label the family and proof or search limits; no universal impossibility claim.
+
+## Literature / novelty
+- [Hat](https://arxiv.org/abs/2303.10798), [Spectre](https://arxiv.org/abs/2305.17743).
+- [Tsiokos, Chair44](https://arxiv.org/abs/2609.19214) and [Kamenetsky](https://arxiv.org/abs/2610.00916).
+- [Goodman-Strauss odd prime dimensions](https://arxiv.org/abs/2612.27578): separate constructions, not 4D.
+- [JACKIE / all-dimensions source and mechanical report](https://github.com/jconorgrogan/palomar-chair-verification): author-reported successful Lean compilation; reported independent preflight budget exhausted before final statement comparison / external kernel verification. The strong full-symmetry claim is separate. This notebook does not audit JACKIE; a proposed physical 4D tile is not a solution to the specific frame-marked chair question.
+
+Study source statements precisely before claiming novelty. C1-failure data are local obstructions, not proof that a local patch extends globally.

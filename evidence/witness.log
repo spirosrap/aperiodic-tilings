@@ -1,0 +1,4 @@
+Iteration 0: 46 -> 158
+Iteration 1: 158 -> 3354
+OFFSET WITNESS (((0, 1, 2, 3), (-1, -1, -1, -1)), (0, 1, 1, 1)) contacting child pairs 1 odd axes [1, 2, 3]
+Halved translation: (0.0, 0.5, 0.5, 0.5)

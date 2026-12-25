@@ -1,0 +1,13 @@
+=== N=3 H=trivial (|H|=1) tag=N3run frames={'0': (0, 1, 2), (0, 0, 0): (0, 1, 2), (0, 0, 1): (0, 2, 1), (0, 1, 0): (2, 1, 0), (0, 1, 1): (1, 2, 0), (1, 0, 0): (1, 0, 2), (1, 0, 1): (0, 1, 2), (1, 1, 0): (2, 0, 1)}
+  closure it0: |P|=30 supertile poses=44 new=14
+  closure it1: |P|=44 supertile poses=44 new=0
+  closure: closed sizes=[30, 30, 44]
+  supertile poses == 2P*: True
+  |P*|=44 |F*|=135 touching=2388 |P_F*|=44 tight=True (0s)
+  enclosures: 33
+    0/33 {'enclosures': 33, 'live': 1, 'dead': 0, 'U_fail': 0, 'Pr_checks': 1, 'Pr_fail': 0, 'Pr_joint_dead': 0, 'Pr_joint_live': 1, 'typeA': 0, 'typeB': 1} (0s)
+  Claim1: {'enclosures': 33, 'live': 15, 'dead': 18, 'U_fail': 0, 'Pr_checks': 14, 'Pr_fail': 0, 'Pr_joint_dead': 0, 'Pr_joint_live': 14, 'typeA': 1, 'typeB': 14, 'limit': 0, 'time': 0.42740726470947266}
+=== N3run: CERTIFIED=True  (1s)
+real 0.80
+user 0.74
+sys 0.02

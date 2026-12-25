@@ -1,0 +1,39 @@
+# Aperiodic tilings: from the Hat to higher-dimensional chairs
+
+An exploratory research notebook by Spiros Raptis. The goal is to understand the mathematical mechanism of aperiodic monotiles, reproduce published finite certificates, and explore the specific open frame-marking problem for the four-dimensional chair. **No new aperiodic monotile, general existence theorem, or Lean proof is claimed.**
+
+## Start here
+- [Research notebook website](https://spirosrap.github.io/aperiodic-tilings/)
+- [Interactive Hat mathematics primer](https://spirosrap.github.io/aperiodic-tilings/hat.html)
+- [Chair tiling mathematics and Q&A](https://spirosrap.github.io/aperiodic-tilings/chair.html)
+- [Six-page visual chair guide (PDF)](docs/chair-tilings.pdf)
+- [Questions and conceptual notes](notes/questions.md)
+- [Research scope and next experiments](notes/research-plan.md)
+
+## Reproduced on 25 December 2026
+
+Pinned upstream: [D. Kamenetsky, Monotile-RN](https://github.com/dimkadimon/Monotile-RN/tree/b174f72a00bf542e06274ce81aa9041e99b3e23f), [paper arXiv:2610.00916](https://arxiv.org/abs/2610.00916).
+
+| Check | 3D marked chair | 4D canonical assignment |
+|---|---|---|
+| Coarsening closure | 30 → 44 → 44 (exact) | 46 → 158 → 3,354 → 39,972 offsets |
+| Facet tightness | 135 triples; 44 of 2,388 poses | Not reached |
+| Enclosure analysis | 33 total; 15 live; unique parent in all 15 | Not reached |
+| Search limits | 0 | Not applicable |
+| Mac M4 runtime | 0.80 s, propagation disabled | 16.28 s |
+| Outcome | CERTIFIED=True | C1 fails for this assignment |
+
+A concrete offset witness is recorded: two 16-child supertiles, relative frame −I₄ and translation (0,1,1,1), have disjoint cells and exactly one permitted contacting child pair under the expanded language. Halving the translation gives (0,½,½,½), breaking lattice registration. See [witness data](evidence/4d-offset-witness.json). This is not a counterexample to the general 4D existence problem.
+
+### Reproduce
+Requires Python 3 and Git. No numerical packages needed.
+```bash
+bash experiments/reproduce.sh
+```
+The script clones the pinned upstream, runs the exact 3D certificate without the propagation shortcut, then the canonical 4D closure and witness. It saves new logs in .work; the committed [evidence](evidence/) is from the initial replay. The computation corroborates the published marked, lattice-registered certificate, not an independent proof of every claim in the paper.
+
+## Scope
+The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
+
+## Attribution
+Original Hat: Smith, Myers, Kaplan, Goodman-Strauss, [An aperiodic monotile](https://arxiv.org/abs/2303.10798). Original illustration CC BY 4.0; geometry from [hatviz](https://github.com/isohedral/hatviz), license retained. Chair figures: D. Kamenetsky, [arXiv:2610.00916](https://arxiv.org/abs/2610.00916), CC BY 4.0. Upstream code MIT; see licenses/. This repository links to and runs the original code rather than re-publishing it wholesale.
