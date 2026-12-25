@@ -36,6 +36,10 @@ The script clones the pinned upstream, runs the exact 3D certificate without the
 
 A face-local witness scheme excludes **3,869,835,264** assignments from C1, by counting 108 eight-frame skeletons with seven unconstrained children. This is only ~0.0000251% of the full search space. See [derivation and scope](notes/face-obstruction.md), [script](experiments/face_obstruction.py), and [log](evidence/face-obstruction.log). No literature novelty claimed.
 
+## General central-inversion filter
+
+A single qualifying axis is enough to force an offset by the same three-step proof, without requiring all eight face contacts to be one inverse pair. On 1,000 uniformly sampled assignments, 988 were rejected from two-level patches and 12 more from three-level patches, taking about 10.7 seconds including regression checks. This is strong empirical coverage, not an exhaustive percentage. See [proof and filter](notes/central-inversion-filter.md) and [script](experiments/central_inversion_filter.py).
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

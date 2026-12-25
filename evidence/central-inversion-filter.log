@@ -1,0 +1,4 @@
+sample 1000 seed 101 canonical witness (0, 0, 0)
+counts: {'level2': 988, 'level3': 12} elapsed: 10.685 seconds
+filter times: {2: 1.0274362722411752, 3: 0.25022700004046783}
+remaining (not proved C1-pass): 0

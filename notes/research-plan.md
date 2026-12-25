@@ -12,8 +12,10 @@ Kamenetsky's specific finite question: with the central child translated and 15 
 
 6. Traced the canonical offset through two closure expansions and a level-3 seed; counted a [face-local rejection family](face-obstruction.md) of 3,869,835,264 full assignments.
 
+7. Generalized the [central-inversion obstruction](central-inversion-filter.md) to any qualifying axis and any allowed seed contacts; rejected all 1,000 uniformly sampled assignments using small substitution patches.
+
 ## Candidate next work (not yet performed)
-1. Extend the proven face-local obstruction to other seed paths and offset configurations. Measure disjoint union coverage of rejection families.
+1. Encode necessary survival constraints from the central-inversion obstruction in SAT/SMT. Every axis must lack at least one required contact, even at level two. Solve that residual constraint problem, then test surviving candidates against full closure.
 2. Test restrictions to coordinate slices and conjugation-invariant subfamilies; compare the published D4, Z2×Z2, Z4, and 3D lift failures. Do not assume a slice inherits the entire marked rule without proof.
 3. If a necessary condition is correct, encode it in a constraint solver or branch-and-bound search; validate pruning on the complete 3D small search first. Record scope, completeness, and resource costs.
 4. Only test C2 and C3 after a candidate passes C1 exactly. If no candidate survives a bounded family, label the family and proof or search limits; no universal impossibility claim.
