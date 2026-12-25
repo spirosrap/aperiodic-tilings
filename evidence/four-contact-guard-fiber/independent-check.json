@@ -1,0 +1,168 @@
+{
+  "boundary_controls": [
+    {
+      "G": [
+        -1,
+        -2,
+        3,
+        4
+      ],
+      "T": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "face_cell_pairs": 16,
+      "face_owner_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "lower_dimensional_cell_pairs": 284,
+      "volume_cell_pairs": 0
+    },
+    {
+      "G": [
+        -1,
+        -2,
+        3,
+        4
+      ],
+      "T": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "face_cell_pairs": 16,
+      "face_owner_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "lower_dimensional_cell_pairs": 284,
+      "volume_cell_pairs": 0
+    },
+    {
+      "G": [
+        -1,
+        -2,
+        3,
+        4
+      ],
+      "T": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "face_cell_pairs": 0,
+      "face_owner_pairs": [],
+      "lower_dimensional_cell_pairs": 100,
+      "volume_cell_pairs": 0
+    },
+    {
+      "G": [
+        -1,
+        -2,
+        3,
+        4
+      ],
+      "T": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "face_cell_pairs": 112,
+      "face_owner_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "lower_dimensional_cell_pairs": 772,
+      "volume_cell_pairs": 16
+    }
+  ],
+  "covered": 384,
+  "elapsed_seconds": 3.192,
+  "membership": {
+    "cyclic": 96,
+    "off_halfturn": 192,
+    "strict": 96
+  },
+  "new_off_halfturn": 176,
+  "previous_off_halfturn": 16
+}

@@ -1,0 +1,11 @@
+{
+  "evidence/four-contact-guard-fiber/guard-proof.json": "0b11a437d16103b49cbd2ad12ee2c655dc5f47fd7c45c0a7fe9dc9e6262af13b",
+  "evidence/four-contact-guard-fiber/independent-check.json": "1708209e2e09399eb921af860d0d6d7a72141ad99694bde24cd58283ba7a3f54",
+  "evidence/four-contact-guard-fiber/manifest.json": "419f1d92b149c4766f729b12c8fac752dab9a6efd242912db6b6fb5c2c3e4d02",
+  "evidence/four-contact-guard-fiber/prepare.log": "28845e41a049430d69fcfe56de438b6211ebb7cccb463762be0a11f7c819b2ae",
+  "evidence/four-contact-guard-fiber/prove.log": "ee15b62e6ce5a04ddb11ae90154b484dd7d806748fcb0573b6560d383c1bd6b5",
+  "evidence/four-contact-guard-fiber/summary.json": "88556370a0830f8e5ded5b73c6a9af32dd05bcc426a373acb49c9959fa01f330",
+  "evidence/four-contact-guard-fiber/verify.log": "5f2dfac479ec7fc0b3a28cd3ea264bfcf18fbe5223c3615dc20f14b5b9e8c590",
+  "experiments/four_contact_guard_fiber.py": "3d7e2a85320001d633e35fc5be75c931d3cfa698372a1f6e4e24528d4e67c974",
+  "experiments/verify_four_contact_guard_fiber.py": "29c0e3834608bbfddc9cd26f5a7f1918fe9077aae66be986ce87478afa98db7d"
+}

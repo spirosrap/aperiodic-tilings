@@ -80,6 +80,10 @@ Free the frames at $e_0$ and $e_2$ independently, retaining the other constraint
 
 The preselected bases 96, 104, 108 and 116 in both branches gave **1,152** independently replayed exclusions (1,056 new off-half-turn tables, 96 earlier controls). No restricted survivor or C1 pass. All eight blocks have the same four inversion survivors; their diagonal proofs share a four-child odd-offset obstruction. [Selection, proof structure, exact counts, controls and replayable artifacts](notes/four-hard-bases-pilot.md). The remaining **1,823,184** tables are untested across these studies; the batch stops here.
 
+## Four-contact guarded prerequisite proof
+
+On a precisely specified **384-table fiber**, a uniform two-round schedule of 19 aligned parents forces the terminal four-contact contradiction from level-three seeds. Finite guards were exhaustively checked and independently reconstructed, including the closed-boundary and half-integer controls. This adds 176 new conditional C1 exclusions; 1,823,008 tables remain untested across the larger family. [Exact fiber, proof, controls and evidence](notes/four-contact-guard-fiber.md). No broader scan or tiling theorem.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

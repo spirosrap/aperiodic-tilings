@@ -1,0 +1,16 @@
+{
+  "covered": 384,
+  "domain_per_stratum": 48,
+  "elapsed_seconds": 2.573,
+  "even_templates": 19,
+  "membership": {
+    "cyclic": 96,
+    "off_halfturn": 192,
+    "strict": 96
+  },
+  "new_off_halfturn": 176,
+  "previous_off_halfturn": 16,
+  "seed_level": 3,
+  "strata": 8,
+  "tested_parameter_points": 384
+}
