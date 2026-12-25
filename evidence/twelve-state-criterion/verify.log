@@ -1,0 +1,13 @@
+BOUNDARY PASS (0, 1) 1 panels 16 pairs 4
+BOUNDARY PASS (0, 1) 2 panels 32 pairs 4
+BOUNDARY PASS (0, 1) 4 panels 64 pairs 8
+BOUNDARY PASS (2, 0) 1 panels 16 pairs 4
+BOUNDARY PASS (2, 0) 2 panels 32 pairs 4
+BOUNDARY PASS (2, 0) 4 panels 64 pairs 8
+STRICTNESS CONTROL PASS compact still works, 19-pose first round fails at [[1, 0]]
+BROKEN REQUIRED SEED PASS aligned missing prerequisite [[0, 2]]
+MINIMAL SEED CONTROL PASS f04b8f0687 6 3 26
+MINIMAL SEED CONTROL PASS 9eca4728a5 6 3 26
+MINIMAL SEED CONTROL PASS 1c1874c3d7 8 4 34
+MINIMAL SEED CONTROL PASS a4601e0ca3 8 4 34
+PASS independent direct geometry and seeds for 768 saved tables

@@ -88,6 +88,10 @@ On a precisely specified **384-table fiber**, a uniform two-round schedule of 19
 
 The exact whole-family coordinate stabilizer is the four-element subgroup preserving the two singleton pairs. Its reflection transports the proved 384-table fiber to a disjoint 384-table fiber, producing 188 additional conditional C1 exclusions by symmetry (not a new scan). [Transport lemma, exact subgroup, independent positive and broken controls, IDs and reproducibility](notes/coordinate-conjugation-transport.md). Cumulative: 167,836 excluded, 1,822,820 unclassified. No C1 pass or tiling result.
 
+## Twelve-state double-sign prerequisite criterion
+
+A proved sufficient zero-translation seed condition on twelve ordered axis states recovers the four-contact obstruction via 4 → 2 → 1 parents. All 768 saved source/reflected tables satisfy it; selected proofs use 9–13 aligned steps, versus 19. An explicit reduced valid seed set separates the compact condition from the old guard; a broken required seed is also checked. [Geometry, quantifiers, finite controls and reproduction](notes/twelve-state-prerequisite.md). No new tables tested; cumulative counts unchanged.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

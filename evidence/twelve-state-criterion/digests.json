@@ -1,0 +1,10 @@
+{
+  "evidence/twelve-state-criterion/formula.log": "45975b019ae112d8e5d9991409e9f58bf634ccecacfc3d6999fb197ea77085f5",
+  "evidence/twelve-state-criterion/independent-check.json": "9c9a351877a54fe049286944867b8a03e26e2164789c2755e1c7c96aaabbc183",
+  "evidence/twelve-state-criterion/per-table.jsonl": "37e849dcc3a766081590c4bb70229882e5a64e70837044ce850b4221eeef78ac",
+  "evidence/twelve-state-criterion/strictness-and-broken.json": "edbe3a4f7d6dc455432379ca5ab2313ae33094f5470f6a8e2841d0938089896d",
+  "evidence/twelve-state-criterion/summary.json": "9aaa8eb4ab4e1c23d63b563b3251759adc53c7e54bf6e4aef2e42863aa35a1c6",
+  "evidence/twelve-state-criterion/verify.log": "5c4b24d86c4b36bc210f123dee519e5210e00162106c669875cde8415113c67c",
+  "experiments/twelve_state_criterion.py": "4bd7753d26689bce706be42ae75b8754544c79c4773a6ddeb73be32931395077",
+  "experiments/verify_twelve_state_criterion.py": "84e21fd8320bb03009b63224b783ffc3b07d0973185d20c0aa0198c48de8c21c"
+}

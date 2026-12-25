@@ -1,0 +1,222 @@
+{
+  "aligned_count": {
+    "9": 96,
+    "10": 192,
+    "11": 96,
+    "12": 288,
+    "13": 96
+  },
+  "all_12_state_guards": 768,
+  "boundary_controls": [
+    {
+      "lower_dimensional_pairs": 284,
+      "owner_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "scale": 1,
+      "state": [
+        0,
+        1
+      ],
+      "unit_panels": 16,
+      "volume_pairs": 0
+    },
+    {
+      "lower_dimensional_pairs": 568,
+      "owner_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "scale": 2,
+      "state": [
+        0,
+        1
+      ],
+      "unit_panels": 32,
+      "volume_pairs": 0
+    },
+    {
+      "lower_dimensional_pairs": 936,
+      "owner_pairs": [
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "scale": 4,
+      "state": [
+        0,
+        1
+      ],
+      "unit_panels": 64,
+      "volume_pairs": 0
+    },
+    {
+      "lower_dimensional_pairs": 284,
+      "owner_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "scale": 1,
+      "state": [
+        2,
+        0
+      ],
+      "unit_panels": 16,
+      "volume_pairs": 0
+    },
+    {
+      "lower_dimensional_pairs": 568,
+      "owner_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "scale": 2,
+      "state": [
+        2,
+        0
+      ],
+      "unit_panels": 32,
+      "volume_pairs": 0
+    },
+    {
+      "lower_dimensional_pairs": 936,
+      "owner_pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "scale": 4,
+      "state": [
+        2,
+        0
+      ],
+      "unit_panels": 64,
+      "volume_pairs": 0
+    }
+  ],
+  "broken_controls": [
+    "omit globally required but locally irrelevant inverse pair",
+    "omit compactly required inverse pair"
+  ],
+  "guard19_and_compact": 768,
+  "positive_minimal_seed_controls": 4,
+  "saved_second_round_covers_R1": 768,
+  "saved_tables_verified": 768,
+  "scope": "Saved tables and fixed 12-state geometry only; no new search or closure enumeration.",
+  "strict_seed_subset_cases": 766
+}
