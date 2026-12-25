@@ -56,6 +56,10 @@ The upstream enumerator fixes the zero-index outer child to identity, in additio
 
 [Read the full audit, exact model, allowed motions, completeness proof, controls and next test](notes/independent-cyclic-audit.md). A new checker with its own integer-cell geometry and signed-axis arithmetic independently enumerated all 13,824 tables, validated 13,428 inversion witnesses and replayed all 396 stored hard-case certificates; every count matched. A strict one-singleton-orbit relaxation around the 396 hard cyclic bases was then exhaustively piloted: 4,100 of 4,356 rejected, **256 inconclusive**, not tilings. See [audit evidence](evidence/independent-audit/).
 
+## Bounded-relaxation closure pilot
+
+All 256 previously inconclusive inversion survivors in the 4,356-table pilot fail the diagonal closure. The same witnesses also reject under the signed-cyclic superset. All chains independently replayed; all 86,652 signed-cyclic parent templates audited by direct geometry. Thus every table in the targeted pilot fails C1, not yet every table in the full 152,064-table relaxation. [Exact scope, proof and evidence](notes/relaxed-pilot-closure.md).
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

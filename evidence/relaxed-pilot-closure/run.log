@@ -1,0 +1,21 @@
+input 256 sha256 f9f31bd31782878e31b832f2bd79b08f1602c5e8cb81a5e9c3b0346f5d549aba
+diagonal proper parent frames 8 geometric templates 21646
+diagonal 16 {'rejected': 16} 5.6
+diagonal 32 {'rejected': 32} 9.2
+diagonal 48 {'rejected': 48} 12.0
+diagonal 64 {'rejected': 64} 15.4
+diagonal 80 {'rejected': 80} 20.1
+diagonal 96 {'rejected': 96} 23.0
+diagonal 112 {'rejected': 112} 26.7
+diagonal 128 {'rejected': 128} 30.3
+diagonal 144 {'rejected': 144} 33.1
+diagonal 160 {'rejected': 160} 36.5
+diagonal 176 {'rejected': 176} 40.1
+diagonal 192 {'rejected': 192} 43.0
+diagonal 208 {'rejected': 208} 46.7
+diagonal 224 {'rejected': 224} 50.5
+diagonal 240 {'rejected': 240} 53.7
+diagonal 256 {'rejected': 256} 56.6
+diagonal FINAL {'rejected': 256} seconds 56.563
+BRANCH COUNTS {('halfturn', 'diagonal', 'rejected'): 128, ('identity', 'diagonal', 'rejected'): 128}
+COMPLETE 256 diagonal rejects 256 cyclic rejects 0 inconclusive 0
