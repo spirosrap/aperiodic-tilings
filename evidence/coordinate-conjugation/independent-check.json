@@ -1,0 +1,200 @@
+{
+  "broken_controls": [
+    "omitted translation",
+    "omitted child-index relabelling"
+  ],
+  "geometry_controls": [
+    {
+      "aligned_poses": 19,
+      "g": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "seed_contacts": 104,
+      "source_id": "f04b8f0687c7096904ee79587a130656433876adf3c7f9c992a0c28befc64264",
+      "source_k": 0,
+      "source_stratum": [
+        0,
+        5,
+        1
+      ],
+      "source_terminal": [
+        [
+          -1,
+          -2,
+          3,
+          4
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_id": "9eca4728a53561deb1bbb578e6227a035dcedda6bec52d859dbc5e0c265078b0",
+      "target_terminal": [
+        [
+          -1,
+          2,
+          3,
+          -4
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "aligned_poses": 19,
+      "g": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "seed_contacts": 127,
+      "source_id": "54dc6a82ba44a1a7dfa9753bd8f330177fd76b125ed2f3b98ab22792cbef75da",
+      "source_k": 47,
+      "source_stratum": [
+        1,
+        10,
+        6
+      ],
+      "source_terminal": [
+        [
+          -1,
+          -2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_id": "6813a4afda63d73b87de0a23391c691ebff0e25d0c1d0f0a3cf7d515143b62d7",
+      "target_terminal": [
+        [
+          -1,
+          2,
+          3,
+          -4
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "aligned_poses": 19,
+      "g": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "seed_contacts": 118,
+      "source_id": "dd82807169cd9f7fef8eb0e742061cb8efb796ebd528ba45a7d16f49ca0bca31",
+      "source_k": 23,
+      "source_stratum": [
+        0,
+        10,
+        1
+      ],
+      "source_terminal": [
+        [
+          -1,
+          -2,
+          3,
+          4
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_id": "dd82807169cd9f7fef8eb0e742061cb8efb796ebd528ba45a7d16f49ca0bca31",
+      "target_terminal": [
+        [
+          1,
+          2,
+          -3,
+          -4
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "aligned_poses": 19,
+      "g": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "seed_contacts": 128,
+      "source_id": "fa00f9f3984fbf9b377a1112eeee749c25c9a210483e988da9a8084ee2e19c5c",
+      "source_k": 35,
+      "source_stratum": [
+        1,
+        5,
+        6
+      ],
+      "source_terminal": [
+        [
+          -1,
+          -2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target_id": "fa00f9f3984fbf9b377a1112eeee749c25c9a210483e988da9a8084ee2e19c5c",
+      "target_terminal": [
+        [
+          1,
+          2,
+          -3,
+          -4
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "new_exclusions": 188,
+  "outsider_controls": {
+    "outer-zero frame": 16,
+    "retained singleton relation": 4
+  },
+  "reflected_tables": 384,
+  "scope": "Pure coordinate membership/identity algebra; four explicit seed/parent proof controls only.",
+  "source_tables": 384
+}

@@ -1,0 +1,11 @@
+{
+  "evidence/coordinate-conjugation/independent-check.json": "e354c22bda9d15031b1f481271306a7cd0fb94b19f96de66b7664ea610c38b9d",
+  "evidence/coordinate-conjugation/outsider-controls.json": "ab7598896c5f8f34ce835fc2c8b2a2c4b4cfac61c6b688bcc050f3979e6cabb1",
+  "evidence/coordinate-conjugation/reflected-fiber.jsonl": "a9ef2ac1eacd0ab9a2dedf58c928c8797f836cf7347b1e91b97a51adea98bcb5",
+  "evidence/coordinate-conjugation/summary.json": "5ed666461acde33b1bdc7cf7c737214f2df016616bfb935df5f50429540d4849",
+  "evidence/coordinate-conjugation/transport-map.jsonl": "15e2fb162a152d7133d1e23274e25111a5175ead91c6361436d09131097e3338",
+  "evidence/coordinate-conjugation/transport.log": "1ea5463851a744f41e83009418ff750f74e724d38aa285a6f48872be69180a53",
+  "evidence/coordinate-conjugation/verify.log": "648affbd6d57188ab03cd00bf69c150065379394aa88cbcf062786e968ebe05d",
+  "experiments/coordinate_conjugation_transport.py": "ec626a79bcbde98e3d59288f222174439473d3a97146287d4d0dde4d89211d38",
+  "experiments/verify_coordinate_conjugation.py": "600e0b34250d7a039a03b320b02b0b640b3867984bfbfee5e6edd258724af09f"
+}

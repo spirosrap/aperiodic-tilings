@@ -1,0 +1,542 @@
+[
+  {
+    "e1": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "expected_e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "g": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "outer_zero": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "expected_e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "g": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "outer_zero": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "expected_e1": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "g": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "outer_zero": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "expected_e1": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "g": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "outer_zero": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "expected_e1": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "g": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "outer_zero": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "expected_e1": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "g": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "outer_zero": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "violated_constraint": "retained singleton relation"
+  },
+  {
+    "e1": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "expected_e1": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "g": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "outer_zero": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "expected_e1": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "g": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "outer_zero": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "violated_constraint": "retained singleton relation"
+  },
+  {
+    "e1": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "expected_e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "g": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "outer_zero": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "expected_e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "g": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "outer_zero": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "expected_e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "g": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "outer_zero": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "expected_e1": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "g": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "outer_zero": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "expected_e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "g": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "outer_zero": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "expected_e1": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "g": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "outer_zero": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "expected_e1": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "g": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "outer_zero": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "violated_constraint": "retained singleton relation"
+  },
+  {
+    "e1": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "expected_e1": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "g": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "outer_zero": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "expected_e1": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "g": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "outer_zero": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "expected_e1": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "g": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "outer_zero": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "expected_e1": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "g": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "outer_zero": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "violated_constraint": "outer-zero frame"
+  },
+  {
+    "e1": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "expected_e1": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "g": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "outer_zero": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "violated_constraint": "retained singleton relation"
+  }
+]
