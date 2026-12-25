@@ -68,6 +68,10 @@ All **152,064/152,064** tables rejected: 151,808 by inversion, 256 by diagonal c
 
 [Quantified C1/least-fixed-point definitions, one-sided soundness lemma, and complete eight-step trace of table 134419](notes/c1-rejection-implication.md). All 20 initial contacts used by this witness are explicitly located in a finite level-two substitution patch, including their coordinates and rotations; the trace lists every cross-child pair and terminal odd offset. No new search was run.
 
+## Independent opposite singleton relaxation (bounded pilot)
+
+Free the frames at $e_0$ and $e_2$ independently, retaining the other constraints: **1,990,656** raw labelled tables, containing both earlier excluded families. A deterministic pilot of 576 tables across two bases and both branches rejected 568 by level-two inversion and eight by diagonal closure. Of these, 528 were genuinely new off-half-turn tables; all negative witnesses independently replayed using explicit finite substitution patches. Zero tested inconclusive; no full scan or family-wide extrapolation. [Exact variables, count, constraints, controls and artifacts](notes/independent-singletons-pilot.md).
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

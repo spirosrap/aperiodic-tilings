@@ -1,0 +1,7 @@
+REPLAY 144 {'inversion-depth2': 144}
+REPLAY 288 {'inversion-depth2': 288}
+CORRUPTION CONTROL PASS empty seed language
+CORRUPTION CONTROL PASS no terminal offset
+REPLAY 432 {'inversion-depth2': 428, 'diagonal': 4}
+REPLAY 576 {'inversion-depth2': 568, 'diagonal': 8}
+PASS independent explicit-patch replay {'inversion-depth2': 568, 'diagonal': 8} unique 576 seconds 7.065

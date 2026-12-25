@@ -1,0 +1,24 @@
+{
+  "anchors": [
+    0,
+    6109
+  ],
+  "branches": [
+    "identity",
+    "halfturn"
+  ],
+  "code_sha256": {
+    "audit_cyclic_independent.py": "d7cf3133b57a209db5eb0a37e7d37630bd96a048faea5bc5a48006bc3e16eb78",
+    "fast_diagonal_exact.py": "b5ba0dcdc8135bdc3412de15e8f1d5e9144fa1cf55dc437c5b69173a7eb93572",
+    "independent_singletons_pilot.py": "c7286f95ca51b6a78d9b7632c571045da745a238fb3479e6be7efb07f9554da1"
+  },
+  "design": "All 144 ordered (e0,e2) odd-permutation pairs for each of four fixed bases; no further scan.",
+  "membership_counts": {
+    "cyclic_control": 4,
+    "new_off_halfturn": 528,
+    "strict_control": 44
+  },
+  "pilot_size": 576,
+  "raw_family_size": 1990656,
+  "tables_sha256": "30c0550bc3b06c53985968da20b47033c960dcebb73f11dc5aad31a3b51c0396"
+}
