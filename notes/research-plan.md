@@ -22,8 +22,10 @@ Kamenetsky's specific finite question: with the central child translated and 15 
 
 11. [Independent audit](independent-cyclic-audit.md): all 13,824 tables independently enumerated and checked with separate geometry/arithmetic; all 396 hard chains replayed. Exact strict singleton-orbit relaxation pilot: 4,100 of 4,356 rejected; 256 inconclusive.
 
+12. All 256 pilot survivors fail the diagonal filter. [Full strict singleton-orbit relaxation](full-singleton-relaxation.md) separately enumerated all 152,064 tables; 151,808 inversion-rejected and exactly the 256 pilot hard cases diagonal-rejected. No inconclusive tables in this defined family.
+
 ## Candidate next work (not yet performed)
-0. On the 256 exact singleton-defect pilot survivors, apply diagonal and signed-cyclic restricted closure, then unrestricted C1 to any residuals. Distinguish survivors from actual tilings.
+0. Define a genuinely new relaxation, for example another cyclic orbit split or more than one independent defect, and measure exact necessary constraints. The single singleton-orbit defect family is complete; do not repeat it.
 1. Encode necessary survival constraints from the central-inversion obstruction in SAT/SMT. Every axis must lack at least one required contact, even at level two. Solve that residual constraint problem, then test surviving candidates against full closure.
 2. Test restrictions to coordinate slices and conjugation-invariant subfamilies; compare the published D4, Z2×Z2, Z4, and 3D lift failures. Do not assume a slice inherits the entire marked rule without proof.
 3. If a necessary condition is correct, encode it in a constraint solver or branch-and-bound search; validate pruning on the complete 3D small search first. Record scope, completeness, and resource costs.

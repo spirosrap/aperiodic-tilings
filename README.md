@@ -60,6 +60,10 @@ The upstream enumerator fixes the zero-index outer child to identity, in additio
 
 All 256 previously inconclusive inversion survivors in the 4,356-table pilot fail the diagonal closure. The same witnesses also reject under the signed-cyclic superset. All chains independently replayed; all 86,652 signed-cyclic parent templates audited by direct geometry. Thus every table in the targeted pilot fails C1, not yet every table in the full 152,064-table relaxation. [Exact scope, proof and evidence](notes/relaxed-pilot-closure.md).
 
+## Complete strict singleton-orbit relaxation
+
+All **152,064/152,064** tables rejected: 151,808 by inversion, 256 by diagonal closure. The 256 match exactly the earlier pilot hard cases; none are inconclusive. Every case has a compressed, replayable odd-offset certificate. [Exhaustive definition, stage counts, proof and audit artifacts](notes/full-singleton-relaxation.md). The full 4D space remains open.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

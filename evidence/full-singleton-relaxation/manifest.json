@@ -1,0 +1,16 @@
+{
+  "all_256_prior_hard_pilot_ids_included": true,
+  "batch_size": 2048,
+  "branch_counts": {
+    "halfturn": 76032,
+    "identity": 76032
+  },
+  "code_sha256": {
+    "audit_cyclic_independent.py": "d7cf3133b57a209db5eb0a37e7d37630bd96a048faea5bc5a48006bc3e16eb78",
+    "audit_singleton_relaxation.py": "d98f54642384d307c35035bef790d409332e963a16c8e8b4fe2e4b1f29be31e5",
+    "fast_diagonal_exact.py": "b5ba0dcdc8135bdc3412de15e8f1d5e9144fa1cf55dc437c5b69173a7eb93572",
+    "full_singleton_relaxation.py": "571659570368ed5bbdec616a3027ed5fe397a2aeaf5b1a9295fb399f2bf6aa77"
+  },
+  "ordered_table_id_sha256": "ad422a930cecd58bff3b3f484aea0e597ac402a9d78eb6ca696187d47de0e15c",
+  "total": 152064
+}

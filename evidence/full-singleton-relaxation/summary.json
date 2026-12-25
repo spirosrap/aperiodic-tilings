@@ -1,0 +1,27 @@
+{
+  "branch_stage_counts": {
+    "halfturn": {
+      "diagonal": 128,
+      "inversion-depth2": 70684,
+      "inversion-depth3": 5152,
+      "inversion-fixedpoint": 68
+    },
+    "identity": {
+      "diagonal": 128,
+      "inversion-depth2": 70684,
+      "inversion-depth3": 5156,
+      "inversion-fixedpoint": 64
+    }
+  },
+  "elapsed_this_run_sec": 118.174,
+  "enumerated": 152064,
+  "remaining_unprocessed": 0,
+  "stage_counts": {
+    "diagonal": 256,
+    "inversion-depth2": 141368,
+    "inversion-depth3": 10308,
+    "inversion-fixedpoint": 132
+  },
+  "status": "complete",
+  "tested": 152064
+}

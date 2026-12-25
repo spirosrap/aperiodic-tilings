@@ -1,0 +1,16 @@
+REPLAY batch 4 tested 10240 seconds 15.85
+REPLAY batch 9 tested 20480 seconds 23.75
+REPLAY batch 14 tested 30720 seconds 30.74
+REPLAY batch 19 tested 40960 seconds 37.5
+REPLAY batch 24 tested 51200 seconds 43.98
+REPLAY batch 29 tested 61440 seconds 51.56
+REPLAY batch 34 tested 71680 seconds 58.52
+REPLAY batch 39 tested 81920 seconds 65.2
+REPLAY batch 44 tested 92160 seconds 71.64
+REPLAY batch 49 tested 102400 seconds 78.81
+REPLAY batch 54 tested 112640 seconds 85.77
+REPLAY batch 59 tested 122880 seconds 92.47
+REPLAY batch 64 tested 133120 seconds 99.07
+REPLAY batch 69 tested 143360 seconds 105.42
+REPLAY batch 74 tested 152064 seconds 111.76
+PASS {"branch_stage_counts": {"halfturn": {"diagonal": 128, "inversion-depth2": 70684, "inversion-depth3": 5152, "inversion-fixedpoint": 68}, "identity": {"diagonal": 128, "inversion-depth2": 70684, "inversion-depth3": 5156, "inversion-fixedpoint": 64}}, "elapsed_this_run_sec": 111.762, "enumerated": 152064, "remaining_unprocessed": 0, "stage_counts": {"diagonal": 256, "inversion-depth2": 141368, "inversion-depth3": 10308, "inversion-fixedpoint": 132}, "status": "complete", "tested": 152064}

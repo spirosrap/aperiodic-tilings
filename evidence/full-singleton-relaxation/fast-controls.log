@@ -1,0 +1,1 @@
+PASS exact reference outcomes (including 96 inconclusive controls) {('identity', 'rejected'): 152, ('identity', 'inconclusive'): 48, ('halfturn', 'rejected'): 148, ('halfturn', 'inconclusive'): 48, ('strict-pilot', 'rejected'): 256} seconds 10.218
