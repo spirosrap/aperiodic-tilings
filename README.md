@@ -1,14 +1,22 @@
 # Aperiodic tilings: from the Hat to higher-dimensional chairs
 
-An exploratory research notebook by Spiros Raptis. The goal is to understand the mathematical mechanism of aperiodic monotiles, reproduce published finite certificates, and explore the specific open frame-marking problem for the four-dimensional chair. **No new aperiodic monotile, general existence theorem, or Lean proof is claimed.**
+An exploratory research notebook by Spiros Raptis. The goal is to understand the mathematical mechanism of aperiodic monotiles, reproduce published finite certificates, and explore the specific open frame-marking problem for the four-dimensional chair. **ARIADNE (F129) is now a Lean-checked aperiodicity theorem for a marked, lattice-registered four-dimensional chair.** No unmarked geometric monotile, unrestricted Euclidean realization, or priority claim is made.
 
-## Latest research checkpoint · 26 December, 15:38 Athens
+## ARIADNE (F129) · marked registered aperiodicity theorem
+
+The Lean kernel accepted `F129.Geometry.F129_marked_aperiodic`: a legal infinite F129 tiling exists, and every legal tiling in the marked registered model has only the zero translational period. The theorem depends only on `propext`, `Classical.choice`, and `Quot.sound`, with no additional axioms. The proof includes exact C1 in both directions, local U and Pr, a unique actual complete-parent partition, a common phase, legal coarsening and an explicit nested-patch construction of existence. **The 735-module source-only rebuild has passed.**
+
+[Theorem, assumptions, proof structure and reproducibility](lean/F129/FINAL-THEOREM.md) · [Illustrated ARIADNE guide](https://spirosrap.github.io/aperiodic-tilings/f129.html) · [Complete Lean sources (archive)](lean/F129/evidence/f129-final-source.tar.gz) · [Replay result](lean/F129/evidence/clean-replay-result.json).
+
+ARIADNE names the marked model, not a proved geometric monotile. The bare chair admits periodic tilings; a surface-key construction that forces the allowed marked contacts and registration in arbitrary Euclidean tilings remains open. This builds on Kamenetsky's [frame-marking framework](https://arxiv.org/abs/2610.00916), without claiming priority or peer review.
+
+## Earlier computational checkpoint · 26 December, 15:38 Athens
 
 [Completed computational checkpoint and reproducible evidence](notes/skydive-final-2026-12-26.md). Within the fixed 12^15 labelled, marked lattice model, the original and independent C1 computations agree: **638,276,952 exact C1 passes; 15,407,020,936,309,416 failures; zero unclassified.** Three specific marked tables (B563, F129, F322) have separately replayed finite C1–C3 certificates. The written global argument and broader C3 reduction await independent review; geometric realization remains open. An additional expensive direct B563 shell test was intentionally stopped, not inferred complete. [Replay packages and checksums](evidence/skydive-final-2026-12-26/). [Earlier 11:20 freeze](notes/skydive-checkpoint-2026-12-26.md) and the historical entries below record the path to the current result, not current unclassified counts.
 
 ## F129 global-bridge audit · 26 December, evening
 
-[Illustrated guide: From the Hat to F129](https://spirosrap.github.io/aperiodic-tilings/f129.html). A fresh F129-only replay and a separate direct doubled-cell-centre checker matched all 37,864 first covers with one compatible parent each and all 9,016 compatible centre pairs, including 144,256 child-presence checks. The simplified F129 proof uses these universal local properties and exact C1, not global extendibility of every local cover. [Technical proof and reproduction](notes/f129-global-bridge-audit.md) · [Evidence](evidence/f129-global-bridge-2026-12-26/). The deduction is conditional on the explicit finite premises and marked lattice model; Lean formalization and physical realization remain open. No new broad scan or priority claim.
+[Illustrated guide: From the Hat to F129](https://spirosrap.github.io/aperiodic-tilings/f129.html). A fresh F129-only replay and a separate direct doubled-cell-centre checker matched all 37,864 first covers with one compatible parent each and all 9,016 compatible centre pairs, including 144,256 child-presence checks. The simplified F129 proof uses these universal local properties and exact C1, not global extendibility of every local cover. [Technical proof and reproduction](notes/f129-global-bridge-audit.md) · [Evidence](evidence/f129-global-bridge-2026-12-26/). At that checkpoint the argument was conditional on the finite premises; the concrete Lean proof above now discharges those premises for the marked registered model. Physical realization remains open. No new broad scan or priority claim.
 
 ## Start here
 - [Research notebook website](https://spirosrap.github.io/aperiodic-tilings/)

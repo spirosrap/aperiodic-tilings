@@ -1,0 +1,94 @@
+c --- [ banner ] -------------------------------------------------------------
+c 
+c CaDiCaL SAT Solver
+c Copyright (c) 2016-2024
+c A. Biere, M. Fleury, N. Froleyks, K. Fazekas, F. Pollitt, T. Faller
+c JKU Linz, University of Freiburg, TU Wien
+c 
+c Version 2.1.2
+c clang++-Clang 23.1.1 (https://github.com/llvm/llvm-project 6dfe1677ab8dffbc6ec13d53a1e0215d75147689)
+c Jan  1 1980 00:00:00
+c 
+c --- [ proof tracing ] ------------------------------------------------------
+c 
+c opening file to write 'U-multiple.lrat'
+c writing non-binary proof trace to 'U-multiple.lrat'
+c 
+c --- [ parsing input ] ------------------------------------------------------
+c 
+c reading DIMACS file from 'U-multiple.cnf'
+c opening file to read 'U-multiple.cnf'
+c found 'p cnf 145 3966' header
+c parsed 3966 clauses in 0.00 seconds process time
+c 
+c --- [ options ] ------------------------------------------------------------
+c 
+c   --binary=false                 (different from default 'true')
+c   --lrat=true                    (different from default 'false')
+c 
+c --- [ solving ] ------------------------------------------------------------
+c 
+c time measured in process time since initialization
+c 
+c  seconds  reductions  redundant irredundant
+c         MB    restarts       trail    variables
+c          level   conflicts       glue     remaining
+c 
+c *  0.00  5  0 0   0    0    0  0% 0 3966 145 100%
+c {  0.00  5  0 0   0    0    0  0% 0 3966 145 100%
+c i  0.00  5  0 0   0    1    0 68% 0 3966 144 99%
+c }  0.00  5  6 0   0   15    0 76% 0 3966  47 32%
+c 0  0.00  5  6 0   0   15    0 76% 0 3966  47 32%
+c 
+c --- [ closing proof ] ------------------------------------------------------
+c 
+c LRAT proof file 'U-multiple.lrat' closed
+c LRAT 111 added clauses 90.24%
+c LRAT 12 deleted clauses 9.76%
+c LRAT 6260 bytes (0.01 MB)
+c 
+c --- [ result ] -------------------------------------------------------------
+c 
+s UNSATISFIABLE
+c 
+c --- [ run-time profiling ] -------------------------------------------------
+c 
+c process time taken by individual solving procedures
+c (percentage relative to process time for solving)
+c 
+c         0.00  293.07% parse
+c         0.00   80.45% search
+c         0.00   61.14% unstable
+c         0.00   10.64% lucky
+c         0.00    0.00% simplify
+c   =================================
+c         0.00   22.70% solve
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c conflicts:                    15     37128.71    per second
+c decisions:                    14     34653.47    per second
+c fixed:                        98        67.59 %  of all variables
+c learned:                       2        13.33 %  per conflict
+c learned_lits:                  2       100.00 %  learned literals
+c minimized:                     0         0.00 %  learned literals
+c shrunken:                      0         0.00 %  learned literals
+c minishrunken:                  0         0.00 %  learned literals
+c otfs:                         12        80.00 %  of conflict
+c propagations:               1366         3.38 M  per second
+c strengthened:                 12         0.30 %  of all clauses
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:         0.00    seconds
+c total real time since initialization:            0.00    seconds
+c maximum resident set size of process:            4.80    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 20

@@ -1,0 +1,97 @@
+{
+  "distinct_exterior_cells": 61,
+  "base_conflicts": 2463,
+  "base_clauses": 2524,
+  "cases": [
+    {
+      "name": "U-missing",
+      "vars": 129,
+      "clauses": 2540
+    },
+    {
+      "name": "U-multiple",
+      "vars": 145,
+      "clauses": 3966
+    },
+    {
+      "name": "Pr-00",
+      "vars": 144,
+      "clauses": 2653
+    },
+    {
+      "name": "Pr-01",
+      "vars": 272,
+      "clauses": 10239
+    },
+    {
+      "name": "Pr-02",
+      "vars": 272,
+      "clauses": 9856
+    },
+    {
+      "name": "Pr-03",
+      "vars": 272,
+      "clauses": 9820
+    },
+    {
+      "name": "Pr-04",
+      "vars": 272,
+      "clauses": 10749
+    },
+    {
+      "name": "Pr-05",
+      "vars": 272,
+      "clauses": 9813
+    },
+    {
+      "name": "Pr-06",
+      "vars": 272,
+      "clauses": 10749
+    },
+    {
+      "name": "Pr-07",
+      "vars": 272,
+      "clauses": 10694
+    },
+    {
+      "name": "Pr-08",
+      "vars": 272,
+      "clauses": 11166
+    },
+    {
+      "name": "Pr-09",
+      "vars": 272,
+      "clauses": 10287
+    },
+    {
+      "name": "Pr-10",
+      "vars": 272,
+      "clauses": 11157
+    },
+    {
+      "name": "Pr-11",
+      "vars": 272,
+      "clauses": 11121
+    },
+    {
+      "name": "Pr-12",
+      "vars": 272,
+      "clauses": 11521
+    },
+    {
+      "name": "Pr-13",
+      "vars": 272,
+      "clauses": 11131
+    },
+    {
+      "name": "Pr-14",
+      "vars": 272,
+      "clauses": 11525
+    },
+    {
+      "name": "Pr-15",
+      "vars": 272,
+      "clauses": 11479
+    }
+  ]
+}

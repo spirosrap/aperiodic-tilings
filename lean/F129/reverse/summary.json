@@ -1,0 +1,10 @@
+{
+  "raw": 33024,
+  "unique": 8579,
+  "counts": {
+    "forbidden_contact": 1674,
+    "overlap": 6776,
+    "accepted": 129
+  },
+  "unclassified": 0
+}

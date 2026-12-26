@@ -1,0 +1,4 @@
+'F129.Geometry.seed_in_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F129.Geometry.patches_cover_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F129.Geometry.infiniteF129_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F129.Geometry.F129_marked_aperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]

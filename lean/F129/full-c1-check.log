@@ -1,0 +1,3 @@
+Verified 129 disjoint passing forward receipts, exact hashes.
+'F129.Geometry.forward_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F129.Geometry.F129_exact_C1' depends on axioms: [propext, Classical.choice, Quot.sound]
