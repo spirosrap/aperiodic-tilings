@@ -1,0 +1,138 @@
++ name=chair-registered-v1
++ cd /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/bundles
++ shasum -a 256 -c chair-registered-v1.zip.sha256
+chair-registered-v1.zip: OK
++ /opt/homebrew/opt/python@3.12/bin/python3.12 -B -m zipfile -e /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/bundles/chair-registered-v1.zip .
++ cp chair-registered-v1/SHA256SUMS chair-registered-v1/README.md /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/portable/
++ /opt/homebrew/opt/python@3.12/bin/python3.12 -Bu chair-registered-v1/verify.py
+Checksums passed for 18 files.
+Fresh directory /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scratch/portable/temp/registered-chair-yk0fq489
++ c++ -O3 -std=c++20 -Wall -Wextra -DDIM=3 /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scratch/portable/chair-registered-v1/atlas.cpp -o atlas
++ ./atlas direct
+units proper 1194 improper 1194 panel incidences 3870
+parents proper 6801 improper 6801 panel incidences 59526
+innerPairs directed 32 proper cross-child pairs 16620
+paper3 closed 44
+paper3 hierarchy [21, 30, 30] closure [30, 44] full-frame triples 135
++ c++ -O3 -std=c++20 -Wall -Wextra -DDIM=3 /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scratch/portable/chair-registered-v1/covers.cpp -o covers
++ ./covers paper3
+paper3 first 33 supported 30
+role 1 reverse options 17
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+paper3 all role/cover frequencies (1,0)=18 (1,1)=15
+paper3 checked options 64 centre=T 1 matched_pairs 15 checked_child_slots 120 outside_first 48 no_parent 0 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+paper3 sufficient condition verified
+paper3 first / single parent / central pairs 33 33 15
++ c++ -O3 -std=c++20 -Wall -Wextra -DDIM=4 /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scratch/portable/chair-registered-v1/atlas.cpp -o atlas
++ ./atlas direct
+units proper 40248 improper 40248 panel incidences 176352
+parents proper 519912 improper 519912 panel incidences 11155104
+innerPairs directed 86 proper cross-child pairs 2347464
+B563 closed 563
+F129 closed 129
+canonical4 offset 3354
+control1032 closed 745
+B563 hierarchy [55, 91, 101, 101] closure [101, 550, 563] full-frame triples 3604
+F129 hierarchy [52, 74, 80, 80] closure [80, 129] full-frame triples 826
+canonical4 rejected by offsets as expected
+control1032 hierarchy [56, 92, 112, 112] closure [112, 488, 745] full-frame triples 3692
++ c++ -O3 -std=c++20 -Wall -Wextra -DDIM=4 /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scratch/portable/chair-registered-v1/covers.cpp -o covers
++ ./covers B563
+B563 first 988262 supported 127
+role 1 reverse options 62
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+role 8 reverse options 1
+role 9 reverse options 1
+role 10 reverse options 1
+role 11 reverse options 1
+role 12 reverse options 1
+role 13 reverse options 1
+role 14 reverse options 1
+role 15 reverse options 1
+B563 all role/cover frequencies (0,0)=615638 (1,0)=129608 (1,1)=243016
+B563 checked options 1976522 centre=T 1 matched_pairs 243016 checked_child_slots 3888256 outside_first 2494954 no_parent 615638 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+B563 sufficient condition verified
+B563 first / single parent / central pairs 988262 372624 243016
++ ./covers F129
+F129 first 37864 supported 88
+role 1 reverse options 64
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+role 8 reverse options 1
+role 9 reverse options 1
+role 10 reverse options 1
+role 11 reverse options 1
+role 12 reverse options 1
+role 13 reverse options 1
+role 14 reverse options 1
+role 15 reverse options 1
+F129 all role/cover frequencies (1,0)=28848 (1,1)=9016
+F129 checked options 75726 centre=T 1 matched_pairs 9016 checked_child_slots 144256 outside_first 92554 no_parent 0 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+F129 sufficient condition verified
+F129 first / single parent / central pairs 37864 37864 9016
++ /opt/homebrew/opt/python@3.12/bin/python3.12 -B /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scratch/portable/chair-registered-v1/control.py /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scratch/portable/chair-registered-v1/control1032.json control1032.json
+All 4096 depth-3 tiles, two complete layers, 218/104 pairs and 1088 required panels plus all 1504 unordered face adjacencies checked. Restoring 011 restores exactly parent 0.
+Stages for the ten altered contacts {0: 7, 1: 3}
+Collisions by forced role [1, 51, 50, 50, 48, 50, 48, 48, 44, 50, 48, 48, 44, 48, 44, 44]
++ c++ -O3 -std=c++20 -Wall -Wextra -DDIM=4 /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scratch/portable/chair-registered-v1/readproof.cpp -o readproof
++ ./readproof F129
+F129 first 37864 supported 88
+role 1 reverse options 64
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+role 8 reverse options 1
+role 9 reverse options 1
+role 10 reverse options 1
+role 11 reverse options 1
+role 12 reverse options 1
+role 13 reverse options 1
+role 14 reverse options 1
+role 15 reverse options 1
+F129 all role/cover frequencies (1,0)=28848 (1,1)=9016
+F129 checked options 75726 centre=T 1 matched_pairs 9016 checked_child_slots 144256 outside_first 92554 no_parent 0 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+F129 sufficient condition verified
+F129 unrestricted second candidates 2563 sites 741
+F129 confirmed 2810 live with 115596 additions and 35054 dead (30743 immediate, 4311 after deductions). Four corruptions rejected.
+F129 live/dead flags SHA-256 e009bdf68c3e8f76c799d67564921219e2e38c8e46fc717cca44fcc595e490f9
++ ./readproof B563
+B563 first 988262 supported 127
+role 1 reverse options 62
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+role 8 reverse options 1
+role 9 reverse options 1
+role 10 reverse options 1
+role 11 reverse options 1
+role 12 reverse options 1
+role 13 reverse options 1
+role 14 reverse options 1
+role 15 reverse options 1
+B563 all role/cover frequencies (0,0)=615638 (1,0)=129608 (1,1)=243016
+B563 checked options 1976522 centre=T 1 matched_pairs 243016 checked_child_slots 3888256 outside_first 2494954 no_parent 615638 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+B563 sufficient condition verified
+B563 unrestricted second candidates 10355 sites 741
+B563 confirmed 86408 live with 3543601 additions and 901854 dead (826156 immediate, 75698 after deductions). Four corruptions rejected.
+B563 live/dead flags SHA-256 71841bc6b1f0205288556ce272ad7f7dd1b8b610a7c0ef705d9b266489736849
+PASS including both complete 4D shell proofs

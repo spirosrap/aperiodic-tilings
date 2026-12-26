@@ -2,6 +2,10 @@
 
 An exploratory research notebook by Spiros Raptis. The goal is to understand the mathematical mechanism of aperiodic monotiles, reproduce published finite certificates, and explore the specific open frame-marking problem for the four-dimensional chair. **No new aperiodic monotile, general existence theorem, or Lean proof is claimed.**
 
+## Latest research checkpoint · 26 December, 11:20 Athens
+
+[Read the Skydive parallel-session checkpoint](notes/skydive-checkpoint-2026-12-26.md). The independently replayed finite results include the 23,887,872-table restricted exclusion, a weighted 98.2211% sufficient C1 exclusion in the fixed labelled domain, and two marked 4D candidates passing C1–C3. A written global aperiodicity argument is under review; physical/geometric realization remains open. The [frozen evidence packages](evidence/skydive-checkpoint-2026-12-26/) include portable verifiers and checksums. Historical entries below describe earlier stages, not the current frontier.
+
 ## Start here
 - [Research notebook website](https://spirosrap.github.io/aperiodic-tilings/)
 - [Interactive Hat mathematics primer](https://spirosrap.github.io/aperiodic-tilings/hat.html)
