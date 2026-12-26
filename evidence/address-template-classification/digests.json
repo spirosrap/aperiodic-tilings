@@ -1,0 +1,10 @@
+{
+  "evidence/address-template-classification/classify.log": "84856d8ca81ce56f1bf4510feb6faab5df6dbe3e2b7b5817c0def47e9e4e4dc7",
+  "evidence/address-template-classification/independent-check.json": "3d3fc4298152dde4adb9d30f68fbf2530b034654c2cb2e73b416ae129d58c76b",
+  "evidence/address-template-classification/simplified-cover.json": "02dbb28c0939600d8b9b685b9bf395f27c3665d181bb8529ea9cbc6aae5e0446",
+  "evidence/address-template-classification/summary.json": "f0224d3d0bb0462f11d3f6d1fcc62d6602873845655df6b0f76daa5f2ddb4dcf",
+  "evidence/address-template-classification/templates.json": "6f5f479ffb53dbb154a47d306be5620601191baad866ee53678d8023454ee95d",
+  "evidence/address-template-classification/verify.log": "202c96b41059251a856067f051103a85d10cbdc483df2099964f04d19ad0d19c",
+  "experiments/classify_address_templates.py": "9b7cc1f70ce4b93138aa93dde2236f9a787611ecb28147793cbde3998fe7d200",
+  "experiments/verify_address_templates.py": "b33c421cc2b5f3af06e0e4ac2a61dfbc6701c4fdd01a561db7094f63401255d0"
+}

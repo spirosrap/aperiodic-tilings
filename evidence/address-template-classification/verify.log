@@ -1,0 +1,13 @@
+DIRECT PATCH CLASSIFICATION PASS 0
+DIRECT PATCH CLASSIFICATION PASS 1
+DIRECT PATCH CLASSIFICATION PASS 2
+DIRECT PATCH CLASSIFICATION PASS 3
+DIRECT PATCH CLASSIFICATION PASS 4
+DIRECT PATCH CLASSIFICATION PASS 5
+DIRECT PATCH CLASSIFICATION PASS 6
+DIRECT PATCH CLASSIFICATION PASS 7
+DIRECT PATCH CLASSIFICATION PASS 8
+DIRECT PATCH CLASSIFICATION PASS 9
+DIRECT PATCH CLASSIFICATION PASS 10
+DIRECT PATCH CLASSIFICATION PASS 11
+PASS independently checked guard cover and every symbolic expression {"active_instances": 292, "broken_anchor": {"actual_relative": [[3, -1, 4, 2], [0, 4, -4, 0]], "guard_rejected": true, "left_anchor": [8, 0, 4, 4], "required": [[2, 1, -3, 4], [0, 0, 0, 0]], "right_anchor": [4, 0, 4, 8], "slot": 0, "template": [6, 1]}, "indispensable_records_in_saved_pool": 80, "pair_slot_checks": 960, "pattern_instances": {"anchor_frame_guard": 29, "constant_identity": 145, "final_factor_identity": 89, "fixed_anchor_frame_guard": 29}, "pattern_pairs": {"anchor_frame_guard": 22, "constant_identity": 23, "final_factor_identity": 12, "fixed_anchor_frame_guard": 23}, "records": 80, "scope": "actual L2/L3 patches; no new address pairs or candidate tables", "slots": 12}

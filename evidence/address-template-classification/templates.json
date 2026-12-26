@@ -1,0 +1,14138 @@
+[
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      1,
+      8
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 0,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        2,
+        -4,
+        1,
+        3
+      ]
+    ],
+    "right": [
+      5,
+      12
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        4,
+        -3,
+        -1
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      0,
+      1
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      2,
+      8,
+      11
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -2,
+        3,
+        4
+      ]
+    ],
+    "obligation_index": 1,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        4,
+        -1,
+        3,
+        2
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "right": [
+      6,
+      8,
+      10
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -4,
+        1,
+        3,
+        2
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      0,
+      1
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      1,
+      2
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        2,
+        4,
+        -3
+      ]
+    ],
+    "obligation_index": 2,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        1,
+        3,
+        -2,
+        4
+      ]
+    ],
+    "right": [
+      2,
+      3
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        3,
+        4,
+        2
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      0,
+      1
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      0,
+      1,
+      4
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          8,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1
+    ],
+    "obligation_index": 3,
+    "outer_v": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      -1,
+      [
+        4,
+        -2,
+        3,
+        1
+      ]
+    ],
+    "right": [
+      1,
+      12,
+      6
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        4,
+        -2,
+        -3,
+        -1
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      0,
+      1
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "left",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      2,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -3,
+        4,
+        2
+      ]
+    ],
+    "obligation_index": 4,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        2,
+        4,
+        -1,
+        3
+      ]
+    ],
+    "right": [
+      6,
+      14
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -2,
+        1,
+        3,
+        4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      2,
+      8,
+      11
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -2,
+        3,
+        4
+      ]
+    ],
+    "obligation_index": 5,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        4,
+        1,
+        3,
+        -2
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "right": [
+      1,
+      8,
+      10
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -4,
+        -1,
+        3,
+        -2
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          -4,
+          0,
+          -4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          4,
+          -4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      4,
+      9
+    ],
+    "covered_slots": [
+      4,
+      9
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      4,
+      9
+    ],
+    "left": [
+      3,
+      11
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          8,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -3,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 6,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        -1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      7,
+      6
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          0,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          8,
+          8,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        -3,
+        -4,
+        1
+      ],
+      1,
+      [
+        -4,
+        1,
+        -2,
+        3
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -2,
+        4,
+        3,
+        1
+      ],
+      1,
+      [
+        -2,
+        3,
+        -4,
+        1
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      4,
+      9
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      4,
+      9
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            -4,
+            1,
+            2,
+            -3
+          ],
+          1
+        ],
+        [
+          0,
+          -4,
+          0,
+          -4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          4,
+          -4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      2,
+      7
+    ],
+    "covered_slots": [
+      2,
+      7
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      2,
+      7
+    ],
+    "left": [
+      9,
+      11
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          8,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        4,
+        -1,
+        -3
+      ]
+    ],
+    "obligation_index": 6,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        -1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      10,
+      11
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            -4,
+            1,
+            2,
+            -3
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          8,
+          0,
+          0,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -4,
+        1,
+        2,
+        -3
+      ],
+      1,
+      [
+        2,
+        -3,
+        4,
+        -1
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -2,
+        4,
+        3,
+        1
+      ],
+      1,
+      [
+        4,
+        -1,
+        2,
+        -3
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      2,
+      7
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      2,
+      7
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      8
+    ],
+    "depth": 3,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      0,
+      8
+    ],
+    "left": [
+      0,
+      1,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 6,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        -1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      1,
+      14,
+      7
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        3,
+        -2,
+        -4,
+        -1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        2,
+        -4,
+        1
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      0,
+      8
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      0,
+      8
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 2
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "!=",
+          0
+        ],
+        [
+          3,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          [
+            1,
+            2,
+            -4,
+            3
+          ],
+          1
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      0,
+      3,
+      4,
+      5,
+      7,
+      10
+    ],
+    "covered_slots": [
+      3,
+      10
+    ],
+    "depth": 3,
+    "full_DNF": [
+      [
+        [
+          0,
+          "!=",
+          0
+        ],
+        [
+          3,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      3,
+      10
+    ],
+    "left": [
+      1,
+      4,
+      5
+    ],
+    "left_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        2,
+        -1,
+        3,
+        4
+      ]
+    ],
+    "obligation_index": 6,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        -1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      2,
+      4,
+      5
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -4,
+            3
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        2,
+        -4,
+        3
+      ],
+      1,
+      [
+        2,
+        -1,
+        3,
+        4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -2,
+        1,
+        3,
+        4
+      ],
+      -1,
+      [
+        1,
+        2,
+        4,
+        -3
+      ],
+      1,
+      [
+        4,
+        -3,
+        1,
+        2
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      3,
+      10
+    ],
+    "rotation_word_type": "3_factor_word",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      3,
+      10
+    ],
+    "variable_positions": [
+      [
+        "left",
+        1
+      ],
+      [
+        "right",
+        1
+      ]
+    ],
+    "witness_index": 3
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          -4,
+          0,
+          -4
+        ]
+      ],
+      [
+        [],
+        [
+          4,
+          0,
+          -4,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      3,
+      11
+    ],
+    "covered_slots": [
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      11
+    ],
+    "left": [
+      2,
+      10
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -4,
+        1,
+        -3,
+        -2
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "obligation_index": 6,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        -1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      4,
+      6
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        1,
+        -2,
+        3,
+        -4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        4,
+        1,
+        2,
+        3
+      ],
+      -1,
+      [
+        2,
+        4,
+        3,
+        -1
+      ],
+      1,
+      [
+        3,
+        -4,
+        1,
+        -2
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      11
+    ],
+    "rotation_word_type": "3_factor_word",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      11
+    ],
+    "variable_positions": [
+      [
+        "left",
+        1
+      ],
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 4
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      6
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      6
+    ],
+    "left": [
+      2,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -3,
+        4,
+        2
+      ]
+    ],
+    "obligation_index": 6,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        -1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      6,
+      14
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -2,
+        1,
+        3,
+        4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        4,
+        2,
+        -3,
+        1
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      6
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      6
+    ],
+    "variable_positions": [],
+    "witness_index": 5
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            -3,
+            -4,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          -4,
+          -4,
+          -4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          -4,
+          -4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      2,
+      5,
+      8
+    ],
+    "covered_slots": [
+      5
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      5
+    ],
+    "left": [
+      5,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -3,
+        1,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 6,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        -1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      13,
+      12
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            -3,
+            -4,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          8,
+          8,
+          0,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -3,
+        -4,
+        1,
+        2
+      ],
+      1,
+      [
+        -3,
+        -1,
+        -4,
+        2
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -4,
+        -1,
+        3,
+        2
+      ],
+      1,
+      [
+        -1,
+        -3,
+        -2,
+        4
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      5
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      5
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 6
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            -3,
+            -4,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          -4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      1,
+      8,
+      9
+    ],
+    "covered_slots": [
+      1
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      1
+    ],
+    "left": [
+      9,
+      2
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        -3,
+        1,
+        4
+      ]
+    ],
+    "obligation_index": 6,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        -1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      13,
+      2
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            -3,
+            -4,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          8,
+          8,
+          0,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -3,
+        -4,
+        1,
+        2
+      ],
+      1,
+      [
+        4,
+        -3,
+        1,
+        2
+      ]
+    ],
+    "rotation_residual": [
+      [
+        1,
+        3,
+        4,
+        2
+      ],
+      1,
+      [
+        2,
+        -1,
+        3,
+        4
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      1
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      1
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 7
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      5,
+      2
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -1,
+        4,
+        -3
+      ]
+    ],
+    "obligation_index": 7,
+    "outer_v": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        2,
+        1,
+        -3,
+        4
+      ]
+    ],
+    "right": [
+      6,
+      2
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      0,
+      2
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      1,
+      12
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -4,
+        2,
+        -3,
+        -1
+      ]
+    ],
+    "obligation_index": 8,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        2,
+        4,
+        1,
+        -3
+      ]
+    ],
+    "right": [
+      9,
+      15
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        3,
+        4,
+        -1,
+        -2
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      1,
+      8,
+      2
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 9,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        1,
+        3,
+        2,
+        -4
+      ]
+    ],
+    "right": [
+      2,
+      8,
+      3
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -3,
+        2,
+        4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          -4,
+          0,
+          -4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          4,
+          -4,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      2,
+      7
+    ],
+    "covered_slots": [
+      2,
+      7
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      2,
+      7
+    ],
+    "left": [
+      2,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 10,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        1,
+        -2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      4,
+      6
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        1,
+        -2,
+        3,
+        -4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ],
+      1,
+      [
+        3,
+        -4,
+        1,
+        -2
+      ],
+      -1,
+      [
+        3,
+        -4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      2,
+      7
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      2,
+      7
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          -4,
+          0,
+          -4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          4,
+          -4,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      4,
+      9
+    ],
+    "covered_slots": [
+      4,
+      9
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      4,
+      9
+    ],
+    "left": [
+      2,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 10,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        1,
+        -2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      4,
+      11
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          4,
+          0,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        -1,
+        2,
+        -3,
+        4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ],
+      1,
+      [
+        -3,
+        4,
+        -1,
+        2
+      ],
+      -1,
+      [
+        3,
+        -4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      4,
+      9
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      4,
+      9
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      8
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      0,
+      8
+    ],
+    "left": [
+      5,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        -1,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 10,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        1,
+        -2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      6,
+      10
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -4,
+        -1,
+        2,
+        3
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "rotation_residual": [
+      [
+        1,
+        4,
+        2,
+        -3
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ],
+      -1,
+      [
+        3,
+        -4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      0,
+      8
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      0,
+      8
+    ],
+    "variable_positions": [
+      [
+        "right",
+        1
+      ]
+    ],
+    "witness_index": 2
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      3,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      3,
+      11
+    ],
+    "left": [
+      3,
+      12,
+      11
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          16,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -4,
+        3,
+        -2,
+        1
+      ]
+    ],
+    "obligation_index": 10,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        1,
+        -2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      11,
+      14,
+      10
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          16,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        4,
+        -2,
+        3
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        2,
+        4,
+        -1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ],
+      -1,
+      [
+        3,
+        -4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      3,
+      11
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      3,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 3
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      6
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      6
+    ],
+    "left": [
+      1,
+      12
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -4,
+        2,
+        -3,
+        -1
+      ]
+    ],
+    "obligation_index": 10,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        1,
+        -2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      9,
+      15
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        3,
+        4,
+        -1,
+        -2
+      ]
+    ],
+    "rotation_residual": [
+      [
+        4,
+        2,
+        3,
+        -1
+      ],
+      -1,
+      [
+        3,
+        -4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      6
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      6
+    ],
+    "variable_positions": [],
+    "witness_index": 4
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      5
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      5
+    ],
+    "left": [
+      1,
+      14
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        -1,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 10,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        1,
+        -2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      2,
+      15
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -1,
+        -3,
+        4,
+        2
+      ]
+    ],
+    "rotation_residual": [
+      [
+        1,
+        3,
+        2,
+        -4
+      ],
+      -1,
+      [
+        3,
+        -4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      5
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      5
+    ],
+    "variable_positions": [],
+    "witness_index": 5
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          -4,
+          -4,
+          0,
+          -4
+        ]
+      ],
+      [
+        [],
+        [
+          4,
+          0,
+          -4,
+          -4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      1,
+      4,
+      11
+    ],
+    "covered_slots": [
+      1
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      1
+    ],
+    "left": [
+      3,
+      14
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        3,
+        1,
+        -4
+      ]
+    ],
+    "obligation_index": 10,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        1,
+        -2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      4,
+      14
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        -2,
+        -1,
+        3,
+        -4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -3,
+        -1,
+        2,
+        4
+      ],
+      1,
+      [
+        -4,
+        -3,
+        1,
+        -2
+      ],
+      -1,
+      [
+        3,
+        -4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      1
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      1
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 6
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          -4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      0,
+      7,
+      10
+    ],
+    "covered_slots": [
+      10
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      10
+    ],
+    "left": [
+      7,
+      8
+    ],
+    "left_anchor": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          8,
+          8,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -3,
+        -4,
+        1
+      ],
+      1,
+      [
+        -3,
+        1,
+        -2,
+        -4
+      ]
+    ],
+    "obligation_index": 10,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        3,
+        1,
+        -2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      8,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [],
+    "rotation_residual": [
+      [
+        2,
+        -3,
+        -1,
+        -4
+      ],
+      -1,
+      [
+        2,
+        3,
+        -4,
+        -1
+      ],
+      -1,
+      [
+        3,
+        -4,
+        2,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      10
+    ],
+    "rotation_word_type": "twisted_square",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      10
+    ],
+    "variable_positions": [
+      [
+        "left",
+        0
+      ]
+    ],
+    "witness_index": 7
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          4,
+          0,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          -4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      4,
+      9
+    ],
+    "covered_slots": [
+      4,
+      9
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      4,
+      9
+    ],
+    "left": [
+      4,
+      11
+    ],
+    "left_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          4,
+          0,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        -1,
+        2,
+        -3,
+        4
+      ]
+    ],
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "right": [
+      2,
+      6
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -1,
+        2,
+        -3,
+        4
+      ],
+      -1,
+      [
+        2,
+        -4,
+        -1,
+        3
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      4,
+      9
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      4,
+      9
+    ],
+    "variable_positions": [
+      [
+        "left",
+        0
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      8
+    ],
+    "depth": 3,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      0,
+      8
+    ],
+    "left": [
+      0,
+      1,
+      13
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          8,
+          8,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -3,
+        -4,
+        1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "right": [
+      1,
+      15,
+      6
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          8,
+          8,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -1,
+        -3,
+        2,
+        -4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        4,
+        1,
+        2
+      ],
+      -1,
+      [
+        4,
+        1,
+        2,
+        3
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      0,
+      8
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      0,
+      8
+    ],
+    "variable_positions": [
+      [
+        "left",
+        2
+      ]
+    ],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      3,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      3,
+      11
+    ],
+    "left": [
+      1,
+      8,
+      4
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ],
+      1
+    ],
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "right": [
+      5,
+      12,
+      11
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        4,
+        3,
+        1
+      ]
+    ],
+    "rotation_residual": [
+      -1,
+      [
+        4,
+        1,
+        2,
+        3
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      3,
+      11
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      3,
+      11
+    ],
+    "variable_positions": [
+      [
+        "left",
+        2
+      ]
+    ],
+    "witness_index": 2
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      10
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      10
+    ],
+    "left": [
+      1,
+      8
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "right": [
+      2,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -2,
+        -3,
+        4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        2,
+        4,
+        1,
+        3
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      10
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      10
+    ],
+    "variable_positions": [],
+    "witness_index": 3
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      7
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      7
+    ],
+    "left": [
+      3,
+      8
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -4,
+        2,
+        -3
+      ]
+    ],
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "right": [
+      1,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "rotation_residual": [
+      [
+        2,
+        1,
+        3,
+        4
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      7
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      7
+    ],
+    "variable_positions": [],
+    "witness_index": 4
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      6
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      6
+    ],
+    "left": [
+      3,
+      14
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        3,
+        1,
+        -4
+      ]
+    ],
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "right": [
+      11,
+      12
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        4,
+        2,
+        3,
+        -1
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        1,
+        4,
+        2
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      6
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      6
+    ],
+    "variable_positions": [],
+    "witness_index": 5
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      1
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      1
+    ],
+    "left": [
+      5,
+      14
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        2,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "right": [
+      6,
+      14
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -2,
+        1,
+        3,
+        4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        4,
+        2,
+        3,
+        1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      1
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      1
+    ],
+    "variable_positions": [],
+    "witness_index": 6
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          -4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      2,
+      5,
+      8
+    ],
+    "covered_slots": [
+      5
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      5
+    ],
+    "left": [
+      7,
+      14
+    ],
+    "left_anchor": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          8,
+          8,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -3,
+        -4,
+        1
+      ],
+      1,
+      [
+        -4,
+        -2,
+        -1,
+        3
+      ]
+    ],
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "right": [
+      3,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -4,
+        2,
+        -3
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -3,
+        -2,
+        4,
+        -1
+      ],
+      -1,
+      [
+        -3,
+        2,
+        -1,
+        -4
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      5
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      5
+    ],
+    "variable_positions": [
+      [
+        "left",
+        0
+      ]
+    ],
+    "witness_index": 7
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          -4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      2,
+      5,
+      8
+    ],
+    "covered_slots": [
+      2
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      2
+    ],
+    "left": [
+      7,
+      14
+    ],
+    "left_anchor": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          8,
+          8,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -3,
+        -4,
+        1
+      ],
+      1,
+      [
+        -4,
+        -2,
+        -1,
+        3
+      ]
+    ],
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "right": [
+      8,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [],
+    "rotation_residual": [
+      [
+        -3,
+        -2,
+        4,
+        -1
+      ],
+      -1,
+      [
+        -1,
+        2,
+        -4,
+        -3
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      2
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      0,
+      3
+    ],
+    "valid_slots": [
+      2
+    ],
+    "variable_positions": [
+      [
+        "left",
+        0
+      ]
+    ],
+    "witness_index": 8
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      3
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      3
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      3
+    ],
+    "left": [
+      1,
+      13
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -3,
+        -4,
+        1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "obligation_index": 12,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        -2,
+        1,
+        3,
+        4
+      ]
+    ],
+    "right": [
+      5,
+      13
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -4,
+        3,
+        1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        4,
+        1,
+        2
+      ],
+      -1,
+      [
+        1,
+        2,
+        4,
+        -3
+      ],
+      1,
+      [
+        3,
+        4,
+        2,
+        -1
+      ]
+    ],
+    "rotation_slots": [
+      3
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      1,
+      0
+    ],
+    "valid_slots": [
+      3
+    ],
+    "variable_positions": [
+      [
+        "left",
+        1
+      ],
+      [
+        "right",
+        1
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      3
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      3
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      3
+    ],
+    "left": [
+      1,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -3,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 13,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        -1,
+        2,
+        4,
+        3
+      ]
+    ],
+    "right": [
+      9,
+      14
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -4,
+        -2,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      1,
+      0
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      3
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          -4,
+          -4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      0,
+      3
+    ],
+    "covered_slots": [
+      3
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      3
+    ],
+    "left": [
+      4,
+      13
+    ],
+    "left_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        -3,
+        -4,
+        1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "obligation_index": 14,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        -2,
+        4,
+        3,
+        1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "right": [
+      12,
+      6
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        4,
+        -2,
+        -3,
+        -1
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        4,
+        1,
+        2
+      ],
+      -1,
+      [
+        3,
+        4,
+        -1,
+        -2
+      ],
+      -1,
+      [
+        1,
+        -3,
+        4,
+        2
+      ],
+      -1,
+      [
+        4,
+        -1,
+        3,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      3
+    ],
+    "rotation_word_type": "3_factor_word",
+    "state": [
+      1,
+      0
+    ],
+    "valid_slots": [
+      3
+    ],
+    "variable_positions": [
+      [
+        "left",
+        0
+      ],
+      [
+        "left",
+        1
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      3
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      3
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      3
+    ],
+    "left": [
+      1,
+      3
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          0,
+          4,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        3,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 15,
+    "outer_v": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      -1,
+      [
+        -1,
+        2,
+        4,
+        3
+      ]
+    ],
+    "right": [
+      3,
+      5
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          0,
+          4,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        3,
+        1,
+        4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        2,
+        1,
+        4,
+        3
+      ],
+      1
+    ],
+    "rotation_slots": [
+      3
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      1,
+      0
+    ],
+    "valid_slots": [
+      3
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      5,
+      2
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -1,
+        4,
+        -3
+      ]
+    ],
+    "obligation_index": 16,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        2,
+        1,
+        -3,
+        4
+      ]
+    ],
+    "right": [
+      6,
+      2
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      1,
+      2
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      2,
+      8
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -3,
+        4
+      ]
+    ],
+    "obligation_index": 17,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        1,
+        2,
+        4,
+        -3
+      ]
+    ],
+    "right": [
+      1,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      1,
+      2
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      2,
+      14,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          16
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -1,
+        4,
+        -3
+      ]
+    ],
+    "obligation_index": 18,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        -1,
+        3,
+        2,
+        4
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      6,
+      15,
+      13
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          16
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        3,
+        1,
+        4,
+        -2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      1,
+      2
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "left": [
+      0,
+      1,
+      10
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -4,
+        1,
+        2,
+        -3
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "obligation_index": 19,
+    "outer_v": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        4,
+        1,
+        2,
+        3
+      ],
+      -1,
+      [
+        1,
+        -3,
+        4,
+        2
+      ]
+    ],
+    "right": [
+      1,
+      14,
+      11
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -2,
+        1,
+        -3,
+        -4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      1,
+      2
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "left",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      2,
+      4,
+      5
+    ],
+    "left": [
+      5,
+      14
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        2,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 20,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        2,
+        1,
+        3,
+        -4
+      ]
+    ],
+    "right": [
+      6,
+      14
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -2,
+        1,
+        3,
+        4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      1,
+      3
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "!=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          -4,
+          0,
+          0,
+          -4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          -4,
+          -4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      4,
+      7
+    ],
+    "covered_slots": [
+      4
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      4
+    ],
+    "left": [
+      2,
+      4
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        2,
+        -4,
+        3
+      ],
+      1
+    ],
+    "obligation_index": 21,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        4,
+        3,
+        -1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "right": [
+      4,
+      10
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          4,
+          0,
+          0,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        -4,
+        1,
+        2,
+        -3
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "rotation_residual": [
+      -1,
+      [
+        1,
+        2,
+        -4,
+        3
+      ],
+      1,
+      [
+        -4,
+        1,
+        2,
+        -3
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      4
+    ],
+    "rotation_word_type": "4_factor_word",
+    "state": [
+      1,
+      3
+    ],
+    "valid_slots": [
+      4
+    ],
+    "variable_positions": [
+      [
+        "left",
+        1
+      ],
+      [
+        "right",
+        0
+      ],
+      [
+        "right",
+        1
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          2,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          -4,
+          -4,
+          -4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          -4,
+          -4,
+          4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      2,
+      5,
+      8
+    ],
+    "covered_slots": [
+      5
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      5
+    ],
+    "left": [
+      3,
+      8
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -4,
+        2,
+        -3
+      ]
+    ],
+    "obligation_index": 21,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        4,
+        3,
+        -1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "right": [
+      7,
+      14
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          8,
+          8,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        -3,
+        -4,
+        1
+      ],
+      1,
+      [
+        -4,
+        -2,
+        -1,
+        3
+      ]
+    ],
+    "rotation_residual": [
+      [
+        2,
+        -4,
+        -1,
+        3
+      ],
+      1,
+      [
+        -1,
+        -3,
+        -2,
+        4
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      5
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      1,
+      3
+    ],
+    "valid_slots": [
+      5
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "!=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          -4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      2,
+      5,
+      8
+    ],
+    "covered_slots": [
+      2
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      2
+    ],
+    "left": [
+      7,
+      14
+    ],
+    "left_anchor": [
+      [
+        [
+          [
+            2,
+            -3,
+            -4,
+            1
+          ],
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          8,
+          8,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -3,
+        -4,
+        1
+      ],
+      1,
+      [
+        -4,
+        -2,
+        -1,
+        3
+      ]
+    ],
+    "obligation_index": 21,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        4,
+        3,
+        -1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "right": [
+      8,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [],
+    "rotation_residual": [
+      [
+        -3,
+        -2,
+        4,
+        -1
+      ],
+      -1,
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      2
+    ],
+    "rotation_word_type": "twisted_square",
+    "state": [
+      1,
+      3
+    ],
+    "valid_slots": [
+      2
+    ],
+    "variable_positions": [
+      [
+        "left",
+        0
+      ]
+    ],
+    "witness_index": 2
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      2,
+      4,
+      5
+    ],
+    "left": [
+      9,
+      15,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          8,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        3,
+        -4,
+        -1,
+        2
+      ]
+    ],
+    "obligation_index": 22,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        1,
+        3,
+        -2,
+        4
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "right": [
+      1,
+      12,
+      13
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          8,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -2,
+        -4,
+        -1,
+        3
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      1,
+      3
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      2,
+      4,
+      5
+    ],
+    "left": [
+      1,
+      8,
+      2
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 23,
+    "outer_v": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        1,
+        3,
+        2,
+        -4
+      ]
+    ],
+    "right": [
+      2,
+      8,
+      3
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -3,
+        2,
+        4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      1,
+      3
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      3,
+      6,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      3,
+      6,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      3,
+      6,
+      11
+    ],
+    "left": [
+      3,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -2,
+        3,
+        4
+      ]
+    ],
+    "obligation_index": 24,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        -1,
+        3,
+        2,
+        4
+      ]
+    ],
+    "right": [
+      11,
+      15
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -3,
+        2,
+        4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      2,
+      0
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "!=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      3,
+      6,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      3,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      3,
+      11
+    ],
+    "left": [
+      3,
+      14,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          8,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        3,
+        1,
+        4
+      ]
+    ],
+    "obligation_index": 25,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        -1,
+        2,
+        4,
+        3
+      ],
+      1
+    ],
+    "right": [
+      1,
+      12,
+      10
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          8,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        3,
+        1,
+        -2,
+        4
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -2,
+        3,
+        1,
+        4
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        -1,
+        2,
+        4,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      3,
+      11
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      2,
+      0
+    ],
+    "valid_slots": [
+      3,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      3,
+      6,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      6
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      6
+    ],
+    "left": [
+      2,
+      14
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        -1,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 25,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        -1,
+        2,
+        4,
+        3
+      ],
+      1
+    ],
+    "right": [
+      6,
+      15
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -1,
+        3,
+        -2,
+        -4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -3,
+        1,
+        4,
+        2
+      ],
+      -1,
+      [
+        -1,
+        2,
+        4,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      6
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      2,
+      0
+    ],
+    "valid_slots": [
+      6
+    ],
+    "variable_positions": [],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      3,
+      6,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      3,
+      6,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      3,
+      6,
+      11
+    ],
+    "left": [
+      1,
+      3,
+      11
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          8,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -3,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 26,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        3,
+        -2,
+        4,
+        1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "right": [
+      3,
+      5,
+      7
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          8,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -3,
+        -4,
+        2,
+        1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      2,
+      0
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      3,
+      6,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      3,
+      6,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      3,
+      6,
+      11
+    ],
+    "left": [
+      1,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -3,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 27,
+    "outer_v": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        -1,
+        2,
+        4,
+        3
+      ]
+    ],
+    "right": [
+      9,
+      14
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -4,
+        -2,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      2,
+      0
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      6,
+      7
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      6,
+      7
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      6,
+      7
+    ],
+    "left": [
+      1,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -3,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 28,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        1,
+        -3,
+        2,
+        4
+      ]
+    ],
+    "right": [
+      3,
+      15
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -1,
+        -2,
+        3,
+        4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      2,
+      1
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "!=",
+          0
+        ]
+      ]
+    ],
+    "active_slots": [
+      6,
+      7
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      7
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      7
+    ],
+    "left": [
+      1,
+      14
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        -1,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 29,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ],
+      1
+    ],
+    "right": [
+      9,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        -3,
+        1,
+        -4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        -2,
+        1,
+        4
+      ],
+      -1,
+      [
+        1,
+        -2,
+        4,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      7
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      2,
+      1
+    ],
+    "valid_slots": [
+      7
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "!=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      6,
+      7
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      6
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      6
+    ],
+    "left": [
+      5,
+      9
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        4,
+        2,
+        1,
+        3
+      ]
+    ],
+    "obligation_index": 29,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ],
+      1
+    ],
+    "right": [
+      1,
+      5
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        -1,
+        3,
+        4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        -1,
+        4,
+        2
+      ],
+      -1,
+      [
+        1,
+        -2,
+        4,
+        3
+      ]
+    ],
+    "rotation_slots": [
+      6
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      2,
+      1
+    ],
+    "valid_slots": [
+      6
+    ],
+    "variable_positions": [],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      6,
+      7
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      6,
+      7
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      6,
+      7
+    ],
+    "left": [
+      1,
+      14
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        -1,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 30,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        3,
+        1,
+        4,
+        -2
+      ]
+    ],
+    "right": [
+      2,
+      15
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -1,
+        -3,
+        4,
+        2
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      2,
+      1
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "!=",
+          0
+        ]
+      ]
+    ],
+    "active_slots": [
+      6,
+      7
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      7
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      7
+    ],
+    "left": [
+      1,
+      8
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 31,
+    "outer_v": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        1,
+        2,
+        3
+      ],
+      -1,
+      [
+        -2,
+        3,
+        1,
+        4
+      ]
+    ],
+    "right": [
+      3,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -4,
+        2,
+        -3
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        4,
+        2,
+        1
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      7
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      2,
+      1
+    ],
+    "valid_slots": [
+      7
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "!=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      6,
+      7
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      6
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      6
+    ],
+    "left": [
+      3,
+      12
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          8,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -4,
+        -3,
+        -2,
+        -1
+      ]
+    ],
+    "obligation_index": 31,
+    "outer_v": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        4,
+        1,
+        2,
+        3
+      ],
+      -1,
+      [
+        -2,
+        3,
+        1,
+        4
+      ]
+    ],
+    "right": [
+      11,
+      14
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          8,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        -1,
+        -3,
+        -4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        4,
+        2,
+        3,
+        1
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "rotation_slots": [
+      6
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      2,
+      1
+    ],
+    "valid_slots": [
+      6
+    ],
+    "variable_positions": [],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "left": [
+      1,
+      8,
+      2
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 32,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        1,
+        3,
+        2,
+        -4
+      ]
+    ],
+    "right": [
+      2,
+      8,
+      3
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -3,
+        2,
+        4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      2,
+      3
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "left": [
+      5,
+      14,
+      11
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ]
+    ],
+    "obligation_index": 33,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        3,
+        2,
+        4,
+        -1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "right": [
+      6,
+      14,
+      7
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        3,
+        2,
+        -4,
+        1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      2,
+      3
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "left": [
+      9,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        3,
+        4,
+        -1,
+        -2
+      ]
+    ],
+    "obligation_index": 34,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        3,
+        1,
+        -4,
+        2
+      ]
+    ],
+    "right": [
+      1,
+      12
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -4,
+        2,
+        -3,
+        -1
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      2,
+      3
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "left": [
+      0,
+      1,
+      13
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          8,
+          8,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -3,
+        -4,
+        1,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "obligation_index": 35,
+    "outer_v": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        3,
+        4,
+        1,
+        2
+      ],
+      -1,
+      [
+        2,
+        -4,
+        1,
+        3
+      ]
+    ],
+    "right": [
+      1,
+      15,
+      6
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          8,
+          8,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -1,
+        -3,
+        2,
+        -4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      2,
+      3
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "left",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      4,
+      6,
+      9
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      4,
+      6,
+      9
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      4,
+      6,
+      9
+    ],
+    "left": [
+      1,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -3,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 36,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        -1,
+        2,
+        4,
+        3
+      ]
+    ],
+    "right": [
+      9,
+      14
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -4,
+        -2,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      3,
+      0
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      4,
+      6,
+      9
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      4,
+      6,
+      9
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      4,
+      6,
+      9
+    ],
+    "left": [
+      3,
+      15,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          8,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        2,
+        3,
+        -4
+      ]
+    ],
+    "obligation_index": 37,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        -1,
+        3,
+        2,
+        4
+      ],
+      1
+    ],
+    "right": [
+      11,
+      15,
+      4
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          8,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        3,
+        2,
+        -4
+      ],
+      1
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      3,
+      0
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      4,
+      6,
+      9
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      4,
+      6,
+      9
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      4,
+      6,
+      9
+    ],
+    "left": [
+      1,
+      3
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          0,
+          4,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        3,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 38,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        2,
+        -1,
+        3,
+        4
+      ]
+    ],
+    "right": [
+      3,
+      5
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          0,
+          4,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        3,
+        1,
+        4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      3,
+      0
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      4,
+      6,
+      9
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      4,
+      6,
+      9
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      4,
+      6,
+      9
+    ],
+    "left": [
+      0,
+      1,
+      7
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          8,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -3,
+        -4,
+        1
+      ],
+      1,
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "obligation_index": 39,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        2,
+        3,
+        4,
+        1
+      ],
+      -1,
+      [
+        3,
+        -1,
+        2,
+        4
+      ]
+    ],
+    "right": [
+      1,
+      8,
+      11
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          8,
+          8,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -1,
+        -2,
+        -4,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      3,
+      0
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "left",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      7,
+      9,
+      10
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      7,
+      9,
+      10
+    ],
+    "left": [
+      2,
+      8
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -3,
+        4
+      ]
+    ],
+    "obligation_index": 40,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ]
+    ],
+    "right": [
+      6,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        2,
+        -4,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      3,
+      1
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      7,
+      9,
+      10
+    ],
+    "depth": 3,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      7,
+      9,
+      10
+    ],
+    "left": [
+      1,
+      2,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 41,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "pattern": "final_factor_identity",
+    "required_frame_word": [
+      [
+        1,
+        3,
+        -2,
+        4
+      ],
+      1
+    ],
+    "right": [
+      2,
+      3,
+      4
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -3,
+        -4,
+        2
+      ],
+      1
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      3,
+      1
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        2
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "!=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          -4,
+          0,
+          -4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          4,
+          -4,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      2,
+      7
+    ],
+    "covered_slots": [
+      7
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          0
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          "=",
+          2
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      7
+    ],
+    "left": [
+      2,
+      6
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 42,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        4,
+        3,
+        -1
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "right": [
+      4,
+      6
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        1,
+        -2,
+        3,
+        -4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ],
+      1,
+      [
+        4,
+        -1,
+        2,
+        -3
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      2,
+      7
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      3,
+      1
+    ],
+    "valid_slots": [
+      2,
+      7
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "!=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          -4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      3,
+      6,
+      9
+    ],
+    "covered_slots": [
+      9
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      9
+    ],
+    "left": [
+      4,
+      8
+    ],
+    "left_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 42,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        4,
+        3,
+        -1
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "right": [
+      2,
+      12
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -4,
+        2,
+        -1,
+        3
+      ]
+    ],
+    "rotation_residual": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ],
+      -1,
+      [
+        -3,
+        1,
+        4,
+        -2
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      9
+    ],
+    "rotation_word_type": "twisted_square",
+    "state": [
+      3,
+      1
+    ],
+    "valid_slots": [
+      9
+    ],
+    "variable_positions": [
+      [
+        "left",
+        0
+      ]
+    ],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          2,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            -4,
+            1,
+            2,
+            -3
+          ],
+          1
+        ],
+        [
+          -4,
+          0,
+          -4,
+          -4
+        ]
+      ],
+      [
+        [],
+        [
+          -4,
+          4,
+          0,
+          -4
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      0,
+      7,
+      10
+    ],
+    "covered_slots": [
+      10
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      10
+    ],
+    "left": [
+      9,
+      8
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -3,
+        1,
+        -4
+      ]
+    ],
+    "obligation_index": 42,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        2,
+        4,
+        3,
+        -1
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "right": [
+      10,
+      14
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            -4,
+            1,
+            2,
+            -3
+          ],
+          1
+        ],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          8,
+          0,
+          0,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -4,
+        1,
+        2,
+        -3
+      ],
+      1,
+      [
+        -1,
+        3,
+        -4,
+        -2
+      ]
+    ],
+    "rotation_residual": [
+      [
+        2,
+        -4,
+        -1,
+        3
+      ],
+      1,
+      [
+        -4,
+        2,
+        -3,
+        -1
+      ],
+      -1,
+      [
+        -4,
+        1,
+        3,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      10
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      3,
+      1
+    ],
+    "valid_slots": [
+      10
+    ],
+    "variable_positions": [
+      [
+        "right",
+        0
+      ]
+    ],
+    "witness_index": 2
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      7,
+      9,
+      10
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      7,
+      9,
+      10
+    ],
+    "left": [
+      3,
+      9
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          8,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        1,
+        -4,
+        3
+      ]
+    ],
+    "obligation_index": 43,
+    "outer_v": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        4,
+        -2,
+        3,
+        1
+      ]
+    ],
+    "right": [
+      11,
+      9
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          8,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        2,
+        4,
+        -1,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      3,
+      1
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      5,
+      10,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      5,
+      10,
+      11
+    ],
+    "left": [
+      1,
+      8
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        -2,
+        -4,
+        -3
+      ]
+    ],
+    "obligation_index": 44,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        1,
+        2,
+        -4,
+        3
+      ]
+    ],
+    "right": [
+      2,
+      8
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          4,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -2,
+        -3,
+        4
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      3,
+      2
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      []
+    ],
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      5,
+      10,
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      []
+    ],
+    "guard_slots": [
+      5,
+      10,
+      11
+    ],
+    "left": [
+      5,
+      2
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          0,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        2,
+        -1,
+        4,
+        -3
+      ]
+    ],
+    "obligation_index": 45,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "pattern": "constant_identity",
+    "required_frame_word": [
+      [
+        2,
+        1,
+        -3,
+        4
+      ]
+    ],
+    "right": [
+      6,
+      2
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          0,
+          8,
+          0,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        1,
+        -2,
+        4,
+        3
+      ]
+    ],
+    "rotation_residual": [],
+    "rotation_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "rotation_word_type": "identity",
+    "state": [
+      3,
+      2
+    ],
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "!=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            3,
+            -4,
+            -1,
+            2
+          ],
+          1
+        ],
+        [
+          -4,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          -4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      5,
+      7,
+      11
+    ],
+    "covered_slots": [
+      5,
+      11
+    ],
+    "depth": 3,
+    "full_DNF": [
+      [
+        [
+          3,
+          "=",
+          0
+        ]
+      ]
+    ],
+    "guard_slots": [
+      5,
+      11
+    ],
+    "left": [
+      3,
+      11,
+      3
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          8,
+          4,
+          16,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        2,
+        -3,
+        4
+      ]
+    ],
+    "obligation_index": 46,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        -2,
+        4,
+        3,
+        1
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "right": [
+      11,
+      13,
+      3
+    ],
+    "right_anchor": [
+      [
+        [
+          [
+            3,
+            -4,
+            -1,
+            2
+          ],
+          1
+        ],
+        [
+          4,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [],
+        [
+          8,
+          8,
+          16,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        3,
+        -4,
+        -1,
+        2
+      ],
+      1,
+      [
+        -2,
+        4,
+        1,
+        3
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -3,
+        -4,
+        1,
+        2
+      ],
+      1,
+      [
+        -1,
+        3,
+        4,
+        2
+      ],
+      -1,
+      [
+        4,
+        -1,
+        3,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      5,
+      7,
+      11
+    ],
+    "rotation_word_type": "conjugacy",
+    "state": [
+      3,
+      2
+    ],
+    "valid_slots": [
+      5,
+      7,
+      11
+    ],
+    "variable_positions": [
+      [
+        "right",
+        1
+      ]
+    ],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      10
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      10
+    ],
+    "left": [
+      3,
+      14
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -2,
+        3,
+        1,
+        -4
+      ]
+    ],
+    "obligation_index": 46,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        -2,
+        4,
+        3,
+        1
+      ],
+      1,
+      [
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "right": [
+      1,
+      12
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -4,
+        2,
+        -3,
+        -1
+      ]
+    ],
+    "rotation_residual": [
+      [
+        -2,
+        3,
+        1,
+        4
+      ],
+      -1,
+      [
+        4,
+        -1,
+        3,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      10
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      3,
+      2
+    ],
+    "valid_slots": [
+      10
+    ],
+    "variable_positions": [],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          0,
+          "!=",
+          3
+        ]
+      ]
+    ],
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      5
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          1
+        ],
+        [
+          1,
+          "=",
+          3
+        ]
+      ]
+    ],
+    "guard_slots": [
+      5
+    ],
+    "left": [
+      1,
+      12
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -4,
+        2,
+        -3,
+        -1
+      ]
+    ],
+    "obligation_index": 47,
+    "outer_v": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        3,
+        4,
+        1,
+        2
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "right": [
+      9,
+      15
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          0,
+          4,
+          4
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        3,
+        4,
+        -1,
+        -2
+      ]
+    ],
+    "rotation_residual": [
+      [
+        3,
+        2,
+        4,
+        1
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      5
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      3,
+      2
+    ],
+    "valid_slots": [
+      5
+    ],
+    "variable_positions": [],
+    "witness_index": 0
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "anchor_residual": [],
+    "anchor_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "covered_slots": [
+      10
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          1
+        ]
+      ]
+    ],
+    "guard_slots": [
+      10
+    ],
+    "left": [
+      1,
+      15
+    ],
+    "left_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        -1,
+        -3,
+        -2,
+        4
+      ]
+    ],
+    "obligation_index": 47,
+    "outer_v": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "pattern": "fixed_anchor_frame_guard",
+    "required_frame_word": [
+      [
+        3,
+        4,
+        1,
+        2
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "right": [
+      3,
+      15
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          4,
+          0
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -1,
+        -2,
+        3,
+        4
+      ]
+    ],
+    "rotation_residual": [
+      [
+        4,
+        1,
+        3,
+        2
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      10
+    ],
+    "rotation_word_type": "assignment",
+    "state": [
+      3,
+      2
+    ],
+    "valid_slots": [
+      10
+    ],
+    "variable_positions": [],
+    "witness_index": 1
+  },
+  {
+    "active_DNF": [
+      [
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "anchor_residual": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          0,
+          4,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          -4,
+          -4,
+          0,
+          0
+        ]
+      ]
+    ],
+    "anchor_slots": [
+      8,
+      11
+    ],
+    "covered_slots": [
+      11
+    ],
+    "depth": 2,
+    "full_DNF": [
+      [
+        [
+          0,
+          "=",
+          3
+        ],
+        [
+          1,
+          "=",
+          2
+        ]
+      ]
+    ],
+    "guard_slots": [
+      11
+    ],
+    "left": [
+      4,
+      4
+    ],
+    "left_anchor": [
+      [
+        [
+          [
+            1,
+            2,
+            -3,
+            -4
+          ],
+          1
+        ],
+        [
+          0,
+          0,
+          4,
+          4
+        ]
+      ],
+      [
+        [],
+        [
+          0,
+          0,
+          8,
+          8
+        ]
+      ]
+    ],
+    "left_frame_word": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1,
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      1
+    ],
+    "obligation_index": 47,
+    "outer_v": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "pattern": "anchor_frame_guard",
+    "required_frame_word": [
+      [
+        3,
+        4,
+        1,
+        2
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ]
+    ],
+    "right": [
+      8,
+      13
+    ],
+    "right_anchor": [
+      [
+        [],
+        [
+          4,
+          4,
+          8,
+          8
+        ]
+      ]
+    ],
+    "right_frame_word": [
+      [
+        -3,
+        4,
+        -2,
+        -1
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "rotation_residual": [
+      -1,
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      -1,
+      [
+        -3,
+        4,
+        2,
+        1
+      ],
+      1,
+      [
+        -1,
+        2,
+        4,
+        3
+      ],
+      1,
+      [
+        3,
+        4,
+        1,
+        2
+      ]
+    ],
+    "rotation_slots": [
+      11
+    ],
+    "rotation_word_type": "4_factor_word",
+    "state": [
+      3,
+      2
+    ],
+    "valid_slots": [
+      11
+    ],
+    "variable_positions": [
+      [
+        "left",
+        0
+      ],
+      [
+        "left",
+        1
+      ],
+      [
+        "right",
+        1
+      ]
+    ],
+    "witness_index": 2
+  }
+]

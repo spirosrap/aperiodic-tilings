@@ -1,0 +1,54 @@
+{
+  "active_instances": 292,
+  "all_rotation_guards_imply_anchor_on_domain": true,
+  "conditional_active_literal_counts": {
+    "0": 3,
+    "1": 17,
+    "2": 15,
+    "4": 10
+  },
+  "conditional_full_literal_counts": {
+    "1": 1,
+    "2": 32,
+    "4": 12
+  },
+  "conditional_full_slot_counts": {
+    "1": 31,
+    "2": 13,
+    "3": 1
+  },
+  "conditional_pairs": 45,
+  "distinct_address_pairs": 63,
+  "irredundant_within_saved_cover": 80,
+  "multi_witness_obligation_keys": 10,
+  "new_tables": 0,
+  "obligation_keys": 48,
+  "pattern_instances": {
+    "anchor_frame_guard": 29,
+    "constant_identity": 145,
+    "final_factor_identity": 89,
+    "fixed_anchor_frame_guard": 29
+  },
+  "pattern_obligation_keys": {
+    "anchor_frame_guard": 8,
+    "constant_identity": 23,
+    "final_factor_identity": 12,
+    "fixed_anchor_frame_guard": 10
+  },
+  "pattern_pairs": {
+    "anchor_frame_guard": 22,
+    "constant_identity": 23,
+    "final_factor_identity": 12,
+    "fixed_anchor_frame_guard": 23
+  },
+  "records": 80,
+  "rotation_word_types": {
+    "3_factor_word": 3,
+    "4_factor_word": 2,
+    "assignment": 16,
+    "conjugacy": 21,
+    "identity": 35,
+    "twisted_square": 3
+  },
+  "source_sha256": "2c270c79565246c2a07fcf6a2eefdb45f8b991bdaecd57f45c09ec63db42c803"
+}

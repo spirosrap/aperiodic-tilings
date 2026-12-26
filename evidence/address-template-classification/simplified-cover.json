@@ -1,0 +1,3763 @@
+[
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 0,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      0,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 1,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      0,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 2,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      0,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 3,
+    "outer_v": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      0,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 4,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      0,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 5,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      0,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              1
+            ],
+            [
+              1,
+              "=",
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              3
+            ],
+            [
+              1,
+              "=",
+              0
+            ]
+          ]
+        ],
+        "covers": [
+          4,
+          9
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              0
+            ],
+            [
+              1,
+              "=",
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              2
+            ],
+            [
+              1,
+              "=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          2,
+          7
+        ],
+        "witness_index": 1
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              0
+            ],
+            [
+              1,
+              "=",
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              2
+            ],
+            [
+              1,
+              "=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          0,
+          8
+        ],
+        "witness_index": 2
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "!=",
+              0
+            ],
+            [
+              3,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          3,
+          10
+        ],
+        "witness_index": 3
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              3
+            ],
+            [
+              1,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          11
+        ],
+        "witness_index": 4
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              2
+            ],
+            [
+              1,
+              "=",
+              0
+            ]
+          ]
+        ],
+        "covers": [
+          6
+        ],
+        "witness_index": 5
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              1
+            ],
+            [
+              1,
+              "=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          5
+        ],
+        "witness_index": 6
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              0
+            ],
+            [
+              1,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          1
+        ],
+        "witness_index": 7
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": true,
+    "obligation_index": 6,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          4,
+          9
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          2,
+          7
+        ],
+        "witness_index": 1
+      },
+      {
+        "private_slots": [
+          0,
+          8
+        ],
+        "witness_index": 2
+      },
+      {
+        "private_slots": [
+          3,
+          10
+        ],
+        "witness_index": 3
+      },
+      {
+        "private_slots": [
+          11
+        ],
+        "witness_index": 4
+      },
+      {
+        "private_slots": [
+          6
+        ],
+        "witness_index": 5
+      },
+      {
+        "private_slots": [
+          5
+        ],
+        "witness_index": 6
+      },
+      {
+        "private_slots": [
+          1
+        ],
+        "witness_index": 7
+      }
+    ],
+    "state": [
+      0,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 7,
+    "outer_v": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      0,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 8,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      0,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 9,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      0,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              0
+            ],
+            [
+              1,
+              "=",
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              2
+            ],
+            [
+              1,
+              "=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          2,
+          7
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              1
+            ],
+            [
+              1,
+              "=",
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              3
+            ],
+            [
+              1,
+              "=",
+              0
+            ]
+          ]
+        ],
+        "covers": [
+          4,
+          9
+        ],
+        "witness_index": 1
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              0
+            ],
+            [
+              1,
+              "=",
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              2
+            ],
+            [
+              1,
+              "=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          0,
+          8
+        ],
+        "witness_index": 2
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              1
+            ],
+            [
+              1,
+              "=",
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              3
+            ],
+            [
+              1,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          3,
+          11
+        ],
+        "witness_index": 3
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              2
+            ],
+            [
+              1,
+              "=",
+              0
+            ]
+          ]
+        ],
+        "covers": [
+          6
+        ],
+        "witness_index": 4
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              1
+            ],
+            [
+              1,
+              "=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          5
+        ],
+        "witness_index": 5
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              0
+            ],
+            [
+              1,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          1
+        ],
+        "witness_index": 6
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              3
+            ],
+            [
+              1,
+              "=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          10
+        ],
+        "witness_index": 7
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": true,
+    "obligation_index": 10,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          2,
+          7
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          4,
+          9
+        ],
+        "witness_index": 1
+      },
+      {
+        "private_slots": [
+          0,
+          8
+        ],
+        "witness_index": 2
+      },
+      {
+        "private_slots": [
+          3,
+          11
+        ],
+        "witness_index": 3
+      },
+      {
+        "private_slots": [
+          6
+        ],
+        "witness_index": 4
+      },
+      {
+        "private_slots": [
+          5
+        ],
+        "witness_index": 5
+      },
+      {
+        "private_slots": [
+          1
+        ],
+        "witness_index": 6
+      },
+      {
+        "private_slots": [
+          10
+        ],
+        "witness_index": 7
+      }
+    ],
+    "state": [
+      0,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              1
+            ],
+            [
+              1,
+              "=",
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              3
+            ],
+            [
+              1,
+              "=",
+              0
+            ]
+          ]
+        ],
+        "covers": [
+          4,
+          9
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              0
+            ],
+            [
+              1,
+              "=",
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              2
+            ],
+            [
+              1,
+              "=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          0,
+          8
+        ],
+        "witness_index": 1
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              1
+            ],
+            [
+              1,
+              "=",
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              "=",
+              3
+            ],
+            [
+              1,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          3,
+          11
+        ],
+        "witness_index": 2
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              3
+            ],
+            [
+              1,
+              "=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          10
+        ],
+        "witness_index": 3
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              2
+            ],
+            [
+              1,
+              "=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          7
+        ],
+        "witness_index": 4
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              2
+            ],
+            [
+              1,
+              "=",
+              0
+            ]
+          ]
+        ],
+        "covers": [
+          6
+        ],
+        "witness_index": 5
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              0
+            ],
+            [
+              1,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          1
+        ],
+        "witness_index": 6
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              1
+            ],
+            [
+              1,
+              "=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          5
+        ],
+        "witness_index": 7
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              0
+            ],
+            [
+              1,
+              "=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          2
+        ],
+        "witness_index": 8
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": true,
+    "obligation_index": 11,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          4,
+          9
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          0,
+          8
+        ],
+        "witness_index": 1
+      },
+      {
+        "private_slots": [
+          3,
+          11
+        ],
+        "witness_index": 2
+      },
+      {
+        "private_slots": [
+          10
+        ],
+        "witness_index": 3
+      },
+      {
+        "private_slots": [
+          7
+        ],
+        "witness_index": 4
+      },
+      {
+        "private_slots": [
+          6
+        ],
+        "witness_index": 5
+      },
+      {
+        "private_slots": [
+          1
+        ],
+        "witness_index": 6
+      },
+      {
+        "private_slots": [
+          5
+        ],
+        "witness_index": 7
+      },
+      {
+        "private_slots": [
+          2
+        ],
+        "witness_index": 8
+      }
+    ],
+    "state": [
+      0,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      3
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          3
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      3
+    ],
+    "multi_witness": false,
+    "obligation_index": 12,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          3
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      3
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          3
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      3
+    ],
+    "multi_witness": false,
+    "obligation_index": 13,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          3
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      3
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          3
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      3
+    ],
+    "multi_witness": false,
+    "obligation_index": 14,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          3
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      3
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          3
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      3
+    ],
+    "multi_witness": false,
+    "obligation_index": 15,
+    "outer_v": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          3
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 16,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 17,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 18,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 19,
+    "outer_v": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          2,
+          4,
+          5
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5
+    ],
+    "multi_witness": false,
+    "obligation_index": 20,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          2,
+          4,
+          5
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "!=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          4
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              2,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          5
+        ],
+        "witness_index": 1
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "!=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          2
+        ],
+        "witness_index": 2
+      }
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5
+    ],
+    "multi_witness": true,
+    "obligation_index": 21,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          4
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          5
+        ],
+        "witness_index": 1
+      },
+      {
+        "private_slots": [
+          2
+        ],
+        "witness_index": 2
+      }
+    ],
+    "state": [
+      1,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          2,
+          4,
+          5
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5
+    ],
+    "multi_witness": false,
+    "obligation_index": 22,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          2,
+          4,
+          5
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      2,
+      4,
+      5
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          2,
+          4,
+          5
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5
+    ],
+    "multi_witness": false,
+    "obligation_index": 23,
+    "outer_v": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          2,
+          4,
+          5
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      1,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      3,
+      6,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          3,
+          6,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      3,
+      6,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 24,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          3,
+          6,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      2,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      3,
+      6,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "!=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          3,
+          11
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          6
+        ],
+        "witness_index": 1
+      }
+    ],
+    "covered_slots": [
+      3,
+      6,
+      11
+    ],
+    "multi_witness": true,
+    "obligation_index": 25,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          3,
+          11
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          6
+        ],
+        "witness_index": 1
+      }
+    ],
+    "state": [
+      2,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      3,
+      6,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          3,
+          6,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      3,
+      6,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 26,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          3,
+          6,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      2,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      3,
+      6,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          3,
+          6,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      3,
+      6,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 27,
+    "outer_v": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          3,
+          6,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      2,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      6,
+      7
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          6,
+          7
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      6,
+      7
+    ],
+    "multi_witness": false,
+    "obligation_index": 28,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          6,
+          7
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      2,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      6,
+      7
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "!=",
+              0
+            ]
+          ]
+        ],
+        "covers": [
+          7
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "!=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          6
+        ],
+        "witness_index": 1
+      }
+    ],
+    "covered_slots": [
+      6,
+      7
+    ],
+    "multi_witness": true,
+    "obligation_index": 29,
+    "outer_v": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          7
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          6
+        ],
+        "witness_index": 1
+      }
+    ],
+    "state": [
+      2,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      6,
+      7
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          6,
+          7
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      6,
+      7
+    ],
+    "multi_witness": false,
+    "obligation_index": 30,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          6,
+          7
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      2,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      6,
+      7
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "!=",
+              0
+            ]
+          ]
+        ],
+        "covers": [
+          7
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "!=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          6
+        ],
+        "witness_index": 1
+      }
+    ],
+    "covered_slots": [
+      6,
+      7
+    ],
+    "multi_witness": true,
+    "obligation_index": 31,
+    "outer_v": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          7
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          6
+        ],
+        "witness_index": 1
+      }
+    ],
+    "state": [
+      2,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "multi_witness": false,
+    "obligation_index": 32,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      2,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "multi_witness": false,
+    "obligation_index": 33,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      2,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "multi_witness": false,
+    "obligation_index": 34,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      2,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "multi_witness": false,
+    "obligation_index": 35,
+    "outer_v": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      2,
+      3
+    ]
+  },
+  {
+    "active_slots": [
+      4,
+      6,
+      9
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          4,
+          6,
+          9
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      4,
+      6,
+      9
+    ],
+    "multi_witness": false,
+    "obligation_index": 36,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          4,
+          6,
+          9
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      3,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      4,
+      6,
+      9
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          4,
+          6,
+          9
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      4,
+      6,
+      9
+    ],
+    "multi_witness": false,
+    "obligation_index": 37,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          4,
+          6,
+          9
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      3,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      4,
+      6,
+      9
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          4,
+          6,
+          9
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      4,
+      6,
+      9
+    ],
+    "multi_witness": false,
+    "obligation_index": 38,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          4,
+          6,
+          9
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      3,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      4,
+      6,
+      9
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          4,
+          6,
+          9
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      4,
+      6,
+      9
+    ],
+    "multi_witness": false,
+    "obligation_index": 39,
+    "outer_v": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          4,
+          6,
+          9
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      3,
+      0
+    ]
+  },
+  {
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          7,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      7,
+      9,
+      10
+    ],
+    "multi_witness": false,
+    "obligation_index": 40,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          7,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      3,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          7,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      7,
+      9,
+      10
+    ],
+    "multi_witness": false,
+    "obligation_index": 41,
+    "outer_v": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          7,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      3,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "!=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          7
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "!=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          9
+        ],
+        "witness_index": 1
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              2,
+              "=",
+              0
+            ]
+          ]
+        ],
+        "covers": [
+          10
+        ],
+        "witness_index": 2
+      }
+    ],
+    "covered_slots": [
+      7,
+      9,
+      10
+    ],
+    "multi_witness": true,
+    "obligation_index": 42,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          7
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          9
+        ],
+        "witness_index": 1
+      },
+      {
+        "private_slots": [
+          10
+        ],
+        "witness_index": 2
+      }
+    ],
+    "state": [
+      3,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      7,
+      9,
+      10
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          7,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      7,
+      9,
+      10
+    ],
+    "multi_witness": false,
+    "obligation_index": 43,
+    "outer_v": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          7,
+          9,
+          10
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      3,
+      1
+    ]
+  },
+  {
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          5,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      5,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 44,
+    "outer_v": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          5,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      3,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          []
+        ],
+        "covers": [
+          5,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "covered_slots": [
+      5,
+      10,
+      11
+    ],
+    "multi_witness": false,
+    "obligation_index": 45,
+    "outer_v": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          5,
+          10,
+          11
+        ],
+        "witness_index": 0
+      }
+    ],
+    "state": [
+      3,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "!=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          5,
+          11
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          10
+        ],
+        "witness_index": 1
+      }
+    ],
+    "covered_slots": [
+      5,
+      10,
+      11
+    ],
+    "multi_witness": true,
+    "obligation_index": 46,
+    "outer_v": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          5,
+          11
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          10
+        ],
+        "witness_index": 1
+      }
+    ],
+    "state": [
+      3,
+      2
+    ]
+  },
+  {
+    "active_slots": [
+      5,
+      10,
+      11
+    ],
+    "alternatives": [
+      {
+        "active_DNF": [
+          [
+            [
+              0,
+              "!=",
+              3
+            ]
+          ]
+        ],
+        "covers": [
+          5
+        ],
+        "witness_index": 0
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "=",
+              1
+            ]
+          ]
+        ],
+        "covers": [
+          10
+        ],
+        "witness_index": 1
+      },
+      {
+        "active_DNF": [
+          [
+            [
+              1,
+              "=",
+              2
+            ]
+          ]
+        ],
+        "covers": [
+          11
+        ],
+        "witness_index": 2
+      }
+    ],
+    "covered_slots": [
+      5,
+      10,
+      11
+    ],
+    "multi_witness": true,
+    "obligation_index": 47,
+    "outer_v": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "private_slots": [
+      {
+        "private_slots": [
+          5
+        ],
+        "witness_index": 0
+      },
+      {
+        "private_slots": [
+          10
+        ],
+        "witness_index": 1
+      },
+      {
+        "private_slots": [
+          11
+        ],
+        "witness_index": 2
+      }
+    ],
+    "state": [
+      3,
+      2
+    ]
+  }
+]

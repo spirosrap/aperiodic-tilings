@@ -96,6 +96,10 @@ A proved sufficient zero-translation seed condition on twelve ordered axis state
 
 For a saved representative, varying only the adjacent weight-two orbit representative across its 12 even permutations gives a complete finite address certificate: 80 shared/guarded pairs cover 292 active obligations; two cases genuinely require level-three seed contacts. Independently materialized patches verify each guard, including a broken anchor equality and replacement. Ten additional conditional C1 exclusions, no closure scan. [Address equations, explicit parametric identities, exact scope and artifacts](notes/address-variation-witnesses.md).
 
+## Algebraic classification of the saved address cover
+
+The 80 witness records separate into 23 constant identities, 12 fixed-anchor final-factor identities, 23 fixed-anchor frame guards and 22 anchor/frame guards. The 35 uniform identities cover 234 of 292 assigned obligations. The remaining exact guards simplify to coordinate predicates, and the direct independent patch checker verifies all 960 record/slot comparisons. [Full classification, exact equations and reproducible cover](notes/address-template-classification.md). No new tables or exclusions.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 
