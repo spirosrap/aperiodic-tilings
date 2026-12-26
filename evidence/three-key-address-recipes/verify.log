@@ -1,0 +1,13 @@
+DIRECT PATCH PASS slot 0
+DIRECT PATCH PASS slot 1
+DIRECT PATCH PASS slot 2
+DIRECT PATCH PASS slot 3
+DIRECT PATCH PASS slot 4
+DIRECT PATCH PASS slot 5
+DIRECT PATCH PASS slot 6
+DIRECT PATCH PASS slot 7
+DIRECT PATCH PASS slot 8
+DIRECT PATCH PASS slot 9
+DIRECT PATCH PASS slot 10
+DIRECT PATCH PASS slot 11
+PASS independent recipe proof, grammar obstructions, broken branch {"broken_control": {"actual_p_axis": 1, "actual_relative": [[2, 3, -4, 1], [0, 0, 0, 0]], "failure": "relative frame/panel", "inferred_tau": [0, 0, 4, 0], "key": 11, "required": [[2, 1, 3, -4], [0, 0, 0, 0]], "slot": 1, "wrong_branch": 0}, "direct_recipe_checks": 36, "old_selected_pair_matches": 2, "scope": "same twelve frame tables, three obligations; direct patch geometry only", "seconds": 5.232, "unbranched_unsat_checks": 12}

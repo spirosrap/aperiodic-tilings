@@ -1,0 +1,2030 @@
+[
+  {
+    "axis": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": null,
+    "depth": 3,
+    "key": 6,
+    "nodes": 31,
+    "omitted": 2,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": null,
+    "depth": 3,
+    "key": 6,
+    "nodes": 46,
+    "omitted": 5,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 2,
+    "omitted": 1,
+    "solution": false,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 2,
+    "omitted": 3,
+    "solution": false,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 3,
+    "key": 6,
+    "nodes": 134,
+    "omitted": 2,
+    "solution": false,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 3,
+    "key": 6,
+    "nodes": 134,
+    "omitted": 5,
+    "solution": false,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 2,
+    "key": 6,
+    "nodes": 8,
+    "omitted": 1,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 2,
+    "key": 6,
+    "nodes": 8,
+    "omitted": 3,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 3,
+    "key": 6,
+    "nodes": 636,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 5,
+    "depth": 3,
+    "key": 6,
+    "nodes": 688,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 2,
+    "key": 6,
+    "nodes": 14,
+    "omitted": 1,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 12,
+    "omitted": 3,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 3,
+    "key": 6,
+    "nodes": 536,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 3,
+    "key": 6,
+    "nodes": 785,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 23,
+    "omitted": 1,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 12,
+    "omitted": 3,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 3,
+    "key": 6,
+    "nodes": 750,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 3,
+    "key": 6,
+    "nodes": 816,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 28,
+    "omitted": 1,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 5,
+    "depth": 2,
+    "key": 6,
+    "nodes": 16,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 4,
+    "depth": 3,
+    "key": 6,
+    "nodes": 580,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 2,
+    "depth": 3,
+    "key": 6,
+    "nodes": 496,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 17,
+    "omitted": 1,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": 7,
+    "depth": 2,
+    "key": 6,
+    "nodes": 8,
+    "omitted": 3,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": 4,
+    "depth": 3,
+    "key": 6,
+    "nodes": 1116,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": 2,
+    "depth": 3,
+    "key": 6,
+    "nodes": 189,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 7,
+    "omitted": 1,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 2,
+    "omitted": 3,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": 5,
+    "depth": 3,
+    "key": 6,
+    "nodes": 755,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": 8,
+    "depth": 3,
+    "key": 6,
+    "nodes": 360,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 2,
+    "omitted": 1,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 2,
+    "omitted": 3,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 7,
+    "depth": 3,
+    "key": 6,
+    "nodes": 86,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 11,
+    "depth": 3,
+    "key": 6,
+    "nodes": 97,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 24,
+    "omitted": 1,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 7,
+    "depth": 2,
+    "key": 6,
+    "nodes": 11,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 4,
+    "depth": 3,
+    "key": 6,
+    "nodes": 654,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 4,
+    "depth": 3,
+    "key": 6,
+    "nodes": 662,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 9,
+    "omitted": 1,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 7,
+    "omitted": 3,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": 9,
+    "depth": 3,
+    "key": 6,
+    "nodes": 196,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": 9,
+    "depth": 3,
+    "key": 6,
+    "nodes": 168,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": 8,
+    "depth": 2,
+    "key": 6,
+    "nodes": 24,
+    "omitted": 1,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 5,
+    "omitted": 3,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": 4,
+    "depth": 3,
+    "key": 6,
+    "nodes": 516,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": 2,
+    "depth": 3,
+    "key": 6,
+    "nodes": 167,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 5,
+    "omitted": 1,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 4,
+    "omitted": 3,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 5,
+    "depth": 3,
+    "key": 6,
+    "nodes": 542,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 4,
+    "depth": 3,
+    "key": 6,
+    "nodes": 462,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 2,
+    "key": 6,
+    "nodes": 13,
+    "omitted": 1,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 6,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 3,
+    "key": 6,
+    "nodes": 727,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 6,
+    "depth": 3,
+    "key": 6,
+    "nodes": 378,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 14,
+    "omitted": 1,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 5,
+    "omitted": 3,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 6,
+    "depth": 3,
+    "key": 6,
+    "nodes": 1220,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 11,
+    "depth": 3,
+    "key": 6,
+    "nodes": 291,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 2,
+    "key": 6,
+    "nodes": 8,
+    "omitted": 1,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": null,
+    "depth": 2,
+    "key": 6,
+    "nodes": 4,
+    "omitted": 3,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 3,
+    "key": 6,
+    "nodes": 143,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 3,
+    "key": 6,
+    "nodes": 151,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": 6,
+    "depth": 2,
+    "key": 6,
+    "nodes": 27,
+    "omitted": 1,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 7,
+    "depth": 2,
+    "key": 6,
+    "nodes": 13,
+    "omitted": 3,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 3,
+    "key": 6,
+    "nodes": 1320,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 7,
+    "depth": 3,
+    "key": 6,
+    "nodes": 1239,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": null,
+    "depth": 3,
+    "key": 10,
+    "nodes": 213,
+    "omitted": 2,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": null,
+    "depth": 3,
+    "key": 10,
+    "nodes": 239,
+    "omitted": 5,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 2,
+    "key": 10,
+    "nodes": 12,
+    "omitted": 1,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 2,
+    "key": 10,
+    "nodes": 12,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 924,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 1271,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": 8,
+    "depth": 2,
+    "key": 10,
+    "nodes": 15,
+    "omitted": 1,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 7,
+    "omitted": 3,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 3,
+    "key": 10,
+    "nodes": 1143,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 3,
+    "key": 10,
+    "nodes": 991,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 2,
+    "key": 10,
+    "nodes": 10,
+    "omitted": 1,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 5,
+    "omitted": 3,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 3,
+    "key": 10,
+    "nodes": 1076,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": 8,
+    "depth": 3,
+    "key": 10,
+    "nodes": 663,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 381,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 347,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 5,
+    "depth": 2,
+    "key": 10,
+    "nodes": 9,
+    "omitted": 1,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 3,
+    "depth": 2,
+    "key": 10,
+    "nodes": 9,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 5,
+    "depth": 3,
+    "key": 10,
+    "nodes": 771,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 3,
+    "depth": 3,
+    "key": 10,
+    "nodes": 679,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 3,
+    "omitted": 1,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 3,
+    "omitted": 3,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 591,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 587,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": 2,
+    "depth": 2,
+    "key": 10,
+    "nodes": 11,
+    "omitted": 1,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": 3,
+    "depth": 2,
+    "key": 10,
+    "nodes": 11,
+    "omitted": 3,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": 2,
+    "depth": 3,
+    "key": 10,
+    "nodes": 910,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": 3,
+    "depth": 3,
+    "key": 10,
+    "nodes": 660,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": 5,
+    "depth": 2,
+    "key": 10,
+    "nodes": 9,
+    "omitted": 1,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 2,
+    "key": 10,
+    "nodes": 10,
+    "omitted": 3,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 5,
+    "depth": 3,
+    "key": 10,
+    "nodes": 700,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 524,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 2,
+    "key": 10,
+    "nodes": 5,
+    "omitted": 1,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 2,
+    "key": 10,
+    "nodes": 5,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 912,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 737,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 8,
+    "depth": 2,
+    "key": 10,
+    "nodes": 9,
+    "omitted": 1,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 5,
+    "omitted": 3,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": 8,
+    "depth": 3,
+    "key": 10,
+    "nodes": 423,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 3,
+    "key": 10,
+    "nodes": 269,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": 5,
+    "depth": 2,
+    "key": 10,
+    "nodes": 22,
+    "omitted": 1,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": 3,
+    "depth": 2,
+    "key": 10,
+    "nodes": 15,
+    "omitted": 3,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": 4,
+    "depth": 3,
+    "key": 10,
+    "nodes": 1073,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": 2,
+    "depth": 3,
+    "key": 10,
+    "nodes": 601,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 6,
+    "omitted": 1,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 7,
+    "depth": 2,
+    "key": 10,
+    "nodes": 7,
+    "omitted": 3,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 2,
+    "depth": 3,
+    "key": 10,
+    "nodes": 633,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 3,
+    "depth": 3,
+    "key": 10,
+    "nodes": 924,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 8,
+    "depth": 2,
+    "key": 10,
+    "nodes": 9,
+    "omitted": 1,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 6,
+    "depth": 2,
+    "key": 10,
+    "nodes": 7,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 7,
+    "depth": 3,
+    "key": 10,
+    "nodes": 959,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 3,
+    "key": 10,
+    "nodes": 673,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 4,
+    "depth": 2,
+    "key": 10,
+    "nodes": 11,
+    "omitted": 1,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 4,
+    "depth": 2,
+    "key": 10,
+    "nodes": 11,
+    "omitted": 3,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 4,
+    "depth": 3,
+    "key": 10,
+    "nodes": 809,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 2,
+    "depth": 3,
+    "key": 10,
+    "nodes": 269,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 2,
+    "key": 10,
+    "nodes": 6,
+    "omitted": 1,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": null,
+    "depth": 2,
+    "key": 10,
+    "nodes": 3,
+    "omitted": 3,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 3,
+    "key": 10,
+    "nodes": 396,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": 7,
+    "depth": 3,
+    "key": 10,
+    "nodes": 413,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 2,
+    "key": 10,
+    "nodes": 15,
+    "omitted": 1,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 7,
+    "depth": 2,
+    "key": 10,
+    "nodes": 12,
+    "omitted": 3,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 3,
+    "depth": 3,
+    "key": 10,
+    "nodes": 369,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 3,
+    "depth": 3,
+    "key": 10,
+    "nodes": 375,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": null,
+    "depth": 3,
+    "key": 11,
+    "nodes": 67,
+    "omitted": 2,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": null,
+    "depth": 3,
+    "key": 11,
+    "nodes": 30,
+    "omitted": 5,
+    "solution": false,
+    "value": null
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 3,
+    "key": 11,
+    "nodes": 463,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 3,
+    "key": 11,
+    "nodes": 464,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 2,
+    "key": 11,
+    "nodes": 6,
+    "omitted": 1,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 2,
+    "key": 11,
+    "nodes": 6,
+    "omitted": 3,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 632,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 597,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 2,
+    "omitted": 1,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 2,
+    "omitted": 3,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 3,
+    "key": 11,
+    "nodes": 326,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": 7,
+    "depth": 3,
+    "key": 11,
+    "nodes": 197,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 5,
+    "omitted": 1,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 0,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 5,
+    "omitted": 3,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 0,
+    "cost": 3,
+    "depth": 3,
+    "key": 11,
+    "nodes": 396,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 0,
+    "cost": 5,
+    "depth": 3,
+    "key": 11,
+    "nodes": 741,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 7,
+    "depth": 2,
+    "key": 11,
+    "nodes": 5,
+    "omitted": 1,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 7,
+    "depth": 2,
+    "key": 11,
+    "nodes": 7,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 1,
+    "depth": 3,
+    "key": 11,
+    "nodes": 203,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": 3,
+    "depth": 3,
+    "key": 11,
+    "nodes": 768,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 379,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 487,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 7,
+    "omitted": 1,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": 7,
+    "depth": 2,
+    "key": 11,
+    "nodes": 13,
+    "omitted": 3,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 485,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 595,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 9,
+    "depth": 3,
+    "key": 11,
+    "nodes": 423,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 1,
+    "cost": 9,
+    "depth": 3,
+    "key": 11,
+    "nodes": 505,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 2,
+    "key": 11,
+    "nodes": 7,
+    "omitted": 1,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 2,
+    "key": 11,
+    "nodes": 8,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 1258,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": 4,
+    "depth": 3,
+    "key": 11,
+    "nodes": 1264,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": 7,
+    "depth": 3,
+    "key": 11,
+    "nodes": 559,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 641,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 247,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 278,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 2,
+    "cost": 7,
+    "depth": 2,
+    "key": 11,
+    "nodes": 7,
+    "omitted": 1,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 7,
+    "depth": 2,
+    "key": 11,
+    "nodes": 9,
+    "omitted": 3,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 340,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 2,
+    "cost": 6,
+    "depth": 3,
+    "key": 11,
+    "nodes": 363,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 3,
+    "omitted": 1,
+    "solution": false,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 2,
+    "key": 11,
+    "nodes": 4,
+    "omitted": 3,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 1,
+    "depth": 3,
+    "key": 11,
+    "nodes": 73,
+    "omitted": 2,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 2,
+    "depth": 3,
+    "key": 11,
+    "nodes": 79,
+    "omitted": 5,
+    "solution": true,
+    "value": 0
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 2,
+    "key": 11,
+    "nodes": 11,
+    "omitted": 1,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 6,
+    "depth": 2,
+    "key": 11,
+    "nodes": 13,
+    "omitted": 3,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 3,
+    "key": 11,
+    "nodes": 704,
+    "omitted": 2,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": 5,
+    "depth": 3,
+    "key": 11,
+    "nodes": 691,
+    "omitted": 5,
+    "solution": true,
+    "value": 1
+  },
+  {
+    "axis": 3,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 3,
+    "omitted": 1,
+    "solution": false,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": 4,
+    "depth": 2,
+    "key": 11,
+    "nodes": 6,
+    "omitted": 3,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": 3,
+    "depth": 3,
+    "key": 11,
+    "nodes": 584,
+    "omitted": 2,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": 3,
+    "depth": 3,
+    "key": 11,
+    "nodes": 1254,
+    "omitted": 5,
+    "solution": true,
+    "value": 2
+  },
+  {
+    "axis": 3,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 1,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": null,
+    "depth": 2,
+    "key": 11,
+    "nodes": 0,
+    "omitted": 3,
+    "solution": false,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 3,
+    "depth": 3,
+    "key": 11,
+    "nodes": 315,
+    "omitted": 2,
+    "solution": true,
+    "value": 3
+  },
+  {
+    "axis": 3,
+    "cost": 4,
+    "depth": 3,
+    "key": 11,
+    "nodes": 533,
+    "omitted": 5,
+    "solution": true,
+    "value": 3
+  }
+]

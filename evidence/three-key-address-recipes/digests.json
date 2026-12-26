@@ -1,0 +1,13 @@
+{
+  "evidence/three-key-address-recipes/independent-check.json": "ef5626c8fae1928ddf69928385876a8615a2a363ae1e195ad563f19b1875794a",
+  "evidence/three-key-address-recipes/independent-equations.json": "2f8fdcc75fb6ab7b5c68254c71a8a1ae40ca69c607ff3622427becabb2c33ce1",
+  "evidence/three-key-address-recipes/independent-unbranched-check.json": "009330a1cc645046e7d8be97874cb170403271f3722ae9a50a131bf5613db748",
+  "evidence/three-key-address-recipes/recipes.json": "1c2b749e4de6b8f4f30bb4d4caf3e2e3ee7f722c56f6a80856e0450a33b315b6",
+  "evidence/three-key-address-recipes/selected-witnesses.json": "6d46b5331f5e40b1a32a19dc36f69e1ab7b46d4c330d90c69addb8fa48b2386f",
+  "evidence/three-key-address-recipes/summary.json": "a46fbbbe0b4c982ecc16ce0742f7f29475e5abbc4e02428bb6b23793edd8b323",
+  "evidence/three-key-address-recipes/synthesis-attempts.json": "840297a27b523ce76b41c462d4bdf1ad52dd4ad82d75995108f0da5645cb13ea",
+  "evidence/three-key-address-recipes/synthesis.log": "9f72eb0dee6a4630b672f023e5b2b3a1360eed2c69d3eb24c4f2af850bdf3961",
+  "evidence/three-key-address-recipes/verify.log": "15140e8208d70957c14763740d798e69f05f2ae0061923feca5515a14930dde6",
+  "experiments/synthesize_three_key_recipes.py": "d56734fe0c348aed8fc3b6ec1970e492c26e5c06b861b1238ebcc6a628f87cef",
+  "experiments/verify_three_key_recipes.py": "0aa1b70eddce66243f2513dc129b885ceb5e71e7d3e082e4bf97a11b5493597f"
+}

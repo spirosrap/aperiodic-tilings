@@ -1,0 +1,98 @@
+[
+  {
+    "depth": 2,
+    "independent_nodes": 1,
+    "key": 6,
+    "max_weight_signature_coverage": 7,
+    "omitted": 1,
+    "unsat": true
+  },
+  {
+    "depth": 2,
+    "independent_nodes": 1,
+    "key": 6,
+    "max_weight_signature_coverage": 7,
+    "omitted": 3,
+    "unsat": true
+  },
+  {
+    "depth": 3,
+    "independent_nodes": 31,
+    "key": 6,
+    "max_weight_signature_coverage": 10,
+    "omitted": 2,
+    "unsat": true
+  },
+  {
+    "depth": 3,
+    "independent_nodes": 46,
+    "key": 6,
+    "max_weight_signature_coverage": 10,
+    "omitted": 5,
+    "unsat": true
+  },
+  {
+    "depth": 2,
+    "independent_nodes": 1,
+    "key": 10,
+    "max_weight_signature_coverage": 10,
+    "omitted": 1,
+    "unsat": true
+  },
+  {
+    "depth": 2,
+    "independent_nodes": 1,
+    "key": 10,
+    "max_weight_signature_coverage": 10,
+    "omitted": 3,
+    "unsat": true
+  },
+  {
+    "depth": 3,
+    "independent_nodes": 213,
+    "key": 10,
+    "max_weight_signature_coverage": 12,
+    "omitted": 2,
+    "unsat": true
+  },
+  {
+    "depth": 3,
+    "independent_nodes": 239,
+    "key": 10,
+    "max_weight_signature_coverage": 12,
+    "omitted": 5,
+    "unsat": true
+  },
+  {
+    "depth": 2,
+    "independent_nodes": 1,
+    "key": 11,
+    "max_weight_signature_coverage": 7,
+    "omitted": 1,
+    "unsat": true
+  },
+  {
+    "depth": 2,
+    "independent_nodes": 1,
+    "key": 11,
+    "max_weight_signature_coverage": 7,
+    "omitted": 3,
+    "unsat": true
+  },
+  {
+    "depth": 3,
+    "independent_nodes": 67,
+    "key": 11,
+    "max_weight_signature_coverage": 11,
+    "omitted": 2,
+    "unsat": true
+  },
+  {
+    "depth": 3,
+    "independent_nodes": 30,
+    "key": 11,
+    "max_weight_signature_coverage": 11,
+    "omitted": 5,
+    "unsat": true
+  }
+]

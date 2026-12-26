@@ -100,6 +100,10 @@ For a saved representative, varying only the adjacent weight-two orbit represent
 
 The 80 witness records separate into 23 constant identities, 12 fixed-anchor final-factor identities, 23 fixed-anchor frame guards and 22 anchor/frame guards. The 35 uniform identities cover 234 of 292 assigned obligations. The remaining exact guards simplify to coordinate predicates, and the direct independent patch checker verifies all 960 record/slot comparisons. [Full classification, exact equations and reproducible cover](notes/address-template-classification.md). No new tables or exclusions.
 
+## Permutation-dependent recipes for the three hard address keys
+
+On the same twelve-choice slice, keys 6, 10 and 11 now have four coordinate-image branches each with the last digit inferred by anchor equality. All 36 obligations pass independent direct patch checks. Exact constraint searches refute an unbranched rule in the declared finite bit-vector formula grammar (depth 2 or 3), not more general constructions. [Explicit formulas, branch proof, old-cover comparison and controls](notes/three-key-address-recipes.md). No new tables or exclusions.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

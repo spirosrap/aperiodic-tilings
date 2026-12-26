@@ -1,0 +1,24 @@
+{
+  "branches": 12,
+  "grammar_signatures": 5393,
+  "keys": [
+    6,
+    10,
+    11
+  ],
+  "new_candidate_tables": 0,
+  "new_depth_counts": {
+    "2": 6,
+    "3": 30
+  },
+  "obligations": 36,
+  "old_depth_counts": {
+    "2": 26,
+    "3": 10
+  },
+  "old_guarded_records": 25,
+  "selected_exact_old_pair_count": 2,
+  "time_seconds": 9.2,
+  "unbranched_solutions": 0,
+  "unbranched_tests": 12
+}
