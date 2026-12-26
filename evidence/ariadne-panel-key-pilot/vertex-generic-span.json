@@ -1,0 +1,13 @@
+{
+  "variables": 15360,
+  "hierarchy_rows": 320604,
+  "rank": 15240,
+  "free_dimensions": 120,
+  "max_basis_coeff": 5136,
+  "max_basis_width": 125,
+  "periodic_rows": 43680,
+  "not_forced_by_hierarchy_rows": 0,
+  "first_unforced_rows": [],
+  "seconds": 93.027,
+  "scope": "Exact integer fraction-free row-span. A free generic proper-frame point orbit covers any point in a vertex pocket by specialization (stabilizers identify variables). Zero unforced periodic rows excludes arbitrary independently confined vertex-pocket occupancy redesigns preserving the hierarchy and incident tile neighborhoods, but not features extending outside those neighborhoods or nonlocal deformation."
+}

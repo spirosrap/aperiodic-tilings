@@ -1,0 +1,12 @@
+{
+  "input_language_sha256": "5b089bd2dec8e6eb091bada1cbaa44b247cdeb1fb3a887efa5e1fd9c7f961363",
+  "geometric_parents": 16,
+  "variables": 1224,
+  "coverage": 61,
+  "conflicts": 191196,
+  "missing_clauses": 191273,
+  "multiple_clauses": 200489,
+  "seconds": 0.63,
+  "geom-missing_sha256": "11d1986a4126a7dffd6a872d30db6179960e35d75bc3fc2962c4d4b04cd4d475",
+  "geom-multiple_sha256": "9b31dc7f4a12e2312b80fc67cc2e0aab6c8804bc1dd91b2a971fbd6bf829489c"
+}

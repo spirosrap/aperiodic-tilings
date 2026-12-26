@@ -1,0 +1,8 @@
+{
+  "level": 3,
+  "tiles": 4096,
+  "cells": 61440,
+  "complete_vertices": 46529,
+  "distinct_complete_star_types": 949,
+  "all_in_proved_closure": true
+}

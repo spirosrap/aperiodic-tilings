@@ -1,0 +1,29 @@
+{
+  "status": "verified_unsat_by_independent_geometry_and_RUP",
+  "required_cells": 108,
+  "candidate_poses": 2904,
+  "clauses": 422160,
+  "conflicts": 422052,
+  "rup_additions": 642,
+  "deletions": 25097,
+  "checked_hints": 39572,
+  "empty_clause": true,
+  "seconds": 1.223,
+  "cnf_sha256": "85bb9e3d7ef8b049d652ec8d234e04a4100177ccc0cfd015b622bde79606417a",
+  "lrat_sha256": "98f1341eb6bace95465d07bd553edff4ec538db4a42d101446dd27473c939fee",
+  "tested_pose": [
+    [
+      -4,
+      -2,
+      1,
+      3
+    ],
+    [
+      2,
+      4,
+      0,
+      0
+    ]
+  ],
+  "scope": "The tested same-frame translation contact cannot have both fixed tiles fully surrounded in a registered tiling with the entire 1896-pose panel relaxation. One excluded contact only; not all 1767 extras or continuous geometry. Independent Python certificate replay, not Lean."
+}

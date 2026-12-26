@@ -1,0 +1,17 @@
+{
+  "language_size": 1224,
+  "period": [
+    3,
+    4,
+    4,
+    5
+  ],
+  "cells": 240,
+  "tile_count": 16,
+  "candidate_poses": 10608,
+  "nodes": 1,
+  "best_tile_count": 1,
+  "search_seconds": 0.009,
+  "total_seconds": 9.717,
+  "status": "exhaustive_no_tiling_this_torus"
+}

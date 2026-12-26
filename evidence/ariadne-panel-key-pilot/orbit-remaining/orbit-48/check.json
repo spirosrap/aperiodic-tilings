@@ -1,0 +1,31 @@
+{
+  "status": "verified_unsat_by_independent_geometry_and_RUP",
+  "required_cells": 107,
+  "candidate_poses": 3060,
+  "clauses": 537497,
+  "conflicts": 537390,
+  "rup_additions": 1265,
+  "deletions": 32,
+  "checked_hints": 30517,
+  "empty_clause": true,
+  "seconds": 1.314,
+  "cnf_sha256": "99935c14a0fa8920ab8a944631fbaab1afc7dc538c1646df28e715c7bb909e6a",
+  "lrat_sha256": "198e5e25f074e7b1add150c92e3c71d7e70a7235f1c0fcc75f9e68388da65d9a",
+  "tested_pose": [
+    [
+      -4,
+      2,
+      3,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      -2
+    ]
+  ],
+  "language_sha256": "2e2177b8747f8ee5705a9b6520bc81ee8b0a885cb1a3985df5d9d271fd25331d",
+  "language_size": 1896,
+  "scope": "The tested relative contact cannot have both fixed tiles fully surrounded in a registered tiling with the stated panel relaxation. One excluded contact only; not all 1767 extras or continuous geometry. Independent Python certificate replay, not Lean."
+}

@@ -1,0 +1,26 @@
+{
+  "language_sha256": "5b089bd2dec8e6eb091bada1cbaa44b247cdeb1fb3a887efa5e1fd9c7f961363",
+  "geometric_parents": 16,
+  "proofs": {
+    "missing": {
+      "status": "verified_unsat",
+      "clauses": 191273,
+      "rup_additions": 30952,
+      "checked_hints": 2957803,
+      "deletions": 151122,
+      "cnf_sha256": "11d1986a4126a7dffd6a872d30db6179960e35d75bc3fc2962c4d4b04cd4d475",
+      "lrat_sha256": "0b4dd5c98ebd54ad9a0e717cb9b7d233430c53f82d74a8247cdba08bd59c41b0"
+    },
+    "multiple": {
+      "status": "verified_unsat",
+      "clauses": 200489,
+      "rup_additions": 769,
+      "checked_hints": 22843,
+      "deletions": 24,
+      "cnf_sha256": "9b31dc7f4a12e2312b80fc67cc2e0aab6c8804bc1dd91b2a971fbd6bf829489c",
+      "lrat_sha256": "1a7b31668efa8d229487300d704559b254aebe87d1c9285d8a9d32804960140a"
+    }
+  },
+  "seconds": 6.219,
+  "scope": "Every complete legal first cover has exactly one compatible geometric parent support family, with compatibility defined by no partial overlap with observed tiles. Presence of all children, coarsening legality, and aperiodicity remain separate."
+}

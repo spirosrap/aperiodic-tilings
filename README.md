@@ -10,6 +10,12 @@ The Lean kernel accepted `F129.Geometry.F129_marked_aperiodic`: a legal infinite
 
 ARIADNE names the marked model, not a proved geometric monotile. The bare chair admits periodic tilings; a surface-key construction that forces the allowed marked contacts and registration in arbitrary Euclidean tilings remains open. This builds on Kamenetsky's [frame-marking framework](https://arxiv.org/abs/2610.00916), without claiming priority or peer review.
 
+## ARIADNE geometry phase paused · 27 December 2026
+
+**Concrete obstruction, not a retraction.** Independent complementary panel keys force additional contacts; an explicit 240-cell periodic quotient satisfies the relaxed language but violates original F129. A stronger exact vertex-star row-span calculation also excludes small (half-unit) polyhedral deformations preserving the fixed F129 placement hierarchy. The marked Lean theorem remains valid; unrestricted geometric realization remains open. We are pausing this design route rather than repeatedly testing similar reliefs. [Proof scope, reproducible algorithms and evidence](notes/ariadne-geometric-obstruction.md).
+
+**Next direction:** independent targeted Lean replay of the separate [JACKIE construction](https://github.com/jconorgrogan/palomar-chair-verification) at its pinned public proof revision, followed by geometry-first exploration if warranted. The author reports a successful Lean build with the former C premise discharged; full external verification timed out. Our replay is in progress, not a new result or a priority claim.
+
 ## Earlier computational checkpoint · 26 December, 15:38 Athens
 
 [Completed computational checkpoint and reproducible evidence](notes/skydive-final-2026-12-26.md). Within the fixed 12^15 labelled, marked lattice model, the original and independent C1 computations agree: **638,276,952 exact C1 passes; 15,407,020,936,309,416 failures; zero unclassified.** Three specific marked tables (B563, F129, F322) have separately replayed finite C1–C3 certificates. The written global argument and broader C3 reduction await independent review; geometric realization remains open. An additional expensive direct B563 shell test was intentionally stopped, not inferred complete. [Replay packages and checksums](evidence/skydive-final-2026-12-26/). [Earlier 11:20 freeze](notes/skydive-checkpoint-2026-12-26.md) and the historical entries below record the path to the current result, not current unclassified counts.

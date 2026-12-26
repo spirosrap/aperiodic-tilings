@@ -1,0 +1,11 @@
+{
+  "variables": 1280,
+  "hierarchy_rows": 25393,
+  "rank": 1273,
+  "free_dimensions": 7,
+  "periodic_rows": 3604,
+  "not_forced_by_hierarchy_rows": 0,
+  "first_unforced_rows": [],
+  "seconds": 18.946,
+  "scope": "Exact rational span only. If no unforced rows, any octant-box occupation preserving every hierarchical star necessarily also preserves every periodic witness star, irrespective of binary feasibility."
+}

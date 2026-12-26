@@ -1,0 +1,7 @@
+{
+  "hierarchy_star_types_retained": 16,
+  "modulus": 65521,
+  "rank": 843,
+  "periodic_rows_not_forced_in_modular_control": 43680,
+  "scope": "Deliberately incomplete premise; nonzero residues show the row-span checker is not vacuous. Main result exact integer."
+}

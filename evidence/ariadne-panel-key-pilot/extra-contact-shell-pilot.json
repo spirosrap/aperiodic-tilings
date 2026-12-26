@@ -1,0 +1,513 @@
+{
+  "hierarchy_contact_sizes": [
+    52,
+    74,
+    80,
+    80
+  ],
+  "first_shell": {
+    "status": "found",
+    "nodes": 9,
+    "seconds": 0.005,
+    "required_cells": 54,
+    "candidate_poses": 1452,
+    "fixed": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "target_roots": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "tiles": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          -4,
+          -3,
+          -2
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          4,
+          -3
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          -4,
+          3
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          -4,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        [
+          0,
+          2,
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        [
+          2,
+          0,
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        [
+          2,
+          2,
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        [
+          2,
+          2,
+          2,
+          0
+        ]
+      ]
+    ],
+    "direct_replay": true
+  },
+  "both_root_shells": {
+    "status": "limit",
+    "nodes": 10001,
+    "seconds": 15.1,
+    "required_cells": 107,
+    "candidate_poses": 3060,
+    "fixed": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "target_roots": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "restricted_periodic_support": {
+    "restricted_support": "U+ker(x0+2x1+4x2+8x3 mod 15); proper coordinate permutations only",
+    "edge_types": 26,
+    "impossible_edge_types": 24,
+    "edges": [
+      {
+        "translation": [
+          -2,
+          -1,
+          -1,
+          1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          -2,
+          -1,
+          1,
+          0
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          -2,
+          1,
+          0,
+          0
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "compatible_marked_pairs": 144
+      },
+      {
+        "translation": [
+          -1,
+          -1,
+          1,
+          -2
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          -1,
+          0,
+          0,
+          2
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          -1,
+          0,
+          2,
+          1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          -1,
+          1,
+          -2,
+          -1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          -1,
+          1,
+          0,
+          -2
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          -1,
+          2,
+          1,
+          1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          0,
+          -2,
+          -1,
+          1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          0,
+          -2,
+          1,
+          0
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          0,
+          0,
+          -2,
+          1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          0,
+          0,
+          2,
+          -1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          0,
+          2,
+          -1,
+          0
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          0,
+          2,
+          1,
+          -1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          1,
+          -2,
+          -1,
+          -1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          1,
+          -1,
+          0,
+          2
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          1,
+          -1,
+          2,
+          1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          1,
+          0,
+          -2,
+          -1
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          1,
+          0,
+          0,
+          -2
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          1,
+          1,
+          -1,
+          2
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "compatible_marked_pairs": 144
+      },
+      {
+        "translation": [
+          2,
+          -1,
+          0,
+          0
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          2,
+          1,
+          -1,
+          0
+        ],
+        "compatible_marked_pairs": 0
+      },
+      {
+        "translation": [
+          2,
+          1,
+          1,
+          -1
+        ],
+        "compatible_marked_pairs": 0
+      }
+    ]
+  },
+  "caveat": "Finite legal shell witnesses do not prove infinite extension; restricted periodic support failure does not prove absence of other periodic tilings."
+}

@@ -1,0 +1,106 @@
+{
+  "input_language_sha256": "5b089bd2dec8e6eb091bada1cbaa44b247cdeb1fb3a887efa5e1fd9c7f961363",
+  "families": 16,
+  "root_center_cases": 181,
+  "family_comparisons": 2896,
+  "details": [
+    {
+      "family": 0,
+      "near_root_children": 16,
+      "center_frames": 1,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 1,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 2,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 3,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 4,
+      "near_root_children": 5,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 5,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 6,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 7,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 8,
+      "near_root_children": 5,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 9,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 10,
+      "near_root_children": 5,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 11,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 12,
+      "near_root_children": 5,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 13,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 14,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    },
+    {
+      "family": 15,
+      "near_root_children": 6,
+      "center_frames": 12,
+      "unique_center_family_matches_root": true
+    }
+  ],
+  "broken_control": "With center support only, all 16 families survive.",
+  "scope": "Conditional on geometric U in L1, every compatible geometric parent has all 16 children in any full registered L1 tiling."
+}

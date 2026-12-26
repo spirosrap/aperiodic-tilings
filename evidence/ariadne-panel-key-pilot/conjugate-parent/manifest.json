@@ -1,0 +1,12 @@
+{
+  "input_language_sha256": "5b089bd2dec8e6eb091bada1cbaa44b247cdeb1fb3a887efa5e1fd9c7f961363",
+  "variables": 1224,
+  "coverage": 61,
+  "conflicts": 191196,
+  "families": 384,
+  "role_instances": 384,
+  "distinct_family_children": 483,
+  "clauses": 191641,
+  "cnf_sha256": "8390051d2867c8e8de36942333fde5a11267ab1b2afa96a9ec2883229f5feb7a",
+  "seconds": 1.18
+}

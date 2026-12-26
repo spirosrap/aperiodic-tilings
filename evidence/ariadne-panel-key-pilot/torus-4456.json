@@ -1,0 +1,17 @@
+{
+  "language_size": 1224,
+  "period": [
+    4,
+    4,
+    5,
+    6
+  ],
+  "cells": 480,
+  "tile_count": 32,
+  "candidate_poses": 47292,
+  "nodes": 2045,
+  "best_tile_count": 6,
+  "search_seconds": 60.183,
+  "total_seconds": 88.104,
+  "status": "bounded_inconclusive"
+}

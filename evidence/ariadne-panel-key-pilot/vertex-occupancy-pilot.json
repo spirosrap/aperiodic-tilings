@@ -1,0 +1,395 @@
+{
+  "variables": 1280,
+  "hierarchy_equations": 25393,
+  "periodic_equations": 3604,
+  "novel_periodic_equations": 2328,
+  "attempts": [
+    {
+      "row": 0,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 0,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 1,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 1,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 2,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 2,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 3,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 3,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 4,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 4,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 5,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 5,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 6,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 6,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 7,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 7,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 8,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 8,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 9,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 9,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 10,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 10,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 11,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 11,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 12,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 12,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 13,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 13,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 14,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 14,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 15,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 15,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 16,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 16,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 17,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 17,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 18,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 18,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 19,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 19,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 20,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 20,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 21,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 21,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 22,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 22,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 23,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 23,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 24,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 24,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 25,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 25,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 26,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 26,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 27,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 27,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 28,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 28,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 29,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 29,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 30,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 30,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    },
+    {
+      "row": 31,
+      "sign": 1,
+      "status": 0,
+      "objective": 1.0
+    },
+    {
+      "row": 31,
+      "sign": -1,
+      "status": 0,
+      "objective": -1.0
+    }
+  ],
+  "found": null,
+  "seconds": 4.17,
+  "scope": "Binary occupancy at disjoint vertex microboxes, exact hierarchy replay and periodic rejection if found. Not a proof of continuous aperiodicity or even connected solid unless geometry checked."
+}

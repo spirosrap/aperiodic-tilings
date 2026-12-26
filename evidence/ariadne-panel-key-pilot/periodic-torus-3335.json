@@ -1,0 +1,16 @@
+{
+  "period": [
+    3,
+    3,
+    3,
+    5
+  ],
+  "cells": 135,
+  "tile_count": 9,
+  "candidate_poses": 792,
+  "nodes": 1,
+  "best_tile_count": 1,
+  "search_seconds": 0.0,
+  "total_seconds": 3.452,
+  "status": "exhaustive_no_tiling_this_torus"
+}
