@@ -1,0 +1,77 @@
+{
+  "alt_slot": 2,
+  "baseline_R2": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "changed_R2": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "inverse": [
+    [
+      2,
+      -1,
+      3,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "new_required_contact": [
+    [
+      -2,
+      1,
+      3,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "new_state": [
+    2,
+    0
+  ],
+  "note": "Remove q and inverse from K to break compact chain; q is absent even from recomputing old-state requirements on the changed frame table.",
+  "p_slot": 0
+}

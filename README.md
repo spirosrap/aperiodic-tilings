@@ -108,6 +108,10 @@ On the same twelve-choice slice, keys 6, 10 and 11 now have four coordinate-imag
 
 On the bounded 12×4 parameter domain, 22 of 36 selected recipe instances are formally independent of the alternating frame. The other recipes have 38 first-premise failures across changed orbit values, but all 144 target contacts occur in L2. Every one of the 36 targets has a common alternating-support-free address witness (34 at L2, two at L3). [Exact footprints, activation proof, controls and evidence](notes/alternating-recipe-dependencies.md). Local contact result only; no additional C1 exclusions.
 
+## Complete compact seed cover on the 12-by-4 alternating domain
+
+All **48** tables now fail the compact C1 criterion, including **33 new deduplicated exclusions**. Recomputed activation adds 33 state instances; 488 explicit guarded witnesses cover all 1,300 oriented obligations. Independent direct patches and finite 4→2→1 replay verify every complete certificate, including a deliberately omitted new-state prerequisite. [Exact proof, control and evidence](notes/alternating-compact-cover.md). Cumulative 167,879 excluded; 1,822,777 unclassified. No generic closure or wider scan.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 

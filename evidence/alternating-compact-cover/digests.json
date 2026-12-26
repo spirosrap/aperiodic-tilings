@@ -1,0 +1,13 @@
+{
+  "evidence/alternating-compact-cover/cases.json": "2aa316b047eb93673ada71edf1a9e0bcde95e329bdfe5c12d11de88204402c8a",
+  "evidence/alternating-compact-cover/derive.log": "3d8039b60f5c01bc4a19d5dd53f236b72bb93ed55f913565eba257f3bc18eae4",
+  "evidence/alternating-compact-cover/direct-patch-results.json": "300f4673cdda13dee470a5bf7ee57c050650a31a49adc1d348b4d97dfea95f49",
+  "evidence/alternating-compact-cover/guard-cover.json": "384cd760e51aa1398b1a4a1aca31822515c837fd34e61366e9c69b71f1f73d9e",
+  "evidence/alternating-compact-cover/independent-check.json": "b5a683472f899192445c34a1d502593beb4eff27065a1c1e68d871dbd74ac891",
+  "evidence/alternating-compact-cover/manifest.json": "c5b1d9eb1907973211d3cc78ecfef6284a6d5ed9848c986a38154396aa7dd1be",
+  "evidence/alternating-compact-cover/new-state-control.json": "617ecde92c6191ab9ad4a5be4c7576a789edae817385f0b4d4fb9a378999ce7b",
+  "evidence/alternating-compact-cover/summary.json": "ec47055bf0ffa95c4395b8b2b99904994ccda8b20f0506c4bcca4c09cbea78ea",
+  "evidence/alternating-compact-cover/verify.log": "3968d6b11a28e694e08e597748757e47685dcf41644d377d42e125f4e5efd085",
+  "experiments/alternating_compact_cover.py": "7ce58fe2d7df5447273237b150da899b18e7104c2510f2adca217487ace35704",
+  "experiments/verify_alternating_compact_cover.py": "b9a65585f89fd5e1fcee4838e5d045437a2099a9edc9c0c0d0162c19e5950e3e"
+}

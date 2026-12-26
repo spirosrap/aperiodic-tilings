@@ -1,0 +1,655 @@
+[
+  {
+    "K_count": 15,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 0,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "c20618fdccd38b8df00601e713ee5507736c5a48c367eed980598d452ef0a3a6"
+  },
+  {
+    "K_count": 16,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        1,
+        3
+      ]
+    ],
+    "p_slot": 0,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "def2c64a120a065338be56f1e3fbc6b16c19a9798e880d039ce5130cad9c55f8"
+  },
+  {
+    "K_count": 21,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 0,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "be5dd4f1f3765155e78c59b161c44f338c38e2068e56fc795a7b2ce06c7df6ae"
+  },
+  {
+    "K_count": 21,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 0,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "214f68f10dba1c2592e8380f74244ff481e76968d7f60a43ed2bd5cad83059b4"
+  },
+  {
+    "K_count": 24,
+    "L3_only": [
+      [
+        [
+          1,
+          3,
+          2,
+          -4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 1,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "ebbfef64112d08f6d7ff7a980e6181c28f0d498004affb7d5b3407a34d4f6536"
+  },
+  {
+    "K_count": 21,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        1,
+        3
+      ]
+    ],
+    "p_slot": 1,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "1f35c0c3f07129b9b58bb37b03c263a94577244be4c63651f9468706e19b758e"
+  },
+  {
+    "K_count": 24,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 1,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "ae16d6db9289157887cda919383e713c35218c59ad96251c8862e585696eca40"
+  },
+  {
+    "K_count": 27,
+    "L3_only": [
+      [
+        [
+          2,
+          1,
+          -3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 1,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "782912c45b28c4801ce02a24c9bbbdd5525a4d2034485296fe215c6f15f635ae"
+  },
+  {
+    "K_count": 26,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 2,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "f04b8f0687c7096904ee79587a130656433876adf3c7f9c992a0c28befc64264"
+  },
+  {
+    "K_count": 25,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [],
+    "p_slot": 2,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "c9f60c4fe2f4f2c9ffe6cd05ba312cd6e514521f364e039d18e94b628b55a9f8"
+  },
+  {
+    "K_count": 28,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 2,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "4f71b57c78841beb106d0435d9b26957f900e794772b48fc61c706966ff0d09c"
+  },
+  {
+    "K_count": 28,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 2,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "6e5218a4ca1a94f635cc1439c1a748d5130e540b5766efb1c69c21b9ef329100"
+  },
+  {
+    "K_count": 24,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 3,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "9a8674f8927be52c23610b5e1f84b218b273f5bb865f5608aa9880f421f72789"
+  },
+  {
+    "K_count": 22,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        1,
+        3
+      ]
+    ],
+    "p_slot": 3,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "cadb3448d05323b248f7e45618f71aa6b5b07376ad258e2f2d2552e0ea039e7b"
+  },
+  {
+    "K_count": 24,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [],
+    "p_slot": 3,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "59b9d8fecac79d89c6438c7bb3933560a5dcbe22d2551e5e2f44a5a9151ec0fc"
+  },
+  {
+    "K_count": 23,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 3,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "5bb14286a79e5ebff515dfcd940729e9134d9d54bec5296d1bbb60e5a9c6ecf3"
+  },
+  {
+    "K_count": 30,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 4,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "86b475424e560894048af55843540bfcaa1551d5266fc7326a4613be603c9ced"
+  },
+  {
+    "K_count": 32,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [],
+    "p_slot": 4,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "211b49ecdf3a40d1b9feb6d90b3f2ba9c4418ec03120ecb065a6b993b21ae224"
+  },
+  {
+    "K_count": 32,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 4,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "d5c4f33295933a1e60c8562a984911cf96dbf49eb7f7539b5ed2c7f09da3b202"
+  },
+  {
+    "K_count": 32,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 4,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "bae653f2aad93f8d8582df077a54d62ceca29cc5924e5f88343405dae56d1d14"
+  },
+  {
+    "K_count": 24,
+    "L3_only": [
+      [
+        [
+          1,
+          3,
+          2,
+          -4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 5,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "4f22aa1639aca7df7c1ae91864e120cae634e955916b1df2441e60a9817bb26d"
+  },
+  {
+    "K_count": 30,
+    "L3_only": [
+      [
+        [
+          1,
+          3,
+          2,
+          -4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 5,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "3cb7c8d9a040f0d5c0d89deb02ca8edc2ad9b32f4fd3d54f77a71c413b9b31b9"
+  },
+  {
+    "K_count": 32,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 5,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "6ab78ec35d09aac900695fcc829ea2a6f60f93940f805c5eb99edce59c706fc3"
+  },
+  {
+    "K_count": 32,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 5,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "300978b36c3f186927c008344b257450e36ab47a40a964ffa86b3e8d4db0190c"
+  },
+  {
+    "K_count": 31,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 6,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "ba80cd789a269241db7b970db6286aa6df72f52547085f95aa226f1b74ce3ddc"
+  },
+  {
+    "K_count": 36,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 6,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "6433240847e009ce8776d88cb64a8adba675bf97b0981e620a1d625cc36092d5"
+  },
+  {
+    "K_count": 33,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [],
+    "p_slot": 6,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "452e590374926742d2980b41881514508d39fd81c313f72a36975cf7f8744434"
+  },
+  {
+    "K_count": 35,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 6,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "ed31615cbdb856d0475b97e9e2e28ed6adecf0165a7ee4663acb1cc27d1064d0"
+  },
+  {
+    "K_count": 25,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 7,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "f7481c538ac14d9300084fe025a6fdcb07b3d6b0a75c23ec9efedb01fa40e93e"
+  },
+  {
+    "K_count": 26,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        1,
+        3
+      ]
+    ],
+    "p_slot": 7,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "a7179eb0845b3356abfba4b9f6d3b00f086afec6a20d4bd737c570f9dcebda0c"
+  },
+  {
+    "K_count": 29,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 7,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "e53e0bf9c97c4482bbae6c48a9726b5c469ece8005e988bd52e02afe9cd68c05"
+  },
+  {
+    "K_count": 28,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [],
+    "p_slot": 7,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "8567c63d74bebeaa6eaf68a1a63415efce857feccaf3db69bda3f83a9d03906c"
+  },
+  {
+    "K_count": 19,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 8,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "ab5ab55c722fcc5e8117227a195cc32c183a35928df3480e58a2660adde686f6"
+  },
+  {
+    "K_count": 23,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        1,
+        3
+      ]
+    ],
+    "p_slot": 8,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "2ecf18ff828b10853a781d43de105d452d7d125e28a1a3a2f66a3bb64e469571"
+  },
+  {
+    "K_count": 19,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 8,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "fc06d4aa095bad58829ab180042424de8cb5712194fcfb7ebd3ed97b9bdbf1ac"
+  },
+  {
+    "K_count": 21,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 8,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "ff5d6e22f22e514f76a0427fed25775a5f2903d2fde588b6c255772d3d6bab10"
+  },
+  {
+    "K_count": 31,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 9,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "256baea09748ee9987a9bd79588563e30451b1ce38eca7b8776f37d70bbcbd56"
+  },
+  {
+    "K_count": 32,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        1,
+        3
+      ]
+    ],
+    "p_slot": 9,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "13609eb477de71864d1486981de5dcc29feac7d3255705fe74c1a8c428b65dfd"
+  },
+  {
+    "K_count": 33,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 9,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "2bb3982ad31b252931bbb9b2cc98aaf8f4c46d1f9c8bd562122d9e05c994bd34"
+  },
+  {
+    "K_count": 35,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [],
+    "p_slot": 9,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "b4408e6f274e6bdd476af10c33445172076cfa1336c1921bf2ea5561ee6b89aa"
+  },
+  {
+    "K_count": 27,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 10,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "27eff110ebed5c0ca2388825a6a8607e67c089d7cf7591cddb909c179e2c3852"
+  },
+  {
+    "K_count": 30,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        1,
+        3
+      ]
+    ],
+    "p_slot": 10,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "968950694cdbf58c613d95125f78d7a29a9f33aa7392d21b01f5367b79ed4645"
+  },
+  {
+    "K_count": 30,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 10,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "27f454cc1757ab920f43b55f4f0602bcbba93af079bdf1848ab66231dc72afae"
+  },
+  {
+    "K_count": 36,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        2,
+        0
+      ]
+    ],
+    "p_slot": 10,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "5595776fd8f3be7163cc7ecac1cdb03fe4beda8448d6996fa4bd553e3182615d"
+  },
+  {
+    "K_count": 26,
+    "L3_only": [],
+    "alt_slot": 0,
+    "new_states": [],
+    "p_slot": 11,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "56c25f9313a8646b78c528ae3312cb8b56ad7d592e5e8ed579f5716e4c85b120"
+  },
+  {
+    "K_count": 25,
+    "L3_only": [],
+    "alt_slot": 1,
+    "new_states": [
+      [
+        1,
+        3
+      ]
+    ],
+    "p_slot": 11,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "208fe2912bafa889469fe78132449dcb2acada68828211ae409188adb586e910"
+  },
+  {
+    "K_count": 26,
+    "L3_only": [],
+    "alt_slot": 2,
+    "new_states": [],
+    "p_slot": 11,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "b51f8a10a24e29e8f666da367b5256596444924f045cf42ce3a6a36df469ecd8"
+  },
+  {
+    "K_count": 27,
+    "L3_only": [],
+    "alt_slot": 3,
+    "new_states": [
+      [
+        3,
+        1
+      ]
+    ],
+    "p_slot": 11,
+    "status": "compact_C1_failure_replayed",
+    "table_id": "bd6f4e322b569a971d12029e7729514f08be1d6ea4b7a37d4261b792cd998fdb"
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "alternating_domain": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "fixed_e3": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "fixed_singletons": [
+    5,
+    1
+  ],
+  "fixed_triple": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "outer_zero_branch": "identity",
+  "p_domain": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      2,
+      3,
+      1
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      1,
+      3,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      3
+    ],
+    [
+      2,
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "scope": "48 tables only; all compact state obligations; explicit L2/L3 addresses; no generic closure search",
+  "source_manifest_sha256": "8115c231cb4dcf72160737d1a994be74b24bac085d43c6fb43aad31b57d141f0",
+  "terminal_state": [
+    0,
+    1
+  ]
+}
