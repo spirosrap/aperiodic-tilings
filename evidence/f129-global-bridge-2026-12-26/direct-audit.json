@@ -1,0 +1,58 @@
+{
+  "C1_forward_contacts_checked": 856,
+  "center_and_presence": {
+    "center_role": 1,
+    "child_checks": 144256,
+    "compatible_pairs": 9016,
+    "no_compatible_center": 28848,
+    "restored": 92554
+  },
+  "central_enclosures_by_outer_role": {
+    "1": 64,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1
+  },
+  "children": 16,
+  "controls": {
+    "delete_first_neighbor_rejected": true,
+    "remove_required_child_from_union": {
+      "first_cover_size": 9,
+      "missing_child": [
+        [
+          4,
+          -3,
+          -2,
+          1
+        ],
+        [
+          0,
+          4,
+          4,
+          0
+        ]
+      ],
+      "role": 9
+    },
+    "same_support_wrong_frame_rejected": true
+  },
+  "distinct_exterior_cells": 61,
+  "first_covers": 37864,
+  "model": "F129 marked registered, direct doubled cell centres",
+  "panel_count": 64,
+  "parent_count_histogram": {
+    "1": 37864
+  },
+  "unit_cells_in_supertiling": 240
+}

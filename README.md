@@ -6,6 +6,10 @@ An exploratory research notebook by Spiros Raptis. The goal is to understand the
 
 [Completed computational checkpoint and reproducible evidence](notes/skydive-final-2026-12-26.md). Within the fixed 12^15 labelled, marked lattice model, the original and independent C1 computations agree: **638,276,952 exact C1 passes; 15,407,020,936,309,416 failures; zero unclassified.** Three specific marked tables (B563, F129, F322) have separately replayed finite C1–C3 certificates. The written global argument and broader C3 reduction await independent review; geometric realization remains open. An additional expensive direct B563 shell test was intentionally stopped, not inferred complete. [Replay packages and checksums](evidence/skydive-final-2026-12-26/). [Earlier 11:20 freeze](notes/skydive-checkpoint-2026-12-26.md) and the historical entries below record the path to the current result, not current unclassified counts.
 
+## F129 global-bridge audit · 26 December, evening
+
+[Illustrated guide: From the Hat to F129](https://spirosrap.github.io/aperiodic-tilings/f129.html). A fresh F129-only replay and a separate direct doubled-cell-centre checker matched all 37,864 first covers with one compatible parent each and all 9,016 compatible centre pairs, including 144,256 child-presence checks. The simplified F129 proof uses these universal local properties and exact C1, not global extendibility of every local cover. [Technical proof and reproduction](notes/f129-global-bridge-audit.md) · [Evidence](evidence/f129-global-bridge-2026-12-26/). The deduction is conditional on the explicit finite premises and marked lattice model; Lean formalization and physical realization remain open. No new broad scan or priority claim.
+
 ## Start here
 - [Research notebook website](https://spirosrap.github.io/aperiodic-tilings/)
 - [Interactive Hat mathematics primer](https://spirosrap.github.io/aperiodic-tilings/hat.html)
