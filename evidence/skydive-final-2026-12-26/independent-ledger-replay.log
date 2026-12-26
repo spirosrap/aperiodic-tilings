@@ -1,0 +1,305 @@
+New run in /tmp/chair-final-audit.4RJEia/c1-independent-compact/tmp/replay-yJmekcYd
+Paper and seven original Git blobs verified
+v1 0893116f2f8321f8ca2c5dc0c5685427bf3164e2bf6c399d54d840ee6bcf73e6 96 of 98 member digests checked
+four 83cca7be57e035c94b7b030cebb5b09ec4cf2f1532ad7211df93feda94314661 21 of 21 member digests checked
+cycles d2f49857baa38138e36c43d5aa80c8b6efca4d1a716a7e97250420a840e87e3c 31 of 31 member digests checked
+b1032 7045545c8ccb57e20f19f87dc750cf3f0c29b076d0272c62fc0df11e80327ed4 12 of 12 member digests checked
+B ZIP e1d3e33d0982ad8b641c12ad07d3873a37bd0f3b96b1b18d7e77ed6ae290b994 13 matching members
+notes/derivation.md: OK
+notes/aux/c1-rejection-implication.md: OK
+notes/aux/trace-134419.json: OK
+a0.bin 0 7080158 0 5000000 [598241, 2252412, 1109268, 1040079]
+b0.bin 7080158 5191272 5000000 4000000 [912904, 1665550, 825910, 595636]
+c0.bin 12271430 3718898 9000000 2500000 [680542, 733929, 476080, 609449]
+d0.bin 15990328 4928458 11500000 3500000 [681112, 1252179, 852480, 714229]
+e0.bin 20918786 5138225 15000000 3919463 [688952, 1959129, 662001, 609381]
+a1.bin 0 7231408 0 5000000 [989296, 1901849, 993151, 1115704]
+b1.bin 7231408 5160206 5000000 4000000 [656185, 1880911, 882801, 580103]
+c1.bin 12391614 3277778 9000000 2500000 [223856, 1300446, 586809, 388889]
+d1.bin 15669392 4379514 11500000 3500000 [830894, 1722553, 506796, 439757]
+e1.bin 20048906 2129585 15000000 1310249 [294121, 388030, 218430, 409668]
+Ten segment boundaries, all pointers, prefix class ranges and control bytes checked
+Raw 15407021574586368 nodes 4448941397 orbit histogram Counter({24: 10278, 12: 170, 6: 18, 3: 4}) Burnside [{'cycles': '1111', 'fix': 248832, 'multiplicity': 1}, {'cycles': '211', 'fix': 96, 'multiplicity': 6}, {'cycles': '22', 'fix': 576, 'multiplicity': 3}, {'cycles': '31', 'fix': 0, 'multiplicity': 8}, {'cycles': '4', 'fix': 24, 'multiplicity': 6}]
+Counter({'all_zero_states': 14333657962347432, 'inversion': 959529951516846, 'binary': 113825779093542, 'rank3': 5402351196, 'mixed2': 1607337816, 'filter_remaining': 775691448, 'mixed1': 80409360, 'rank1': 8758560, 'rank2': 7080168})
+Remaining 775691448 on 35229712 records, 751 nonempty prefixes
+A stage-only checks passed
+{
+  "raw": 15407021574586368,
+  "prefix_orbits": 10470,
+  "remaining_records": [
+    18919463,
+    16310249
+  ],
+  "partition": {
+    "all_zero_states": 14333657962347432,
+    "inversion": 959529951516846,
+    "binary": 113825779093542,
+    "rank3": 5402351196,
+    "mixed2": 1607337816,
+    "mixed1": 80409360,
+    "rank2": 7080168,
+    "rank1": 8758560,
+    "filter_remaining": 775691448
+  },
+  "sufficient_exclusions": 15407020798894920,
+  "exact_stage": {
+    "0": 146724888,
+    "1": 334729308,
+    "2": 156822756,
+    "3": 137414496
+  },
+  "C1_pass_by_reduction": 638276952,
+  "C1_fail": 15407020936309416,
+  "unclassified_arithmetic": 0,
+  "B_uniform_transposition": {
+    "total": 371504185344,
+    "filter_remaining": 720,
+    "C1_pass": 528
+  }
+}
+All prefix, orbit, mass, terminal, histogram and total checks passed.
+{
+  "H": 60698225568,
+  "H_per_class": [
+    13222441488,
+    31649181048,
+    15826603032
+  ],
+  "Pstar": 176938375488,
+  "Pstar_per_class": [
+    31233085224,
+    83203462824,
+    62501827440
+  ],
+  "frames_occurring_H": 180,
+  "frames_occurring_Q": 192,
+  "labels": [
+    146724888,
+    334729308,
+    156822756
+  ],
+  "new_possible": 28548,
+  "occurring_H": 552,
+  "occurring_Pstar": 29100,
+  "prefixes": 10470,
+  "range_H": [
+    47,
+    83
+  ],
+  "range_Pstar": [
+    71,
+    192
+  ],
+  "records": 28726817,
+  "rows": 384,
+  "unit_universe": 80496
+}
+10 61917364224 209808 12990758353108992
+9 5159780352 50748 261848533303296
+8 429981696 1022034 439455912689664
+7 35831808 18179724 651412379860992
+6 2985984 174880530 522190464491520
+5 248832 1163585160 289537222533120
+4 20736 6416715744 133057017667584
+3 1728 61337366637 105990969548736
+2 144 76694845974 11044057820256
+1 12 134934516156 1619214193872
+0 1 106673676888 106673676888
+{'mass': 15407021574586368, 'left': 775691448, 'boxes': 387415049403, 'representative_boxes': 17106165051} {7: 4127046198, 8: 7701528882, 9: 4016050194, 10: 0} {'full': 14333657962347432, 'axis': 959529951516846, 'blocked_value': 105537030502062, 'split': 8288748591480, 'rank3': 5402351196, 'mixed2': 1607337816, 'mixed1': 80409360, 'rank2': 7080168, 'rank1': 8758560}
+{'nodes': 4448941397, 'representative_boxes': 17106165051, 'boxes': 387415049403, 'labels': 15407020798894920, 'left': 775691448, 'domain': 15407021574586368, 'prefixes': 10470}
+624 signed parents {'rank1': 144, 'rank2': 144, 'rank3': 48, 'mixed2': 144, 'mixed1': 144}
+All first charges, refinement types, sizes, masses and parent categories match.
+{
+  "labelled": {
+    "raw": 15407021574586368,
+    "stageA": 15407020798894920,
+    "survivors": 775691448,
+    "passes": 638276952,
+    "stageB": 137414496,
+    "expanded": 12641904,
+    "Hsum": 75289676184,
+    "Qsum": 366828761784,
+    "offsets": 329650447464,
+    "lowerOffsets": 14415486840,
+    "lowerLostSome": 12090312,
+    "lowerLostAll": 4857096,
+    "class0": 146724888,
+    "class1": 334729308,
+    "class2": 156822756,
+    "class3": 137414496,
+    "cap1_differentZ": 12641904,
+    "cap1_lostAll": 4857096,
+    "cap1_aboveLower": 0,
+    "cap2_differentZ": 2376,
+    "cap2_lostAll": 24,
+    "cap2_aboveLower": 12641712,
+    "cap3_differentZ": 0,
+    "cap3_lostAll": 0,
+    "cap3_aboveLower": 12641904,
+    "prefixes": 10470,
+    "records": 35229712,
+    "nodes": 4448941397
+  },
+  "examples": {
+    "maxOffsets": "313113682791802",
+    "lower": "316256080ba3432",
+    "cap1": "316256080ba3432",
+    "cap2": "103374aba5998a3"
+  },
+  "unreplayed": 0
+}
+6912 order-three prefixes {'n': 37725, 'labels': 905400, 'passes': 372000, 'failures': 533400, 'expanded': 639, 'changed2': 99, 'missing1': 15336, 'missing2': 2376, 'lost1': 3000, 'lost2': 24, 'offsets': 6559729584, 'off1': 30863664, 'off2': 5438217192, 'reduced1': 15336, 'reduced2': 2376}
+{
+  "exact": {
+    "failures": 533400,
+    "labels": 905400,
+    "offsets": 6559729584,
+    "representative_prefixes": 98,
+    "reps": 37725,
+    "single": 24600
+  },
+  "mutations": {
+    "both": {
+      "false_pass": 182841,
+      "false_pass_multi": 159721,
+      "false_pass_unique": 23120,
+      "offsets": 253546836,
+      "orbits_with_variable_offsets": 19903,
+      "orbits_with_variable_status": 14685,
+      "representative_times_24": 141240
+    },
+    "middle": {
+      "false_pass": 103152,
+      "false_pass_multi": 89842,
+      "false_pass_unique": 13310,
+      "offsets": 949307955,
+      "orbits_with_variable_offsets": 10671,
+      "orbits_with_variable_status": 5689,
+      "representative_times_24": 95928
+    },
+    "odd": {
+      "false_pass": 86856,
+      "false_pass_multi": 63784,
+      "false_pass_unique": 23072,
+      "offsets": 1919909502,
+      "orbits_with_variable_offsets": 14770,
+      "orbits_with_variable_status": 8942,
+      "representative_times_24": 57000
+    }
+  }
+}
+Shard 0 labels 406804080 verified
+Shard 1 labels 368887368 verified
+{
+  "cycles": {
+    "1111": {
+      "any_pass": 6642,
+      "class0": 111214416,
+      "class1": 140898516,
+      "class2": 83556348,
+      "class3": 92292696,
+      "excludedA": 1283918036586888,
+      "excludedB": 92292696,
+      "labels": 427961976,
+      "nonempty": 7062,
+      "passes": 335669280,
+      "raw": 1283918464548864,
+      "targets": 20736
+    },
+    "22": {
+      "any_pass": 4488,
+      "class0": 35510472,
+      "class1": 193820304,
+      "class2": 72904896,
+      "class3": 44588400,
+      "excludedA": 3851755046822520,
+      "excludedB": 44588400,
+      "labels": 346824072,
+      "nonempty": 7896,
+      "passes": 302235672,
+      "raw": 3851755393646592,
+      "targets": 62208
+    },
+    "31": {
+      "any_pass": 2160,
+      "class0": 0,
+      "class1": 10488,
+      "class2": 361512,
+      "class3": 533400,
+      "excludedA": 10271347715485512,
+      "excludedB": 533400,
+      "labels": 905400,
+      "nonempty": 2352,
+      "passes": 372000,
+      "raw": 10271347716390912,
+      "targets": 165888
+    }
+  },
+  "totals": {
+    "any_pass": 13290,
+    "class0": 146724888,
+    "class1": 334729308,
+    "class2": 156822756,
+    "class3": 137414496,
+    "excludedA": 15407020798894920,
+    "excludedB": 137414496,
+    "labels": 775691448,
+    "nonempty": 17310,
+    "passes": 638276952,
+    "raw": 15407021574586368,
+    "targets": 248832
+  }
+}
+
+Ledger only, converged counts. Digests not recomputed.
+{
+  "n": 35229712,
+  "labels": 775691448,
+  "H": 3420485693,
+  "Hlabels": 75289676184,
+  "diff1": 571349,
+  "diff2": 99,
+  "labelDiff1": 12641904,
+  "labelDiff2": 2376,
+  "roots": 6502895,
+  "oddLabels": 137414496,
+  "lost1": 468043,
+  "lost2": 99,
+  "labelLost1": 10348056,
+  "labelLost2": 2376,
+  "c0": 6556103,
+  "c1": 15056988,
+  "c2": 7113726,
+  "c3": 6502895,
+  "w0": 146724888,
+  "w1": 334729308,
+  "w2": 156822756,
+  "w3": 137414496,
+  "D": 9113368,
+  "X1": 25097138,
+  "X2": 200777104,
+  "wD": 192332988,
+  "wX1": 526765128,
+  "wX2": 4214121024
+}
+All ten frozen class logs and power expansion counts match. All odd pointers grounded.
+{'prefixes': 10470, 'weight': 248832, 'records': 35229712, 'labels': 775691448, 'passes': 638276952, 'H': 75289676184, 'A1': 212685323280, 'Q': 366828761784, 'offsets': 329650447464, 'rounds1': 0, 'rounds2': 413364708, 'rounds3': 362326740, 'c0': 146724888, 'c1': 334729308, 'c2': 156822756, 'c3': 137414496}
+Labels pending in this additional solver 0
+All raster sweeps, alignment rounds, sizes, class and offset counts match.
+0 B prefixes 5235 records 18919463 labels 406804080
+0 C prefixes 5235 records 18919463 labels 406804080
+0 R prefixes 5235 records 18919463 labels 406804080
+0 W prefixes 5235 records 18919463 labels 406804080
+0 alternate prefixes 5235 records 18919463 labels 406804080
+1 B prefixes 5235 records 16310249 labels 368887368
+1 C prefixes 5235 records 16310249 labels 368887368
+1 R prefixes 5235 records 16310249 labels 368887368
+1 W prefixes 5235 records 16310249 labels 368887368
+1 alternate prefixes 5235 records 16310249 labels 368887368
+Confirmed exclusions, A and submitted B witnesses 15407020798894920 137414496 total 15407020936309416
+B replayed 775691448 passes 638276952 unresolved after pointer proof 0
+C replayed 775691448 passes 638276952 unresolved after pointer proof 0
+R replayed 775691448 passes 638276952 unresolved after pointer proof 0
+W replayed domain 15407021574586368 pending 0 labelled boxes 387415049403
+alternate replayed domain 15407021574586368 pending 0 residual labels 775691448
+Verified check in /tmp/chair-final-audit.4RJEia/c1-independent-compact/tmp/replay-yJmekcYd

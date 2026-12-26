@@ -1,0 +1,386 @@
+{
+  "A_after_replay_pending_B": 0,
+  "A_unprocessed": 0,
+  "Burnside": [
+    {
+      "cycles": "1111",
+      "fix": 248832,
+      "multiplicity": 1
+    },
+    {
+      "cycles": "211",
+      "fix": 96,
+      "multiplicity": 6
+    },
+    {
+      "cycles": "22",
+      "fix": 576,
+      "multiplicity": 3
+    },
+    {
+      "cycles": "31",
+      "fix": 0,
+      "multiplicity": 8
+    },
+    {
+      "cycles": "4",
+      "fix": 24,
+      "multiplicity": 6
+    }
+  ],
+  "alternate": {
+    "altnodes": 3880777466,
+    "altprefix": 10470,
+    "altraw": 15407021574586368,
+    "kept": 775691448,
+    "leaf": 1703585904,
+    "restrictions": 117257578068486,
+    "universal": 15289761517240530
+  },
+  "alternate_unprocessed": 0,
+  "bound_unresolved": 0,
+  "class_records": {
+    "0": 6556103,
+    "1": 15056988,
+    "2": 7113726,
+    "3": 6502895
+  },
+  "common_transposition": {
+    "fails": 192,
+    "passes": 528,
+    "records": 120,
+    "remaining": 720,
+    "total": 371504185344
+  },
+  "compared_totals": {
+    "B_uniform_transposition": {
+      "C1_pass": 528,
+      "filter_remaining": 720,
+      "total": 371504185344
+    },
+    "C1_fail": 15407020936309416,
+    "C1_pass_by_reduction": 638276952,
+    "exact_stage": {
+      "0": 146724888,
+      "1": 334729308,
+      "2": 156822756,
+      "3": 137414496
+    },
+    "partition": {
+      "all_zero_states": 14333657962347432,
+      "binary": 113825779093542,
+      "filter_remaining": 775691448,
+      "inversion": 959529951516846,
+      "mixed1": 80409360,
+      "mixed2": 1607337816,
+      "rank1": 8758560,
+      "rank2": 7080168,
+      "rank3": 5402351196
+    },
+    "prefix_orbits": 10470,
+    "raw": 15407021574586368,
+    "remaining_records": [
+      18919463,
+      16310249
+    ],
+    "sufficient_exclusions": 15407020798894920,
+    "unclassified_arithmetic": 0
+  },
+  "counts": {
+    "Bprefixes": 10470,
+    "H_sum": 75289676184,
+    "Q_sum": 366828761784,
+    "class0": 146724888,
+    "class1": 334729308,
+    "class2": 156822756,
+    "class3": 137414496,
+    "excludedA": 15407020798894920,
+    "expanded": 12641904,
+    "expanded_records": 571349,
+    "failB": 137414496,
+    "passB": 638276952,
+    "prefixes": 10470,
+    "raw": 15407021574586368,
+    "records": 35229712,
+    "remaining": 775691448,
+    "replayedB": 775691448,
+    "representativesB": 35229712
+  },
+  "labelled_domain": 15407021574586368,
+  "node_mass": [
+    {
+      "all_zero": 12728476398256128,
+      "axis": 262281954852864,
+      "covered": 15407021574586368,
+      "depth": 0,
+      "nodes": 10470
+    },
+    {
+      "all_zero": 204636888760320,
+      "axis": 57211644542976,
+      "covered": 2416263221477376,
+      "depth": 1,
+      "nodes": 20532
+    },
+    {
+      "all_zero": 269652701085696,
+      "axis": 169803211603968,
+      "covered": 2154414688174080,
+      "depth": 2,
+      "nodes": 220296
+    },
+    {
+      "all_zero": 409435880620032,
+      "axis": 241976499240960,
+      "covered": 1714958775484416,
+      "depth": 3,
+      "nodes": 2100564
+    },
+    {
+      "all_zero": 379457709060096,
+      "axis": 142732755431424,
+      "covered": 1063546395623424,
+      "depth": 4,
+      "nodes": 15599196
+    },
+    {
+      "all_zero": 226866034704384,
+      "axis": 62671187828736,
+      "covered": 541355931131904,
+      "depth": 5,
+      "nodes": 95281092
+    },
+    {
+      "all_zero": 113733966965760,
+      "axis": 19323050701824,
+      "covered": 251818708598784,
+      "depth": 6,
+      "nodes": 531473064
+    },
+    {
+      "all_zero": 684317025216,
+      "axis": 2392255316736,
+      "covered": 8715757894272,
+      "depth": 7,
+      "domain": 102914397206784,
+      "empty": 7131535830144,
+      "nodes": 225191843
+    },
+    {
+      "all_zero": 569996190432,
+      "axis": 993829051584,
+      "covered": 2181468645216,
+      "depth": 8,
+      "domain": 2348696748096,
+      "empty": 1109020159008,
+      "nodes": 677772525
+    },
+    {
+      "all_zero": 127363135536,
+      "axis": 130398545736,
+      "covered": 317018447280,
+      "depth": 9,
+      "domain": 252432353592,
+      "empty": 48192602328,
+      "nodes": 1190718153
+    },
+    {
+      "all_zero": 16706543832,
+      "axis": 13164400038,
+      "covered": 37752572418,
+      "depth": 10,
+      "domain": 21504193590,
+      "empty": 0,
+      "nodes": 1710553662
+    }
+  ],
+  "nonempty_prefixes": {
+    "any_pass": 576,
+    "any_remainder": 751
+  },
+  "orbit_sizes": {
+    "3": 4,
+    "6": 18,
+    "12": 170,
+    "24": 10278
+  },
+  "orbits": 10470,
+  "partition": {
+    "all_zero_states": 14333657962347432,
+    "binary": 113825779093542,
+    "filter_remaining": 775691448,
+    "inversion": 959529951516846,
+    "mixed1": 80409360,
+    "mixed2": 1607337816,
+    "rank1": 8758560,
+    "rank2": 7080168,
+    "rank3": 5402351196
+  },
+  "prefix_images": 248832,
+  "sizes": {
+    "0": {
+      "max": 336,
+      "min": 121,
+      "sum": 31233085224
+    },
+    "1": {
+      "max": 1929,
+      "min": 117,
+      "sum": 83203462824
+    },
+    "2": {
+      "max": 4361,
+      "min": 125,
+      "sum": 62501827440
+    },
+    "3": {
+      "max": 39939,
+      "min": 136,
+      "sum": 189890386296
+    }
+  },
+  "weighted_by_orbit": {
+    "3": {
+      "Bprefixes": 4,
+      "H_sum": 0,
+      "Q_sum": 0,
+      "class0": 0,
+      "class1": 0,
+      "class2": 0,
+      "class3": 0,
+      "excludedA": 743008370688,
+      "expanded": 0,
+      "expanded_records": 0,
+      "failB": 0,
+      "passB": 0,
+      "prefixes": 4,
+      "raw": 743008370688,
+      "records": 0,
+      "remaining": 0,
+      "replayedB": 0,
+      "representativesB": 0
+    },
+    "6": {
+      "Bprefixes": 18,
+      "H_sum": 74496,
+      "Q_sum": 440880,
+      "class0": 0,
+      "class1": 96,
+      "class2": 432,
+      "class3": 192,
+      "excludedA": 6687075335472,
+      "expanded": 0,
+      "expanded_records": 0,
+      "failB": 192,
+      "passB": 528,
+      "prefixes": 18,
+      "raw": 6687075336192,
+      "records": 120,
+      "remaining": 720,
+      "replayedB": 720,
+      "representativesB": 120
+    },
+    "12": {
+      "Bprefixes": 170,
+      "H_sum": 6801756960,
+      "Q_sum": 45485165112,
+      "class0": 10621584,
+      "class1": 26638116,
+      "class2": 13905372,
+      "class3": 18654408,
+      "excludedA": 126311353197480,
+      "expanded": 1070472,
+      "expanded_records": 89206,
+      "failB": 18654408,
+      "passB": 51165072,
+      "prefixes": 170,
+      "raw": 126311423016960,
+      "records": 5818290,
+      "remaining": 69819480,
+      "replayedB": 69819480,
+      "representativesB": 5818290
+    },
+    "24": {
+      "Bprefixes": 10278,
+      "H_sum": 68487844728,
+      "Q_sum": 321343155792,
+      "class0": 136103304,
+      "class1": 308091096,
+      "class2": 142916952,
+      "class3": 118759896,
+      "excludedA": 15273279361991280,
+      "expanded": 11571432,
+      "expanded_records": 482143,
+      "failB": 118759896,
+      "passB": 587111352,
+      "prefixes": 10278,
+      "raw": 15273280067862528,
+      "records": 29411302,
+      "remaining": 705871248,
+      "replayedB": 705871248,
+      "representativesB": 29411302
+    }
+  },
+  "weighted_by_origin_cycles": {
+    "1111": {
+      "Bprefixes": 897,
+      "H_sum": 40366320528,
+      "Q_sum": 182403337824,
+      "class0": 111214416,
+      "class1": 140898516,
+      "class2": 83556348,
+      "class3": 92292696,
+      "excludedA": 1283918036586888,
+      "expanded": 0,
+      "expanded_records": 0,
+      "failB": 92292696,
+      "passB": 335669280,
+      "prefixes": 897,
+      "raw": 1283918464548864,
+      "records": 19915743,
+      "remaining": 427961976,
+      "replayedB": 427961976,
+      "representativesB": 19915743
+    },
+    "22": {
+      "Bprefixes": 2661,
+      "H_sum": 34819974816,
+      "Q_sum": 183275955504,
+      "class0": 35510472,
+      "class1": 193820304,
+      "class2": 72904896,
+      "class3": 44588400,
+      "excludedA": 3851755046822520,
+      "expanded": 12626568,
+      "expanded_records": 570710,
+      "failB": 44588400,
+      "passB": 302235672,
+      "prefixes": 2661,
+      "raw": 3851755393646592,
+      "records": 15276244,
+      "remaining": 346824072,
+      "replayedB": 346824072,
+      "representativesB": 15276244
+    },
+    "31": {
+      "Bprefixes": 6912,
+      "H_sum": 103380840,
+      "Q_sum": 1149468456,
+      "class0": 0,
+      "class1": 10488,
+      "class2": 361512,
+      "class3": 533400,
+      "excludedA": 10271347715485512,
+      "expanded": 15336,
+      "expanded_records": 639,
+      "failB": 533400,
+      "passB": 372000,
+      "prefixes": 6912,
+      "raw": 10271347716390912,
+      "records": 37725,
+      "remaining": 905400,
+      "replayedB": 905400,
+      "representativesB": 37725
+    }
+  }
+}

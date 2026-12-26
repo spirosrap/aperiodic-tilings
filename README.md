@@ -2,9 +2,9 @@
 
 An exploratory research notebook by Spiros Raptis. The goal is to understand the mathematical mechanism of aperiodic monotiles, reproduce published finite certificates, and explore the specific open frame-marking problem for the four-dimensional chair. **No new aperiodic monotile, general existence theorem, or Lean proof is claimed.**
 
-## Latest research checkpoint · 26 December, 11:20 Athens
+## Latest research checkpoint · 26 December, 15:38 Athens
 
-[Read the Skydive parallel-session checkpoint](notes/skydive-checkpoint-2026-12-26.md). The independently replayed finite results include the 23,887,872-table restricted exclusion, a weighted 98.2211% sufficient C1 exclusion in the fixed labelled domain, and two marked 4D candidates passing C1–C3. A written global aperiodicity argument is under review; physical/geometric realization remains open. The [frozen evidence packages](evidence/skydive-checkpoint-2026-12-26/) include portable verifiers and checksums. Historical entries below describe earlier stages, not the current frontier.
+[Completed computational checkpoint and reproducible evidence](notes/skydive-final-2026-12-26.md). Within the fixed 12^15 labelled, marked lattice model, the original and independent C1 computations agree: **638,276,952 exact C1 passes; 15,407,020,936,309,416 failures; zero unclassified.** Three specific marked tables (B563, F129, F322) have separately replayed finite C1–C3 certificates. The written global argument and broader C3 reduction await independent review; geometric realization remains open. An additional expensive direct B563 shell test was intentionally stopped, not inferred complete. [Replay packages and checksums](evidence/skydive-final-2026-12-26/). [Earlier 11:20 freeze](notes/skydive-checkpoint-2026-12-26.md) and the historical entries below record the path to the current result, not current unclassified counts.
 
 ## Start here
 - [Research notebook website](https://spirosrap.github.io/aperiodic-tilings/)
