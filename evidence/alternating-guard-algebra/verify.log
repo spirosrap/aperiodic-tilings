@@ -1,0 +1,13 @@
+PASS independently built patches p 0
+PASS independently built patches p 1
+PASS independently built patches p 2
+PASS independently built patches p 3
+PASS independently built patches p 4
+PASS independently built patches p 5
+PASS independently built patches p 6
+PASS independently built patches p 7
+PASS independently built patches p 8
+PASS independently built patches p 9
+PASS independently built patches p 10
+PASS independently built patches p 11
+PASS direct patch and negative proof replay {"negative_certificates_replayed": 48, "record_slot_checks": 752}

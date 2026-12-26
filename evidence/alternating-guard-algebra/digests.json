@@ -1,0 +1,13 @@
+{
+  "evidence/alternating-guard-algebra/control-records.json": "488008bb51599153fad3bff7edfaaba116af21555e5e78ea39ca53df79036531",
+  "evidence/alternating-guard-algebra/generate.log": "a584dc33934dd47cc4ced996b5b75f36802669621c97b96ca669fc17976672da",
+  "evidence/alternating-guard-algebra/guard-groups.json": "757c0a8e589d493938df85ff114279562067ed3d17784d2503372ef8ef1052a0",
+  "evidence/alternating-guard-algebra/independent-check.json": "aba557b2ef50935db1d8e0cc3712c3557adc88db43f7c8c31535324ec55ca331",
+  "evidence/alternating-guard-algebra/manifest.json": "6acf261bf768dcf305c95223161b999be8e72dec8eacac6e11b194fd15895c84",
+  "evidence/alternating-guard-algebra/records.json": "da31e09b08829b1e2f5bc95771dc7d847ec63c2509e771a7a9d478976eba1a14",
+  "evidence/alternating-guard-algebra/summary.json": "380134c06412441447821e98154ad10b5532ce88e29bbba69c4df7b3516b88f5",
+  "evidence/alternating-guard-algebra/verify.log": "7d9970dc2cb06f3c47bbb9e916306c014e68aa9db54b52570b0f9fb4020a17b8",
+  "experiments/alternating_guard_algebra.py": "fd5694e5f00f8ee67b80f97d6c83d260d8fa4d42b2165f6fcd8cb4ee0b7f67f9",
+  "experiments/verify_alternating_guard_algebra.py": "7b8f1820f3fd55b5d36fb9ad494a07a949a7980c6d304a0cbd614630e72f83c7",
+  "notes/alternating-guard-algebra.md": "c29d1b9232230f3289ff9439587e08131e76d21476cc81464c61a116ce9bbe9c"
+}

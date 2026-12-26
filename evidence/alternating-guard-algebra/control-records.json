@@ -1,0 +1,22 @@
+{
+  "conjugacy_guard_fixed_anchor": [
+    63,
+    0
+  ],
+  "conjugacy_guard_moving_anchor": [
+    237,
+    1
+  ],
+  "constant_witness_unique_target": [
+    19,
+    0
+  ],
+  "left_final_cancellation": [
+    7,
+    0
+  ],
+  "right_final_cancellation": [
+    2,
+    0
+  ]
+}

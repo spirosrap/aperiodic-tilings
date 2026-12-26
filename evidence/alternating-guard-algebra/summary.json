@@ -1,0 +1,31 @@
+{
+  "analyzed_records": 188,
+  "counts": {
+    "conjugacy_guard_fixed_anchor": 11,
+    "conjugacy_guard_fixed_anchor_assigned": 22,
+    "conjugacy_guard_moving_anchor": 3,
+    "conjugacy_guard_moving_anchor_assigned": 6,
+    "constant_witness_unique_target": 133,
+    "constant_witness_unique_target_assigned": 133,
+    "left_final_cancellation": 10,
+    "left_final_cancellation_assigned": 40,
+    "right_final_cancellation": 31,
+    "right_final_cancellation_assigned": 124
+  },
+  "cumulative_exclusions": 167879,
+  "new_exclusions": 0,
+  "paired_coset_keys": 7,
+  "scope": "fixed saved 188 records of 488; 48 previously excluded tables, no new scan",
+  "support_free_guard_activation_masks": {
+    "0,1,2,3": 25,
+    "1": 7,
+    "1,2": 2,
+    "1,3": 2,
+    "2": 7,
+    "2,3": 2,
+    "3": 7
+  },
+  "table_points": 48,
+  "unclassified": 1822777,
+  "unique_target_keys": 52
+}

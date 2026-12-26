@@ -112,6 +112,10 @@ On the bounded 12×4 parameter domain, 22 of 36 selected recipe instances are fo
 
 All **48** tables now fail the compact C1 criterion, including **33 new deduplicated exclusions**. Recomputed activation adds 33 state instances; 488 explicit guarded witnesses cover all 1,300 oriented obligations. Independent direct patches and finite 4→2→1 replay verify every complete certificate, including a deliberately omitted new-state prerequisite. [Exact proof, control and evidence](notes/alternating-compact-cover.md). Cumulative 167,879 excluded; 1,822,777 unclassified. No generic closure or wider scan.
 
+## Algebraic alternating guard audit
+
+All 55 variable-frame records are classified: 41 literal final-factor cancellations, 11 fixed-anchor coset guards, and 3 matching anchor-character/coset guards. All 133 support-free variable-target records solve a unique matrix equation. Independent direct patches replay all 48 earlier negative C1 certificates, with zero new exclusions. [Algebra, controls and reproducible artifacts](notes/alternating-guard-algebra.md). No wider scan.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 
