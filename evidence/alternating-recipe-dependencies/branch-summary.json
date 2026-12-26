@@ -1,0 +1,223 @@
+[
+  {
+    "activation_count": 12,
+    "all_four_slots": [],
+    "branch_axis": 1,
+    "branch_value": 0,
+    "key": 6,
+    "slots": [
+      3,
+      6,
+      9
+    ],
+    "status_counts": {
+      "invalid_inferred_translation": 9,
+      "valid": 3
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [
+      0,
+      7,
+      10
+    ],
+    "branch_axis": 1,
+    "branch_value": 1,
+    "key": 6,
+    "slots": [
+      0,
+      7,
+      10
+    ],
+    "status_counts": {
+      "valid": 12
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [],
+    "branch_axis": 1,
+    "branch_value": 2,
+    "key": 6,
+    "slots": [
+      1,
+      4,
+      11
+    ],
+    "status_counts": {
+      "invalid_inferred_translation": 1,
+      "valid": 3,
+      "wrong_relative_frame": 8
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [
+      2,
+      5,
+      8
+    ],
+    "branch_axis": 1,
+    "branch_value": 3,
+    "key": 6,
+    "slots": [
+      2,
+      5,
+      8
+    ],
+    "status_counts": {
+      "valid": 12
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [
+      5
+    ],
+    "branch_axis": 3,
+    "branch_value": 0,
+    "key": 10,
+    "slots": [
+      5,
+      7,
+      11
+    ],
+    "status_counts": {
+      "invalid_inferred_translation": 1,
+      "valid": 7,
+      "wrong_relative_frame": 4
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [
+      1,
+      8,
+      9
+    ],
+    "branch_axis": 3,
+    "branch_value": 1,
+    "key": 10,
+    "slots": [
+      1,
+      8,
+      9
+    ],
+    "status_counts": {
+      "valid": 12
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [
+      3,
+      10
+    ],
+    "branch_axis": 3,
+    "branch_value": 2,
+    "key": 10,
+    "slots": [
+      2,
+      3,
+      10
+    ],
+    "status_counts": {
+      "valid": 9,
+      "wrong_relative_frame": 3
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [
+      0,
+      4,
+      6
+    ],
+    "branch_axis": 3,
+    "branch_value": 3,
+    "key": 10,
+    "slots": [
+      0,
+      4,
+      6
+    ],
+    "status_counts": {
+      "valid": 12
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [
+      5,
+      7,
+      11
+    ],
+    "branch_axis": 3,
+    "branch_value": 0,
+    "key": 11,
+    "slots": [
+      5,
+      7,
+      11
+    ],
+    "status_counts": {
+      "valid": 12
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [
+      8,
+      9
+    ],
+    "branch_axis": 3,
+    "branch_value": 1,
+    "key": 11,
+    "slots": [
+      1,
+      8,
+      9
+    ],
+    "status_counts": {
+      "invalid_inferred_translation": 1,
+      "valid": 9,
+      "wrong_relative_frame": 2
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [],
+    "branch_axis": 3,
+    "branch_value": 2,
+    "key": 11,
+    "slots": [
+      2,
+      3,
+      10
+    ],
+    "status_counts": {
+      "invalid_inferred_translation": 6,
+      "valid": 6
+    }
+  },
+  {
+    "activation_count": 12,
+    "all_four_slots": [
+      0,
+      4
+    ],
+    "branch_axis": 3,
+    "branch_value": 3,
+    "key": 11,
+    "slots": [
+      0,
+      4,
+      6
+    ],
+    "status_counts": {
+      "valid": 9,
+      "wrong_relative_frame": 3
+    }
+  }
+]

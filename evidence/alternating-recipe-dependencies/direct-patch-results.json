@@ -1,0 +1,3800 @@
+[
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        7,
+        7,
+        15
+      ],
+      [
+        4,
+        7,
+        8,
+        15
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        0,
+        8,
+        11
+      ],
+      [
+        0,
+        0,
+        7,
+        11
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        7,
+        7,
+        15
+      ],
+      [
+        4,
+        7,
+        8,
+        15
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        0,
+        8,
+        11
+      ],
+      [
+        0,
+        0,
+        7,
+        11
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        7,
+        7,
+        15
+      ],
+      [
+        4,
+        7,
+        8,
+        15
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        0,
+        8,
+        11
+      ],
+      [
+        0,
+        0,
+        7,
+        11
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        7,
+        7,
+        15
+      ],
+      [
+        4,
+        7,
+        8,
+        15
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        0,
+        8,
+        11
+      ],
+      [
+        0,
+        0,
+        7,
+        11
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 0,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        12,
+        3,
+        4,
+        7
+      ],
+      [
+        12,
+        3,
+        4,
+        8
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      4
+    ],
+    "key": 6,
+    "p_slot": 1,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 1,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        4,
+        0,
+        3
+      ],
+      [
+        3,
+        4,
+        0,
+        4
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 1,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        12,
+        3,
+        4,
+        7
+      ],
+      [
+        12,
+        3,
+        4,
+        8
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 1,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 1,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 1,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      8
+    ],
+    "key": 11,
+    "p_slot": 1,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        12,
+        3,
+        4,
+        7
+      ],
+      [
+        12,
+        3,
+        4,
+        8
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 1,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 1,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        4,
+        3,
+        3
+      ],
+      [
+        0,
+        4,
+        3,
+        4
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 1,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        12,
+        3,
+        4,
+        7
+      ],
+      [
+        12,
+        3,
+        4,
+        8
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 6,
+    "p_slot": 1,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 1,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        7,
+        3,
+        3
+      ],
+      [
+        3,
+        7,
+        3,
+        4
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 1,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        4,
+        8
+      ],
+      [
+        7,
+        3,
+        4,
+        7
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 2,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        3,
+        7,
+        3
+      ],
+      [
+        4,
+        3,
+        7,
+        4
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 2,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        11,
+        0,
+        7
+      ],
+      [
+        0,
+        11,
+        0,
+        8
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 2,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        4,
+        8
+      ],
+      [
+        7,
+        3,
+        4,
+        7
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 2,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        3,
+        7,
+        3
+      ],
+      [
+        4,
+        3,
+        7,
+        4
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 10,
+    "p_slot": 2,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 1,
+    "inferred_translation": [
+      8,
+      8,
+      -8,
+      4
+    ],
+    "key": 11,
+    "p_slot": 2,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        4,
+        8
+      ],
+      [
+        7,
+        3,
+        4,
+        7
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 2,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        3,
+        7,
+        3
+      ],
+      [
+        4,
+        3,
+        7,
+        4
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 10,
+    "p_slot": 2,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        11,
+        0,
+        7
+      ],
+      [
+        0,
+        11,
+        0,
+        8
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 2,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        4,
+        8
+      ],
+      [
+        7,
+        3,
+        4,
+        7
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 2,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        3,
+        7,
+        3
+      ],
+      [
+        4,
+        3,
+        7,
+        4
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 2,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 3,
+    "inferred_translation": [
+      8,
+      8,
+      -8,
+      4
+    ],
+    "key": 11,
+    "p_slot": 2,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        7,
+        12,
+        3
+      ],
+      [
+        4,
+        8,
+        12,
+        3
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 6,
+    "p_slot": 3,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        4,
+        3,
+        0
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 3,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        11,
+        3,
+        7
+      ],
+      [
+        3,
+        11,
+        3,
+        8
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 3,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      -4
+    ],
+    "key": 6,
+    "p_slot": 3,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        4,
+        3,
+        0
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 3,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 1,
+    "inferred_translation": [
+      -8,
+      4,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 3,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 2,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      -4
+    ],
+    "key": 6,
+    "p_slot": 3,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        4,
+        3,
+        0
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 3,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        11,
+        3,
+        7
+      ],
+      [
+        3,
+        11,
+        3,
+        8
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 3,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      -4
+    ],
+    "key": 6,
+    "p_slot": 3,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        4,
+        3,
+        0
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 3,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 3,
+    "inferred_translation": [
+      -8,
+      4,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 3,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        12,
+        0,
+        7,
+        7
+      ],
+      [
+        12,
+        0,
+        7,
+        8
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 4,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        7,
+        7,
+        12
+      ],
+      [
+        7,
+        7,
+        8,
+        12
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 4,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        0,
+        8,
+        8
+      ],
+      [
+        3,
+        0,
+        7,
+        8
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 4,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      -4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 4,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        7,
+        7,
+        12
+      ],
+      [
+        7,
+        7,
+        8,
+        12
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 4,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        0,
+        8,
+        8
+      ],
+      [
+        3,
+        0,
+        7,
+        8
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 4,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        15,
+        3,
+        7,
+        7
+      ],
+      [
+        15,
+        3,
+        7,
+        8
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 4,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        7,
+        7,
+        12
+      ],
+      [
+        7,
+        7,
+        8,
+        12
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 4,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        0,
+        8,
+        8
+      ],
+      [
+        3,
+        0,
+        7,
+        8
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 4,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        15,
+        0,
+        4,
+        7
+      ],
+      [
+        15,
+        0,
+        4,
+        8
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 4,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        7,
+        7,
+        12
+      ],
+      [
+        7,
+        7,
+        8,
+        12
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 4,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        0,
+        8,
+        8
+      ],
+      [
+        3,
+        0,
+        7,
+        8
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 4,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        0,
+        7,
+        7
+      ],
+      [
+        7,
+        0,
+        7,
+        7
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        4,
+        7,
+        0
+      ],
+      [
+        0,
+        4,
+        8,
+        0
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        0,
+        7,
+        7
+      ],
+      [
+        7,
+        0,
+        7,
+        7
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        4,
+        7,
+        0
+      ],
+      [
+        0,
+        4,
+        8,
+        0
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        0,
+        7,
+        7
+      ],
+      [
+        7,
+        0,
+        7,
+        7
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        4,
+        7,
+        0
+      ],
+      [
+        0,
+        4,
+        8,
+        0
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        0,
+        7,
+        7
+      ],
+      [
+        7,
+        0,
+        7,
+        7
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "key": 6,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        4,
+        7,
+        0
+      ],
+      [
+        0,
+        4,
+        8,
+        0
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 5,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        7,
+        12,
+        3
+      ],
+      [
+        4,
+        8,
+        12,
+        3
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 6,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        4,
+        7,
+        12
+      ],
+      [
+        4,
+        4,
+        8,
+        12
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 6,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        3,
+        8,
+        11
+      ],
+      [
+        3,
+        3,
+        7,
+        11
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 6,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 1,
+    "inferred_translation": [
+      -4,
+      0,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 6,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        4,
+        7,
+        12
+      ],
+      [
+        4,
+        4,
+        8,
+        12
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 6,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        3,
+        8,
+        11
+      ],
+      [
+        3,
+        3,
+        7,
+        11
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 6,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 2,
+    "inferred_translation": [
+      -4,
+      4,
+      0,
+      4
+    ],
+    "key": 6,
+    "p_slot": 6,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        4,
+        7,
+        12
+      ],
+      [
+        4,
+        4,
+        8,
+        12
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 6,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        3,
+        8,
+        11
+      ],
+      [
+        3,
+        3,
+        7,
+        11
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 6,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 3,
+    "inferred_translation": [
+      -4,
+      4,
+      4,
+      0
+    ],
+    "key": 6,
+    "p_slot": 6,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        4,
+        7,
+        12
+      ],
+      [
+        4,
+        4,
+        8,
+        12
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 6,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        3,
+        8,
+        11
+      ],
+      [
+        3,
+        3,
+        7,
+        11
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 6,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 6,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        0,
+        7,
+        7
+      ],
+      [
+        3,
+        0,
+        8,
+        7
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 6,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        0,
+        7,
+        7
+      ],
+      [
+        3,
+        0,
+        8,
+        7
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 7,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 6,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        0,
+        7,
+        7
+      ],
+      [
+        3,
+        0,
+        8,
+        7
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 6,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        0,
+        7,
+        7
+      ],
+      [
+        3,
+        0,
+        8,
+        7
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 7,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 11,
+    "p_slot": 7,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        8,
+        4
+      ],
+      [
+        7,
+        3,
+        7,
+        4
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        3,
+        0,
+        4
+      ],
+      [
+        3,
+        3,
+        0,
+        3
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        8,
+        4
+      ],
+      [
+        7,
+        3,
+        7,
+        4
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        3,
+        0,
+        4
+      ],
+      [
+        3,
+        3,
+        0,
+        3
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        8,
+        4
+      ],
+      [
+        7,
+        3,
+        7,
+        4
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        3,
+        0,
+        4
+      ],
+      [
+        3,
+        3,
+        0,
+        3
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        8,
+        4
+      ],
+      [
+        7,
+        3,
+        7,
+        4
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        3,
+        3,
+        0,
+        4
+      ],
+      [
+        3,
+        3,
+        0,
+        3
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 8,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        7,
+        12,
+        3
+      ],
+      [
+        4,
+        8,
+        12,
+        3
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 9,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 9,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        3,
+        3
+      ],
+      [
+        7,
+        3,
+        3,
+        4
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 9,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 1,
+    "inferred_translation": [
+      -4,
+      0,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 9,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 9,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        3,
+        3
+      ],
+      [
+        7,
+        3,
+        3,
+        4
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 9,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 2,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      -4
+    ],
+    "key": 6,
+    "p_slot": 9,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 9,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        3,
+        3
+      ],
+      [
+        7,
+        3,
+        3,
+        4
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 9,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      0,
+      -4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 9,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        8,
+        12,
+        15,
+        0
+      ],
+      [
+        7,
+        12,
+        15,
+        0
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 9,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        3,
+        3
+      ],
+      [
+        7,
+        3,
+        3,
+        4
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 11,
+    "p_slot": 9,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 6,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        4,
+        4,
+        3
+      ],
+      [
+        0,
+        4,
+        4,
+        4
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 10,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        8,
+        3,
+        7
+      ],
+      [
+        0,
+        8,
+        3,
+        8
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 6,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        4,
+        4,
+        3
+      ],
+      [
+        0,
+        4,
+        4,
+        4
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 10,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 1,
+    "inferred_translation": [
+      8,
+      -8,
+      4,
+      8
+    ],
+    "key": 11,
+    "p_slot": 10,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 6,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        4,
+        4,
+        3
+      ],
+      [
+        0,
+        4,
+        4,
+        4
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 10,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        8,
+        3,
+        7
+      ],
+      [
+        0,
+        8,
+        3,
+        8
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "key": 11,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        12,
+        15,
+        8
+      ],
+      [
+        0,
+        12,
+        15,
+        7
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 6,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        0,
+        4,
+        4,
+        3
+      ],
+      [
+        0,
+        4,
+        4,
+        4
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 10,
+    "p_slot": 10,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 3,
+    "inferred_translation": [
+      8,
+      -8,
+      4,
+      8
+    ],
+    "key": 11,
+    "p_slot": 10,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        12,
+        3,
+        4,
+        7
+      ],
+      [
+        12,
+        3,
+        4,
+        8
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      4,
+      0,
+      4
+    ],
+    "key": 6,
+    "p_slot": 11,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        7,
+        3
+      ],
+      [
+        7,
+        0,
+        8,
+        3
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 11,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 0,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 11,
+    "p_slot": 11,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        12,
+        3,
+        4,
+        7
+      ],
+      [
+        12,
+        3,
+        4,
+        8
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      4,
+      0,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 11,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        4,
+        0,
+        7,
+        0
+      ],
+      [
+        4,
+        0,
+        8,
+        0
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "key": 10,
+    "p_slot": 11,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 1,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 11,
+    "p_slot": 11,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        12,
+        3,
+        4,
+        7
+      ],
+      [
+        12,
+        3,
+        4,
+        8
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      4,
+      4
+    ],
+    "key": 6,
+    "p_slot": 11,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        3,
+        7,
+        0
+      ],
+      [
+        7,
+        3,
+        8,
+        0
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 10,
+    "p_slot": 11,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 2,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 11,
+    "p_slot": 11,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        12,
+        3,
+        4,
+        7
+      ],
+      [
+        12,
+        3,
+        4,
+        8
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "key": 6,
+    "p_slot": 11,
+    "status": "wrong_relative_frame",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": null,
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      0,
+      -4,
+      0
+    ],
+    "key": 10,
+    "p_slot": 11,
+    "status": "invalid_inferred_translation",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  },
+  {
+    "actual_panel": [
+      [
+        7,
+        0,
+        12,
+        15
+      ],
+      [
+        8,
+        0,
+        12,
+        15
+      ]
+    ],
+    "alt_slot": 3,
+    "inferred_translation": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "key": 11,
+    "p_slot": 11,
+    "status": "valid",
+    "target_occurs_L2": true,
+    "target_occurs_L3": true
+  }
+]

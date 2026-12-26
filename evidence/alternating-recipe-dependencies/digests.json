@@ -1,0 +1,14 @@
+{
+  "evidence/alternating-recipe-dependencies/audit.log": "3365ae2b0ccd39f50f39b41c28aada335f1188d77f92436e89098aa40095ee87",
+  "evidence/alternating-recipe-dependencies/branch-summary.json": "6651afe54f3a39e25bb2cb587112ea7011183dc90852a49b60ea692bf9838ffd",
+  "evidence/alternating-recipe-dependencies/cases.json": "fb68c1c5198feac69f4f2b46f4308886b4fc637ad90c6ef346b9945fd77d9814",
+  "evidence/alternating-recipe-dependencies/common-support-free-witnesses.json": "190d968f5e8dbb233ff568a7d138e4553a1b5367c3a51b4009a255693f596d3f",
+  "evidence/alternating-recipe-dependencies/direct-patch-results.json": "5e3c71cc0700b0b71e66f1b26d73e4e25b64f58836be8a0457f5ee0dc4e91bf3",
+  "evidence/alternating-recipe-dependencies/footprints.json": "b33b8a61bf84ccfe45a38f548b88fe0eafdd4076d98b4f0d87be38c79cc0638b",
+  "evidence/alternating-recipe-dependencies/independent-check.json": "ed765fd27b75193c77b946624735fc80d4c133a8c3221140ea71c7231757fe36",
+  "evidence/alternating-recipe-dependencies/manifest.json": "8115c231cb4dcf72160737d1a994be74b24bac085d43c6fb43aad31b57d141f0",
+  "evidence/alternating-recipe-dependencies/summary.json": "0d83e0da693d5d9b532b6b602f86d69ed62215ecfcd9ce426475bea5f19b7b34",
+  "evidence/alternating-recipe-dependencies/verify.log": "e4891b76a37ac990310b408dc0ef0640125f3c70bcd5dd6e28d847466e7e6da4",
+  "experiments/alternating_recipe_dependencies.py": "6795b0c36b797b81fca06bf6bf16de97ce20225575864063e46db200d8d7027b",
+  "experiments/verify_alternating_recipe_dependencies.py": "aa0cb4bf8a4c9487e5f6f0202f782e39f60f47fefe1a2d0e13b91b29281ffc8c"
+}

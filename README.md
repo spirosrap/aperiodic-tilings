@@ -104,6 +104,10 @@ The 80 witness records separate into 23 constant identities, 12 fixed-anchor fin
 
 On the same twelve-choice slice, keys 6, 10 and 11 now have four coordinate-image branches each with the last digit inferred by anchor equality. All 36 obligations pass independent direct patch checks. Exact constraint searches refute an unbranched rule in the declared finite bit-vector formula grammar (depth 2 or 3), not more general constructions. [Explicit formulas, branch proof, old-cover comparison and controls](notes/three-key-address-recipes.md). No new tables or exclusions.
 
+## Alternating-orbit dependency audit of the twelve recipes
+
+On the bounded 12×4 parameter domain, 22 of 36 selected recipe instances are formally independent of the alternating frame. The other recipes have 38 first-premise failures across changed orbit values, but all 144 target contacts occur in L2. Every one of the 36 targets has a common alternating-support-free address witness (34 at L2, two at L3). [Exact footprints, activation proof, controls and evidence](notes/alternating-recipe-dependencies.md). Local contact result only; no additional C1 exclusions.
+
 ## Scope
 The bare chair admits periodic tilings. The challenge is enforcing the dyadic hierarchy through local marks; arbitrary 3D or 4D frame assignments are not guaranteed to work. The proposed physical 4D monotile JACKIE and odd-prime-dimensional results are distinct from this exact chair-marking question.
 
