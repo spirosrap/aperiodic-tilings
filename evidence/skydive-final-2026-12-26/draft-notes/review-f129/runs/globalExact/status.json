@@ -1,0 +1,26 @@
+{
+  "B563": {
+    "checked": 988262,
+    "live": 86408,
+    "first_P0": 271076,
+    "live_P0": 85960,
+    "before_liveness": 14690,
+    "dead_in_upper": 0,
+    "upper": 14690,
+    "live_outside_upper": 71718,
+    "finite": 8834,
+    "attained": 14690
+  },
+  "F129": {
+    "checked": 37864,
+    "live": 2810,
+    "first_P0": 18632,
+    "live_P0": 2810,
+    "before_liveness": 884,
+    "dead_in_upper": 40,
+    "upper": 844,
+    "live_outside_upper": 1966,
+    "finite": 366,
+    "attained": 844
+  }
+}

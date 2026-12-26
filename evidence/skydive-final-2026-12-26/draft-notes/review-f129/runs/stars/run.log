@@ -1,0 +1,219 @@
++ cp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/atlas.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/covers.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/globe.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/globe.py /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/stars.cpp .
++ sed 's/^int main(int argc,char\*\* argv)try/int whole_main(int argc,char** argv)try/' globe.cpp
++ shasum -a 256 atlas.cpp covers.cpp globe.cpp stars.cpp globe.py /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/B563.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/F129.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R002.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R004.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R007.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R008.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R009.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R010.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R011.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R012.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R016.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R018.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R019.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R020.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R021.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R022.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R024.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R026.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R027.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R028.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R032.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R034.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R035.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/R036.json
++ c++ -Wall -Wextra -std=c++20 -DDIM=4 -O3 stars.cpp -o globe
++ /opt/homebrew/opt/python@3.12/bin/python3.12 -B -
+B563 first 271076 supported 101
+upper 271076 28603 17430 14957 14690 14690
+finite lists 11634 entire 8834
+orthant four-tuples 7744 completions 7744 lower 7744 11125 12268 13723 14410 14681 14690 14690
+B563 orthant-filter 14690 minus 0 minus 0 = 14690; reached 14690
+F129 first 18632 supported 80
+upper 18632 1026 887 884 884
+finite lists 719 entire 366
+orthant four-tuples 600 completions 560 lower 560 668 758 832 844 844
+F129 orthant-filter 884 minus 40 minus 0 = 844; reached 844
+R002 first 302056 supported 102
+upper 302056 30268 18324 15507 15183 15183
+finite lists 14009 entire 10371
+orthant four-tuples 7744 completions 7744 lower 7744 11179 12526 14237 15007 15183 15183
+R002 orthant-filter 15183 minus 0 minus 0 = 15183; reached 15183
+R004 first 302056 supported 101
+upper 302056 29348 18083 15500 15207 15207
+finite lists 14348 entire 10535
+orthant four-tuples 7744 completions 7744 lower 7744 11179 12527 14260 15031 15207 15207
+R004 orthant-filter 15207 minus 0 minus 0 = 15207; reached 15207
+R007 first 302056 supported 105
+upper 302056 32649 19058 15790 15393 15393
+finite lists 13810 entire 10204
+orthant four-tuples 7744 completions 7744 lower 7744 11179 12549 14327 15156 15393 15393
+R007 orthant-filter 15393 minus 0 minus 0 = 15393; reached 15393
+R008 first 302056 supported 104
+upper 302056 31724 18807 15750 15379 15379
+finite lists 14203 entire 10423
+orthant four-tuples 7744 completions 7744 lower 7744 11179 12545 14302 15144 15379 15379
+R008 orthant-filter 15379 minus 0 minus 0 = 15379; reached 15379
+R009 first 271076 supported 101
+upper 271076 28603 17430 14957 14690 14690
+finite lists 11634 entire 8834
+orthant four-tuples 7744 completions 7744 lower 7744 11125 12268 13723 14410 14681 14690 14690
+R009 orthant-filter 14690 minus 0 minus 0 = 14690; reached 14690
+R010 first 271076 supported 102
+upper 271076 29574 17717 14993 14686 14686
+finite lists 10749 entire 8076
+orthant four-tuples 7744 completions 7744 lower 7744 11125 12277 13739 14413 14678 14686 14686
+R010 orthant-filter 14686 minus 0 minus 0 = 14686; reached 14686
+R011 first 271076 supported 101
+upper 271076 28588 17410 14926 14654 14654
+finite lists 11605 entire 8833
+orthant four-tuples 7744 completions 7744 lower 7744 11125 12268 13705 14380 14646 14654 14654
+R011 orthant-filter 14654 minus 0 minus 0 = 14654; reached 14654
+R012 first 271076 supported 102
+upper 271076 29583 17717 14989 14679 14679
+finite lists 10808 entire 8153
+orthant four-tuples 7744 completions 7744 lower 7744 11125 12277 13748 14417 14673 14679 14679
+R012 orthant-filter 14679 minus 0 minus 0 = 14679; reached 14679
+R016 first 302056 supported 104
+upper 302056 31732 19733 16535 16129 16129
+finite lists 15881 entire 11812
+orthant four-tuples 7744 completions 7744 lower 7744 11179 12765 14856 15867 16129 16129
+R016 orthant-filter 16129 minus 0 minus 0 = 16129; reached 16129
+R018 first 302056 supported 103
+upper 302056 30781 19472 16491 16117 16117
+finite lists 16190 entire 11953
+orthant four-tuples 7744 completions 7744 lower 7744 11179 12757 14859 15855 16115 16117 16117
+R018 orthant-filter 16117 minus 0 minus 0 = 16117; reached 16117
+R019 first 271076 supported 103
+upper 271076 30014 18786 15763 15396 15396
+finite lists 13044 entire 9949
+orthant four-tuples 7744 completions 7744 lower 7744 11125 12421 14100 15006 15374 15396 15396
+R019 orthant-filter 15396 minus 0 minus 0 = 15396; reached 15396
+R020 first 271076 supported 103
+upper 271076 29999 18780 15750 15374 15374
+finite lists 12991 entire 9922
+orthant four-tuples 7744 completions 7744 lower 7744 11125 12420 14098 14994 15354 15374 15374
+R020 orthant-filter 15374 minus 0 minus 0 = 15374; reached 15374
+R021 first 302056 supported 106
+upper 302056 33176 20412 16969 16526 16526
+finite lists 16689 entire 12488
+orthant four-tuples 7744 completions 7744 lower 7744 11179 12784 14996 16192 16524 16526 16526
+R021 orthant-filter 16526 minus 0 minus 0 = 16526; reached 16526
+R022 first 302056 supported 107
+upper 302056 33873 20699 17095 16629 16629
+finite lists 17235 entire 12816
+orthant four-tuples 7744 completions 7744 lower 7744 11179 12781 14989 16259 16629 16629
+R022 orthant-filter 16629 minus 0 minus 0 = 16629; reached 16629
+R024 first 333036 supported 103
+upper 333036 31360 19825 16893 16541 16541
+finite lists 17061 entire 12483
+orthant four-tuples 7744 completions 7744 lower 7744 11189 12903 15275 16327 16541 16541
+R024 orthant-filter 16541 minus 0 minus 0 = 16541; reached 16541
+R026 first 302056 supported 106
+upper 302056 33503 20675 17267 16839 16839
+finite lists 17853 entire 13070
+orthant four-tuples 7744 completions 7744 lower 7744 11189 12905 15382 16561 16839 16839
+R026 orthant-filter 16839 minus 0 minus 0 = 16839; reached 16839
+R027 first 302056 supported 106
+upper 302056 33089 20352 16943 16525 16525
+finite lists 16326 entire 12230
+orthant four-tuples 7744 completions 7744 lower 7744 11169 12759 14967 16157 16515 16525 16525
+R027 orthant-filter 16525 minus 0 minus 0 = 16525; reached 16525
+R028 first 302056 supported 104
+upper 302056 31400 19739 16704 16343 16343
+finite lists 15866 entire 11893
+orthant four-tuples 7744 completions 7744 lower 7744 11169 12748 14892 16002 16334 16343 16343
+R028 orthant-filter 16343 minus 0 minus 0 = 16343; reached 16343
+R032 first 302056 supported 101
+upper 302056 29621 19114 16535 16245 16245
+finite lists 16628 entire 12223
+orthant four-tuples 7744 completions 7744 lower 7744 11193 12894 15025 16030 16245 16245
+R032 orthant-filter 16245 minus 0 minus 0 = 16245; reached 16245
+R034 first 271076 supported 102
+upper 271076 30094 19494 16815 16505 16505
+finite lists 17246 entire 12694
+orthant four-tuples 7744 completions 7744 lower 7744 11193 12907 15143 16246 16505 16505
+R034 orthant-filter 16505 minus 0 minus 0 = 16505; reached 16505
+R035 first 271076 supported 102
+upper 271076 29727 19161 16460 16155 16155
+finite lists 15615 entire 11755
+orthant four-tuples 7744 completions 7744 lower 7744 11169 12760 14778 15843 16149 16155 16155
+R035 orthant-filter 16155 minus 0 minus 0 = 16155; reached 16155
+R036 first 271076 supported 100
+upper 271076 28032 18548 16220 15975 15975
+finite lists 15172 entire 11447
+orthant four-tuples 7744 completions 7744 lower 7744 11169 12744 14695 15687 15968 15975 15975
+R036 orthant-filter 15975 minus 0 minus 0 = 15975; reached 15975
+B563	101	271076	11634	8834	7744	14690	14690	14690	0	7
+F129	80	18632	719	366	560	844	844	884	40	5
+R002	102	302056	14009	10371	7744	15183	15183	15183	0	6
+R004	101	302056	14348	10535	7744	15207	15207	15207	0	6
+R007	105	302056	13810	10204	7744	15393	15393	15393	0	6
+R008	104	302056	14203	10423	7744	15379	15379	15379	0	6
+R009	101	271076	11634	8834	7744	14690	14690	14690	0	7
+R010	102	271076	10749	8076	7744	14686	14686	14686	0	7
+R011	101	271076	11605	8833	7744	14654	14654	14654	0	7
+R012	102	271076	10808	8153	7744	14679	14679	14679	0	7
+R016	104	302056	15881	11812	7744	16129	16129	16129	0	6
+R018	103	302056	16190	11953	7744	16117	16117	16117	0	7
+R019	103	271076	13044	9949	7744	15396	15396	15396	0	7
+R020	103	271076	12991	9922	7744	15374	15374	15374	0	7
+R021	106	302056	16689	12488	7744	16526	16526	16526	0	7
+R022	107	302056	17235	12816	7744	16629	16629	16629	0	6
+R024	103	333036	17061	12483	7744	16541	16541	16541	0	6
+R026	106	302056	17853	13070	7744	16839	16839	16839	0	6
+R027	106	302056	16326	12230	7744	16525	16525	16525	0	7
+R028	104	302056	15866	11893	7744	16343	16343	16343	0	7
+R032	101	302056	16628	12223	7744	16245	16245	16245	0	6
+R034	102	271076	17246	12694	7744	16505	16505	16505	0	6
+R035	102	271076	15615	11755	7744	16155	16155	16155	0	7
+R036	100	271076	15172	11447	7744	15975	15975	15975	0	7
+
++ for key in F129 B563
++ for ext in stars globe poses
++ gzip -dc /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/globalExact/F129.stars.gz
++ cmp - F129.stars
++ for ext in stars globe poses
++ gzip -dc /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/globalExact/F129.globe.gz
++ cmp - F129.globe
++ for ext in stars globe poses
++ gzip -dc /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/globalExact/F129.poses.gz
++ cmp - F129.poses
++ cut -d ' ' -f1 F129.omit
++ LC_ALL=C
++ sort
++ tail -n +2 /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/globalExact/F129.discard.tsv
++ cut -f1
++ LC_ALL=C
++ sort
++ cmp - lost
++ for key in F129 B563
++ for ext in stars globe poses
++ gzip -dc /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/globalExact/B563.stars.gz
++ cmp - B563.stars
++ for ext in stars globe poses
++ cmp - B563.globe
++ gzip -dc /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/globalExact/B563.globe.gz
++ for ext in stars globe poses
++ gzip -dc /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/globalExact/B563.poses.gz
++ cmp - B563.poses
++ LC_ALL=C
++ sort
++ cut -d ' ' -f1 B563.omit
++ tail -n +2 /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/globalExact/B563.discard.tsv
++ cut -f1
++ LC_ALL=C
++ sort
++ cmp - lost
++ for ext in stars globe poses
++ cmp R009.stars B563.stars
++ for ext in stars globe poses
++ cmp R009.globe B563.globe
++ for ext in stars globe poses
++ cmp R009.poses B563.poses
++ cp stars.tsv B563.omit F129.omit R002.omit R004.omit R007.omit R008.omit R009.omit R010.omit R011.omit R012.omit R016.omit R018.omit R019.omit R020.omit R021.omit R022.omit R024.omit R026.omit R027.omit R028.omit R032.omit R034.omit R035.omit R036.omit /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/stars/
++ cat stars.tsv
+label	P0_candidates	all_finite_lists	finite_complete	seeds	raw_upper	failed_corner	failed_ancestry	attained	upper	gap
+B563	271076	11634	8834	7744	14690	0	0	14690	14690	0
+F129	18632	719	366	560	884	40	0	844	844	0
+R002	302056	14009	10371	7744	15183	0	0	15183	15183	0
+R004	302056	14348	10535	7744	15207	0	0	15207	15207	0
+R007	302056	13810	10204	7744	15393	0	0	15393	15393	0
+R008	302056	14203	10423	7744	15379	0	0	15379	15379	0
+R009	271076	11634	8834	7744	14690	0	0	14690	14690	0
+R010	271076	10749	8076	7744	14686	0	0	14686	14686	0
+R011	271076	11605	8833	7744	14654	0	0	14654	14654	0
+R012	271076	10808	8153	7744	14679	0	0	14679	14679	0
+R016	302056	15881	11812	7744	16129	0	0	16129	16129	0
+R018	302056	16190	11953	7744	16117	0	0	16117	16117	0
+R019	271076	13044	9949	7744	15396	0	0	15396	15396	0
+R020	271076	12991	9922	7744	15374	0	0	15374	15374	0
+R021	302056	16689	12488	7744	16526	0	0	16526	16526	0
+R022	302056	17235	12816	7744	16629	0	0	16629	16629	0
+R024	333036	17061	12483	7744	16541	0	0	16541	16541	0
+R026	302056	17853	13070	7744	16839	0	0	16839	16839	0
+R027	302056	16326	12230	7744	16525	0	0	16525	16525	0
+R028	302056	15866	11893	7744	16343	0	0	16343	16343	0
+R032	302056	16628	12223	7744	16245	0	0	16245	16245	0
+R034	271076	17246	12694	7744	16505	0	0	16505	16505	0
+R035	271076	15615	11755	7744	16155	0	0	16155	16155	0
+R036	271076	15172	11447	7744	15975	0	0	15975	15975	0

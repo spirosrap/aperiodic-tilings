@@ -1,6 +1,8 @@
+> **Draft companion:** [Public evidence map and exact archive members](README.md). Original workspace-only references are retained as text.
+
 # A hierarchy without C1
 
-[Research index](../README.md) · [P’s proof](../pins/relief/P/SEPARATION.md) · [Exact F1010 table](../pins/relief/P/results/F1010.json) · [Independent run](../runs/separate/run.log) · [Code](../scripts/separate.py) · [Computed sets](../runs/separate/edit.json) · [All deletion cells and forcing chain](../runs/separate/chain.json)
+Research index (original workspace: `../README.md`) · P’s proof (original workspace: `../pins/relief/P/SEPARATION.md`) · Exact F1010 table (original workspace: `../pins/relief/P/results/F1010.json`) · Independent run (original workspace: `../runs/separate/run.log`) · Code (original workspace: `../scripts/separate.py`) · Computed sets (original workspace: `../runs/separate/edit.json`) · All deletion cells and forcing chain (original workspace: `../runs/separate/chain.json`)
 
 **C1 is a sufficient part of one proof strategy. Failure need not preclude a unique hierarchy.** This example changes F129’s unsigned entry at 1010 from 0312 to 0123. Its separate low-bit-first code is 00305068417b860. In the full-frame registered model it has no C1 solution containing its seed. Nevertheless the seed rule admits whole tilings and forces the prescribed marked hierarchy in every one. This is a separate table. No C3 conclusion is used.
 
@@ -27,7 +29,7 @@ An explicit implication rules out **any** C1 set containing P₀. Set a = (−I,
 
 ## Controls and limits
 
-[Comparison on earlier tables](../runs/separate/combined.json). This sufficient check also succeeds for B563 and F129 and for 20 of the 22 representatives of the 528-label slice, which include B. R018 and R022 each have two excess poses after this deletion test. F322 has 60 all-odd poses, so the 30-pose condition fails. These are inconclusive cases for this argument. The [separate U and Pr checks](slice.md) and [rotating table proof](322.md) cover them.
+Comparison on earlier tables (original workspace: `../runs/separate/combined.json`). This sufficient check also succeeds for B563 and F129 and for 20 of the 22 representatives of the 528-label slice, which include B. R018 and R022 each have two excess poses after this deletion test. F322 has 60 all-odd poses, so the 30-pose condition fails. These are inconclusive cases for this argument. The [separate U and Pr checks](slice.md) and [rotating table proof](322.md) cover them.
 
 ~~~sh
 python3.12 -B scripts/replay.py separate relief mySeparation

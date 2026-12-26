@@ -1,0 +1,115 @@
++ cp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/atlas.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/covers.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/shared.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/support.inc /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/support.py /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/emit_poses.py .
++ /opt/homebrew/opt/python@3.12/bin/python3.12 -B emit_poses.py paper3 B563 F129
++ /opt/homebrew/opt/python@3.12/bin/python3.12 -B support.py
++ shasum -a 256 emit_poses.py support.py atlas.cpp covers.cpp fast.cpp shared.cpp B563.poses F129.poses paper3.poses support.inc
++ for d in 3 4
++ c++ -std=c++20 -Wall -Wextra -O3 -DDIM=3 fast.cpp -o check3
++ for d in 3 4
++ c++ -std=c++20 -Wall -Wextra -O3 -DDIM=4 fast.cpp -o check4
++ for k in paper3 F129 B563
++ '[' paper3 = paper3 ']'
++ d=3
++ ./check3 paper3
+paper3 first 33 supported 30
+role 1 reverse options 17
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+paper3 all role/cover frequencies (1,0)=18 (1,1)=15
+paper3 checked options 64 centre=T 1 matched_pairs 15 checked_child_slots 120 outside_first 48 no_parent 0 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+paper3 sufficient condition verified
+paper3 unrestricted second candidates 340 sites 148
+paper3 redundant constraints 803 support rejects 0
+paper3 live 15 immediate_dead 18 exhausted_dead 0 total_dead 18 nodes 364 max 29 witness_tiles 348
+live,central pairs (0,0)=18 (1,1)=15
+by role 1 2 2 2 2 2 2 2
++ cp paper3.tags /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/support/
++ for f in '"$k.outer"' '"$k.witness"'
++ gzip -n -c paper3.outer
++ for f in '"$k.outer"' '"$k.witness"'
++ gzip -n -c paper3.witness
++ for k in paper3 F129 B563
++ '[' F129 = paper3 ']'
++ d=4
++ ./check4 F129
+F129 first 37864 supported 88
+role 1 reverse options 64
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+role 8 reverse options 1
+role 9 reverse options 1
+role 10 reverse options 1
+role 11 reverse options 1
+role 12 reverse options 1
+role 13 reverse options 1
+role 14 reverse options 1
+role 15 reverse options 1
+F129 all role/cover frequencies (1,0)=28848 (1,1)=9016
+F129 checked options 75726 centre=T 1 matched_pairs 9016 checked_child_slots 144256 outside_first 92554 no_parent 0 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+F129 sufficient condition verified
+F129 unrestricted second candidates 2563 sites 741
+F129 row 5000 live 685 nodes 29536 max 81
+F129 row 10000 live 801 nodes 34424 max 81
+F129 row 15000 live 1045 nodes 44709 max 81
+F129 row 20000 live 1165 nodes 49794 max 81
+F129 row 25000 live 1496 nodes 63789 max 81
+F129 row 30000 live 2159 nodes 91808 max 81
+F129 row 35000 live 2601 nodes 110435 max 81
+F129 redundant constraints 1981808 support rejects 4311
+F129 live 2810 immediate_dead 30743 exhausted_dead 4311 total_dead 35054 nodes 119339 max 81 witness_tiles 115596
+live,central pairs (0,0)=28848 (0,1)=6206 (1,1)=2810
+by role 1 561 82 82 165 145 213 213 22 289 353 213 113 217 46 95
++ cp F129.tags /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/support/
++ for f in '"$k.outer"' '"$k.witness"'
++ gzip -n -c F129.outer
++ for f in '"$k.outer"' '"$k.witness"'
++ gzip -n -c F129.witness
++ for k in paper3 F129 B563
++ '[' B563 = paper3 ']'
++ d=4
++ ./check4 B563
+B563 first 988262 supported 127
+role 1 reverse options 62
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+role 8 reverse options 1
+role 9 reverse options 1
+role 10 reverse options 1
+role 11 reverse options 1
+role 12 reverse options 1
+role 13 reverse options 1
+role 14 reverse options 1
+role 15 reverse options 1
+B563 all role/cover frequencies (0,0)=615638 (1,0)=129608 (1,1)=243016
+B563 checked options 1976522 centre=T 1 matched_pairs 243016 checked_child_slots 3888256 outside_first 2494954 no_parent 615638 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+B563 sufficient condition verified
+B563 unrestricted second candidates 10355 sites 741
+B563 row 100000 live 249 nodes 10727 max 47
+B563 row 200000 live 249 nodes 10727 max 47
+B563 row 300000 live 8042 nodes 778632 max 125
+B563 row 400000 live 18842 nodes 1734261 max 125
+B563 row 500000 live 39172 nodes 3580355 max 125
+B563 row 600000 live 47885 nodes 4350140 max 125
+B563 row 700000 live 54746 nodes 4965251 max 125
+B563 row 800000 live 59860 nodes 5462110 max 125
+B563 row 900000 live 80237 nodes 7270142 max 125
+B563 redundant constraints 33874445 support rejects 75698
+B563 live 86408 immediate_dead 826156 exhausted_dead 75698 total_dead 901854 nodes 7660462 max 125 witness_tiles 3543601
+live,central pairs (0,0)=745246 (0,1)=156608 (1,1)=86408
+by role 1 7882 7745 7810 7745 7745 7745 7844 249 7745 7892 7745 73 7745 241 201
++ cp B563.tags /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/support/
++ for f in '"$k.outer"' '"$k.witness"'
++ gzip -n -c B563.outer
++ for f in '"$k.outer"' '"$k.witness"'
++ gzip -n -c B563.witness

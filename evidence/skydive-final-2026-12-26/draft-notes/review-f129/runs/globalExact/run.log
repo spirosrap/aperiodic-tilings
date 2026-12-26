@@ -1,0 +1,18 @@
++ cp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/atlas.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/covers.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/globe.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/globe.py .
++ shasum -a 256 atlas.cpp covers.cpp globe.cpp globe.py /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/B563.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/atlas3/F129.json /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/covers/B563.rows.gz /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/covers/F129.rows.gz /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/support/B563.tags /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/runs/support/F129.tags
++ c++ -Wall -Wextra -std=c++20 -DDIM=4 -O3 globe.cpp -o globe
++ /opt/homebrew/opt/python@3.12/bin/python3.12 -Bu globe.py B563 F129
+B563 first 271076 supported 101
+upper 271076 28603 17430 14957 14690 14690
+finite lists 11634 entire 8834
+orthant four-tuples 7744 completions 7744 lower 7744 11125 12268 13723 14410 14681 14690 14690
+F129 first 18632 supported 80
+upper 18632 1026 887 884 884
+finite lists 719 entire 366
+orthant four-tuples 600 completions 560 lower 560 668 758 832 844 844
+B563 {'checked': 988262, 'live': 86408, 'first_P0': 271076, 'live_P0': 85960, 'before_liveness': 14690, 'dead_in_upper': 0, 'upper': 14690, 'live_outside_upper': 71718, 'finite': 8834, 'attained': 14690}
+F129 {'checked': 37864, 'live': 2810, 'first_P0': 18632, 'live_P0': 2810, 'before_liveness': 884, 'dead_in_upper': 40, 'upper': 844, 'live_outside_upper': 1966, 'finite': 366, 'attained': 844}
+label	P0	first_P0	finite_lists	finite_complete	stars	from_stars	realized_lower	upper	gap	max_path
+B563	101	271076	11634	8834	7744	14690	14690	14690	0	7
+F129	80	18632	719	366	560	844	844	884	40	5
+

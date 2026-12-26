@@ -1,0 +1,64 @@
++ cp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/atlas.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/covers.cpp /Users/spiros/Downloads/4d-chair-integration-20261226-01a2b168/scripts/emit_poses.py .
++ /opt/homebrew/opt/python@3.12/bin/python3.12 -B emit_poses.py paper3 B563 F129
++ shasum -a 256 emit_poses.py atlas.cpp covers.cpp B563.poses F129.poses paper3.poses
++ for d in 3 4
++ c++ -O3 -std=c++20 -Wall -Wextra -DDIM=3 covers.cpp -o check3
++ for d in 3 4
++ c++ -O3 -std=c++20 -Wall -Wextra -DDIM=4 covers.cpp -o check4
++ ./check3 paper3
+paper3 first 33 supported 30
+role 1 reverse options 17
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+paper3 all role/cover frequencies (1,0)=18 (1,1)=15
+paper3 checked options 64 centre=T 1 matched_pairs 15 checked_child_slots 120 outside_first 48 no_parent 0 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+paper3 sufficient condition verified
++ ./check4 F129 B563
+F129 first 37864 supported 88
+role 1 reverse options 64
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+role 8 reverse options 1
+role 9 reverse options 1
+role 10 reverse options 1
+role 11 reverse options 1
+role 12 reverse options 1
+role 13 reverse options 1
+role 14 reverse options 1
+role 15 reverse options 1
+F129 all role/cover frequencies (1,0)=28848 (1,1)=9016
+F129 checked options 75726 centre=T 1 matched_pairs 9016 checked_child_slots 144256 outside_first 92554 no_parent 0 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+F129 sufficient condition verified
+B563 first 988262 supported 127
+role 1 reverse options 62
+role 2 reverse options 1
+role 3 reverse options 1
+role 4 reverse options 1
+role 5 reverse options 1
+role 6 reverse options 1
+role 7 reverse options 1
+role 8 reverse options 1
+role 9 reverse options 1
+role 10 reverse options 1
+role 11 reverse options 1
+role 12 reverse options 1
+role 13 reverse options 1
+role 14 reverse options 1
+role 15 reverse options 1
+B563 all role/cover frequencies (0,0)=615638 (1,0)=129608 (1,1)=243016
+B563 checked options 1976522 centre=T 1 matched_pairs 243016 checked_child_slots 3888256 outside_first 2494954 no_parent 615638 multiple 0 unexpected_role 0 U_bad_pairs 0 Pr_bad_pairs 0
+B563 sufficient condition verified
++ for k in paper3 B563 F129
++ gzip -n -c paper3.rows
++ for k in paper3 B563 F129
++ gzip -n -c B563.rows
++ for k in paper3 B563 F129
++ gzip -n -c F129.rows
